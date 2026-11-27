@@ -21,6 +21,10 @@
   var CONFIG = {
     proveedor: 'umami',                  // 'plausible' | 'umami' | 'ga4'   (vacío = apagada)
 
+    // Solo se mide en estos dominios: así las visitas de prueba (github.io) no ensucian las estadísticas.
+    // Lista vacía [] = medir en cualquier dirección.
+    dominios: ['dysconsa.com.ar', 'www.dysconsa.com.ar'],
+
     plausible: {
       dominio: 'dysconsa.com.ar',        // el dominio tal como lo cargaste en Plausible
       // Si en tu panel Plausible te muestra otro código (por ejemplo .../js/pa-XXXX.js), pegá esa dirección acá:
@@ -42,7 +46,9 @@
   // Función global para registrar eventos desde cualquier página: dyEvento('Nombre', { dato: 'valor' })
   window.dyEvento = function () { };
 
-  if (!CONFIG.proveedor || local || noRastrear) return;
+  var dominioNoPermitido = CONFIG.dominios && CONFIG.dominios.length && CONFIG.dominios.indexOf(location.hostname) === -1;
+
+  if (!CONFIG.proveedor || local || noRastrear || dominioNoPermitido) return;
 
   /* ---------- Carga del servicio elegido ---------- */
   var cargar = function (src, atributos) {

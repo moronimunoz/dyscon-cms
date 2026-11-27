@@ -4,10 +4,12 @@
 - `content/obras/*.json` · `content/novedades/*.json` · `content/empresa/cifras.json` · `content/inicio/*.json` (orden de secciones y proyecto destacado)
 - Las fotos y videos que se suben van a `docs/img/obras/`, `docs/img/novedades/` y `docs/video/`.
 
-**Publicación automática:** al guardar en el panel (o subir una foto), GitHub corre el flujo "Generar páginas"
-(pestaña *Actions*): optimiza las fotos, corre `build.js` y regenera las páginas de cada obra/novedad,
-`docs/js/obras-data.js`, `docs/js/novedades-data.js`, las cifras de `docs/nosotros.html`, el sitemap y el robots.
-Después GitHub Pages lo publica. En total tarda de 2 a 4 minutos (en el navegador, Ctrl+F5 para ver lo último).
+**Publicación:** guardar en el panel (obras, novedades, fotos) **no publica nada por sí solo**: los cambios se acumulan en el
+repositorio. Para que salgan en el sitio hay que correr el flujo "Generar páginas" a mano (pestaña *Actions* >
+*Generar páginas* > *Run workflow*), o subir un cambio de código/páginas, que lo dispara solo. El flujo optimiza las fotos,
+ubica las obras nuevas en el mapa, corre `build.js` (regenera las páginas de cada obra/novedad, `docs/js/obras-data.js`,
+`docs/js/novedades-data.js`, las cifras de `docs/nosotros.html`, el sitemap y el robots) y GitHub Pages lo publica.
+Tarda de 2 a 4 minutos (en el navegador, Ctrl+F5 para ver lo último).
 
 **No editar a mano:** `docs/js/obras-data.js`, `docs/js/novedades-data.js`, las páginas `obra-*.html` / `novedad-*.html`
 y las carpetas `docs/img/og/` (se pisan en cada corrida). Los datos de antes de la migración están en `legacy/`.
@@ -15,8 +17,9 @@ y las carpetas `docs/img/og/` (se pisan en cada corrida). Los datos de antes de 
 **Dirección del sitio y datos de la empresa (`config/sitio.json`):** de ahí salen la dirección pública (canonical de todas
 las páginas, sitemap, robots, vista previa al compartir) y los datos de la empresa que se publican para buscadores
 (nombre, teléfono, dirección, horario, redes). Mientras `url` esté vacía se usa la de GitHub Pages del repositorio.
-**Para conectar el dominio propio:** completar `url` (ej. `https://dysconsa.com.ar`, sin barra final), crear `docs/CNAME` con el
-dominio y configurarlo en *Settings > Pages*. Un solo cambio actualiza todas las páginas en la próxima corrida.
+**Para conectar el dominio propio:** ver `PUBLICAR-EN-DOMINIO.md` (paso a paso). En resumen: completar `url`
+(ej. `https://dysconsa.com.ar`, sin barra final), cargar el dominio en *Settings > Pages* y apuntar el DNS. No hace falta
+crear `docs/CNAME`: con publicación por Actions, GitHub lo ignora. Un solo cambio de `url` actualiza todas las páginas.
 Las páginas fijas (inicio, obras, novedades, nosotros, contacto) toman su `<title>` y `description` del propio HTML;
 `build.js` completa el bloque entre `<!-- SEO:inicio -->` y `<!-- SEO:fin -->` (no editarlo a mano).
 
@@ -28,7 +31,7 @@ Las páginas fijas (inicio, obras, novedades, nosotros, contacto) toman su `<tit
 
 **Obras relacionadas y anterior/siguiente.** Las calcula `build.js` (misma categoría, ciudad y tipo) y las dibuja `docs/js/obra.js`.
 
-**Analítica.** Está apagada hasta que se complete `CONFIG.proveedor` en `docs/js/analitica.js` (Plausible, Umami o GA4). No mide en pruebas locales ni con "No rastrear". Registra llamadas, mails, WhatsApp, PDF, redes, formulario enviado, mapa y páginas 404.
+**Analítica.** Está configurada con Umami en `docs/js/analitica.js` (`CONFIG.proveedor`; también admite Plausible o GA4) y **solo mide en los dominios de `CONFIG.dominios`** (hoy `dysconsa.com.ar` y `www.dysconsa.com.ar`): las visitas a la dirección de pruebas de GitHub no se cuentan. No mide en pruebas locales ni con "No rastrear". Registra llamadas, mails, WhatsApp, PDF, redes, formulario enviado, mapa y páginas 404.
 
 **Cifras y línea de tiempo del inicio.** Salen del panel: *Cifras de la empresa* (casilla "Mostrar en el inicio") y *Línea de tiempo (inicio)*. `build.js` reescribe lo que está entre las marcas `<!-- ...:inicio -->` y `<!-- ...:fin -->` de `docs/index.html`: no las borres.
 
