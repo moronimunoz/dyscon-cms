@@ -124,18 +124,17 @@
             <label class="filtros-rotulo" for="filtro-categoria">Categoría</label>
             <select id="filtro-categoria" class="filtro-select" data-grupo="categoria">
               <option value="todos">Todas las categorías</option>
-              <!-- las categorías las agrega js/obras-lista.js desde los datos -->
+              <!-- las categorías (y "Favoritos", si la persona marcó alguno) las agrega js/obras-lista.js -->
             </select>
           </div>
 
           <div class="campo-filtro">
-            <span class="filtros-rotulo" id="rotulo-tipo">Tipo</span>
-            <div class="segmentado" role="group" aria-labelledby="rotulo-tipo">
-              <button type="button" class="filtro activo" data-grupo="tipo" data-filtro="todos">Todas</button>
-              <button type="button" class="filtro" data-grupo="tipo" data-filtro="propia">Propias</button>
-              <button type="button" class="filtro" data-grupo="tipo" data-filtro="colaboracion"
-                title="Unión Transitoria">UT</button>
-            </div>
+            <label class="filtros-rotulo" for="filtro-tipo">Tipo</label>
+            <select id="filtro-tipo" class="filtro-select" data-grupo="tipo">
+              <option value="todos">Todas</option>
+              <option value="propia">Propias</option>
+              <option value="colaboracion">UT (Unión Transitoria)</option>
+            </select>
           </div>
 
           <div class="campo-filtro">
@@ -162,7 +161,6 @@
             <div class="segmentado" role="group" aria-label="Ver las obras como">
               <button type="button" class="vista-btn" data-vista="lista" aria-pressed="true">Lista</button>
               <button type="button" class="vista-btn" data-vista="mapa" aria-pressed="false">Mapa</button>
-              <button type="button" class="vista-btn" data-vista="favorito" aria-pressed="false">Favorito</button>
             </div>
           </div>
         </div>
@@ -247,9 +245,9 @@
 
   <script src="js/obras-data.js"></script>
   <script src="js/favoritos.js?v=5"></script>
-  <script src="js/obras-lista.js?v=5"></script>
-  <script src="js/main.js?v=5"></script>
-  <script src="js/mapa-obras.js?v=5"></script>
+  <script src="js/obras-lista.js?v=6"></script>
+  <script src="js/main.js?v=6"></script>
+  <script src="js/mapa-obras.js?v=6"></script>
   <script src="js/analitica.js" defer></script>
 </body>
 

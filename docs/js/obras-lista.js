@@ -76,6 +76,22 @@
       [...categorias.values()]
         .sort((a, b) => lugar(a) - lugar(b) || a.localeCompare(b, 'es'))
         .forEach(c => selector.insertAdjacentHTML('beforeend', `<option value="${slug(c)}">${c}</option>`));
+
+      // "Favoritos": primera opción después de "Todas las categorías". Solo aparece si la persona marcó alguna obra
+      // (o mientras está elegida, para que no desaparezca de golpe al quitar el último corazón).
+      // El filtrado en sí lo hace js/main.js; sirve tanto para la lista como para el mapa.
+      const opcionFavoritos = () => {
+        const hay = window.Favoritos && window.Favoritos.get().length > 0;
+        let op = selector.querySelector('option[value="favoritos"]');
+        if (hay && !op) {
+          op = new Option('Favoritos', 'favoritos');
+          selector.insertBefore(op, selector.options[1] || null);
+        } else if (!hay && op && selector.value !== 'favoritos') {
+          op.remove();
+        }
+      };
+      opcionFavoritos();
+      document.addEventListener('favoritos-cambiaron', opcionFavoritos);   // js/favoritos.js
     }
   }
 

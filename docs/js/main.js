@@ -98,7 +98,8 @@ if (botonesFiltro.length || selectsFiltro.length) {
     if (b) return { texto: b.textContent.trim(), punto: b.querySelector('.punto') };
     const s = [...selectsFiltro].find(x => grupoDe(x) === g);
     const o = s && [...s.options].find(x => x.value === v);
-    return { texto: o ? o.textContent.trim() : v, punto: null };
+    const punto = null;
+    return { texto: o ? o.textContent.trim() : v, punto };
   };
 
   const aplicar = () => {
@@ -109,8 +110,8 @@ if (botonesFiltro.length || selectsFiltro.length) {
     });
     selectsFiltro.forEach(s => { s.value = activos[grupoDe(s)] || 'todos'; });
 
-    // Vista "Favorito" (js/mapa-obras.js): solo las obras marcadas con el corazón
-    const soloFavoritas = document.body.classList.contains('vista-favorito') && window.Favoritos;
+    // Categoría "Favoritos" (la agrega js/obras-lista.js): solo las obras marcadas con el corazón
+    const soloFavoritas = activos.categoria === 'favoritos' && window.Favoritos;
     const favoritas = soloFavoritas ? window.Favoritos.get() : [];
     if (vacio) {
       if (!vacio.dataset.textoBase) vacio.dataset.textoBase = vacio.textContent.trim().replace(/\s+/g, ' ');
@@ -121,8 +122,11 @@ if (botonesFiltro.length || selectsFiltro.length) {
 
     let visibles = 0;
     tarjetas.forEach(t => {
-      const oculta = (soloFavoritas && !favoritas.includes(t.dataset.id)) ||
-        Object.entries(activos).some(([g, v]) => v !== 'todos' && t.dataset[g] !== v);
+      const oculta = Object.entries(activos).some(([g, v]) => {
+        if (v === 'todos') return false;
+        if (g === 'categoria' && v === 'favoritos') return !favoritas.includes(t.dataset.id);
+        return t.dataset[g] !== v;
+      });
       t.classList.toggle('filtrada', oculta);
       if (!oculta) visibles++;
     });
@@ -175,11 +179,15 @@ if (botonesFiltro.length || selectsFiltro.length) {
     const v = params.get(grupoDe(s));
     if (v && [...s.options].some(o => o.value === v)) activos[grupoDe(s)] = v;
   });
-  // Cambió la vista (Lista / Mapa / Favorito) o se marcó o quitó un favorito: se recalcula lo que se ve
+  // Cambió la vista (Lista / Mapa) o se marcó o quitó un favorito: se recalcula lo que se ve
   document.addEventListener('vista-cambio', aplicar);
   document.addEventListener('favoritos-cambiaron', () => {
-    if (document.body.classList.contains('vista-favorito')) aplicar();
+    if (activos.categoria === 'favoritos') aplicar();
   });
+  // Vínculos viejos: obras.html?vista=favorito equivale a la categoría Favoritos
+  if (params.get('vista') === 'favorito' && [...selectsFiltro].some(s => [...s.options].some(o => o.value === 'favoritos'))) {
+    activos.categoria = 'favoritos';
+  }
   aplicar();
 }
 

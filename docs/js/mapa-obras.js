@@ -4,8 +4,8 @@
    - Las obras que comparten lugar (por ejemplo, varias en el centro de Rosario) se agrupan en un solo marcador con el número.
    - Una obra que está en varios lugares tiene un pin por cada uno (coords + puntos_extra). Todos abren la misma obra.
    - Se puede abrir directo con obras.html?vista=mapa
-   - El botón "Favorito" (data-vista="favorito") comparte este selector: muestra la lista solo con las obras favoritas.
-     Se puede abrir directo con obras.html?vista=favorito */
+   - Los favoritos ya no son una vista: son la opción "Favoritos" del filtro de categoría (js/obras-lista.js y js/main.js),
+     y por eso también se ven en el mapa. Abrir directo: obras.html?categoria=favoritos */
 (function () {
   if (typeof OBRAS === 'undefined') return;
 
@@ -126,13 +126,12 @@
     const esMapa = vista === 'mapa';
     abierto = esMapa;
     document.body.classList.toggle('vista-mapa', esMapa);
-    document.body.classList.toggle('vista-favorito', vista === 'favorito');   // la lista muestra solo los favoritos (js/main.js)
     caja.hidden = !esMapa;
     botones.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.vista === vista)));
 
     // Deja la dirección compartible: obras.html?vista=mapa
     const url = new URL(location.href);
-    if (esMapa || vista === 'favorito') url.searchParams.set('vista', vista); else url.searchParams.delete('vista');
+    if (esMapa) url.searchParams.set('vista', vista); else url.searchParams.delete('vista');
     history.replaceState(null, '', url);
     document.dispatchEvent(new CustomEvent('vista-cambio'));
 
@@ -148,5 +147,5 @@
   document.addEventListener('filtros-aplicados', () => { if (abierto) dibujar(); });
 
   const vistaInicial = new URLSearchParams(location.search).get('vista');
-  if (vistaInicial === 'mapa' || vistaInicial === 'favorito') mostrar(vistaInicial);
+  if (vistaInicial === 'mapa') mostrar(vistaInicial);
 })();
