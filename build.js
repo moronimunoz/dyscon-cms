@@ -25,9 +25,16 @@ const { cargarObras, cargarNovedades, cargarCifras, cargarTrayectoria, cargarPro
 const { resolverCoordenadas } = require('./scripts/ubicaciones');
 
 /* ---------- CONFIGURACIÓN ---------- */
-// Dirección pública del sitio, SIN barra final. Cuando conecten dysconsa.com.ar, cambiala acá
-// (o corré:  SITE_URL=https://dysconsa.com.ar node build.js)
-const SITE = (process.env.SITE_URL || 'https://moronimunoz.github.io/dyscon').replace(/\/+$/, '');
+// Datos del sitio: config/sitio.json (dirección pública y datos de la empresa para buscadores)
+const CONFIG = (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, 'config/sitio.json'), 'utf8')); } catch { return {}; } })();
+// Dirección pública del sitio, SIN barra final. Orden de prioridad:
+//   1. la variable SITE_URL (para una prueba puntual:  SITE_URL=https://ejemplo.com node build.js)
+//   2. "url" de config/sitio.json (cuando conecten dysconsa.com.ar, se completa ahí y listo)
+//   3. la de GitHub Pages del propio repositorio (dentro de GitHub Actions se arma sola)
+const SITE_GITHUB = process.env.GITHUB_REPOSITORY
+  ? `https://${process.env.GITHUB_REPOSITORY.split('/')[0].toLowerCase()}.github.io/${process.env.GITHUB_REPOSITORY.split('/')[1]}`
+  : 'https://moronimunoz.github.io/dyscon-cms';
+const SITE = (process.env.SITE_URL || CONFIG.url || SITE_GITHUB).replace(/\/+$/, '');
 const DOCS = path.join(__dirname, process.env.DOCS_DIR || 'docs');
 const EMPRESA = 'DyScon S.A.';
 const IMAGEN_POR_DEFECTO = 'img/logo-rectangular.png';   // si una obra/novedad no tiene foto
@@ -250,6 +257,48 @@ if (fs.existsSync(path.join(DOCS, 'index.html'))) {
   if (SECCIONES) html = ordenarSecciones(html, SECCIONES, 'index.html', avisos);
   fs.writeFileSync(path.join(DOCS, 'index.html'), html);
 }
+
+/* ---------- SEO de las páginas fijas ----------
+   Canonical, Open Graph (vista previa al compartir) y datos de la empresa para buscadores.
+   Se toman del title y la description de cada página, y de config/sitio.json.
+   Las marcas <!-- SEO:inicio --> y <!-- SEO:fin --> están en el <head> de cada página. */
+PAGINAS_FIJAS.forEach(archivo => {
+  if (!fs.existsSync(path.join(DOCS, archivo))) return;
+  let html = leer(archivo);
+  const titulo = ((html.match(/<title>([\s\S]*?)<\/title>/) || [])[1] || EMPRESA).trim();
+  const descripcion = ((html.match(/<meta\s+name="description"\s+content="([^"]*)"/) || [])[1] || '').replace(/\s+/g, ' ').trim();
+  const url = archivo === 'index.html' ? `${SITE}/` : `${SITE}/${archivo}`;
+  const imagen = urlAbs((CONFIG.empresa && CONFIG.empresa.imagen_compartir) || IMAGEN_POR_DEFECTO);
+
+  html = html.replace(/(<link\s+rel="canonical"\s+href=")[^"]*(")/, (m, a, b) => a + url + b);   // misma dirección que el sitemap
+
+  const e = CONFIG.empresa;
+  let datosEmpresa = '';
+  if (e && (archivo === 'index.html' || archivo === 'contacto.html')) {
+    const datos = {
+      '@context': 'https://schema.org', '@type': e.tipo_schema || 'LocalBusiness', name: e.nombre || EMPRESA,
+      url: `${SITE}/`, logo: urlAbs('img/logo.png'), image: imagen, telephone: e.telefono,
+      address: { '@type': 'PostalAddress', streetAddress: e.calle, addressLocality: e.ciudad, addressRegion: e.provincia, addressCountry: e.pais },
+      ...(e.horario ? { openingHoursSpecification: { '@type': 'OpeningHoursSpecification', dayOfWeek: e.horario.dias, opens: e.horario.desde, closes: e.horario.hasta } } : {}),
+      ...((e.redes || []).length ? { sameAs: e.redes } : {})
+    };
+    Object.keys(datos).forEach(k => datos[k] === undefined && delete datos[k]);
+    datosEmpresa = `\n  <script type="application/ld+json">${JSON.stringify(datos).replace(/</g, '\\u003c')}</script>`;
+  }
+
+  const meta = `
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="${esc(EMPRESA)}">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="${titulo}">
+  <meta property="og:description" content="${descripcion}">
+  <meta property="og:url" content="${url}">
+  <meta property="og:image" content="${imagen}">
+  <meta name="twitter:card" content="summary_large_image">${datosEmpresa}
+  `;
+  html = entreMarcas(html, 'SEO', meta, archivo, avisos);
+  fs.writeFileSync(path.join(DOCS, archivo), html);
+});
 
 // Controles de calidad: se informan como avisos en la pestaña Actions de GitHub
 const existe = r => fs.existsSync(path.join(DOCS, r));

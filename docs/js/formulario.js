@@ -12,13 +12,14 @@
 
   /* ---------- CONFIGURACIÓN: lo único que hay que tocar ---------- */
 
-  // A qué correo llega cada tipo de mensaje cuando NO se usa Formspree.
-  // Cuando tengan los mails de la empresa, cambiá solo estas direcciones.
+  // A qué correo llega cada tipo de mensaje cuando NO se usa Formspree (el plan B que abre el programa de correo).
+  // Se dejan vacíos a propósito: no hay que guardar mails personales en el código. Si se usa este plan B,
+  // completá cada uno con el mail de la empresa (ej: 'info@dysconsa.com.ar'). Con Formspree activo no se usan.
   const CORREOS = {
-    consulta: 'moronimunoz123@gmail.com',   // después: 'info@dysconsa.com.ar'
-    proveedor: 'moronimunoz123@gmail.com',   // después: 'proveedores@dysconsa.com.ar'
-    trabajo: 'moronimunoz123@gmail.com',   // después: 'rrhh@dysconsa.com.ar'
-    otro: 'moronimunoz123@gmail.com'
+    consulta: '',
+    proveedor: '',
+    trabajo: '',
+    otro: ''
   };
 
   // Textos de cada motivo: prefijo del asunto, pregunta y ayuda del campo de mensaje.
@@ -94,6 +95,7 @@
 
     // Sin Formspree: se abre el programa de correo del visitante con el mensaje armado
     if (!endpoint) {
+      if (!CORREOS[motivo]) { aviso('El formulario todavía no está configurado. Por favor, llamanos por teléfono.', 'crimson'); return; }
       location.href = `mailto:${CORREOS[motivo]}?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(cuerpo)}`;
       aviso('Se abrió tu programa de correo para enviar el mensaje.', 'green');
       return;
@@ -121,7 +123,7 @@
       form.reset();
       aplicarMotivo();                                          // vuelve al motivo inicial y oculta los extras
     } catch (err) {
-      aviso('No pudimos enviar el mensaje. Probá de nuevo o escribinos a ' + CORREOS.consulta + '.', 'crimson');
+      aviso('No pudimos enviar el mensaje. Probá de nuevo en unos minutos' + (CORREOS.consulta ? ' o escribinos a ' + CORREOS.consulta : ' o llamanos por teléfono') + '.', 'crimson');
     } finally {
       boton.disabled = false;
       // El token de Turnstile sirve una sola vez: se pide uno nuevo para el próximo envío

@@ -25,7 +25,7 @@
 
   // Texto alternativo de la foto de la tarjeta: el que se escribió en el panel (campo "Descripción de la foto")
   // o, si está vacío, uno armado con el nombre y la ciudad
-  const textoAlt = o => o.alt || `Obra ${o.nombre}${ciudad(o) ? ', ' + ciudad(o) : ''}`;
+  const textoAlt = o => o.alt || `Obra ${o.nombre}${o.categoria ? ' (' + o.categoria + ')' : ''}${ciudad(o) ? ', ' + ciudad(o) : ''}`;
 
   // "casa/01.jpg" -> "casa/01-sm.webp" (la crea optimizar-imagenes.js)
   const chica = ruta => ruta.replace(/\.(jpe?g|png|webp)$/i, '-sm.webp');

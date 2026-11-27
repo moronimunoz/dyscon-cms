@@ -214,6 +214,10 @@ const OBRAS = [
       "src": "obras/nodo.mp4",
       "poster": "parque-industrial/poster.jpg"
     },
+    "coords": [
+      -33.033437,
+      -60.606047
+    ],
     "relacionadas": [
       "parque-regional-sur",
       "plaza-san-martin",
@@ -688,6 +692,10 @@ const OBRAS = [
     ],
     "fotos": [
       "eetp-485/eetp485.jpg"
+    ],
+    "coords": [
+      -33.018988,
+      -60.610734
     ],
     "relacionadas": [
       "escuela-608",

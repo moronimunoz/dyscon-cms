@@ -12,6 +12,14 @@ Después GitHub Pages lo publica. En total tarda de 2 a 4 minutos (en el navegad
 **No editar a mano:** `docs/js/obras-data.js`, `docs/js/novedades-data.js`, las páginas `obra-*.html` / `novedad-*.html`
 y las carpetas `docs/img/og/` (se pisan en cada corrida). Los datos de antes de la migración están en `legacy/`.
 
+**Dirección del sitio y datos de la empresa (`config/sitio.json`):** de ahí salen la dirección pública (canonical de todas
+las páginas, sitemap, robots, vista previa al compartir) y los datos de la empresa que se publican para buscadores
+(nombre, teléfono, dirección, horario, redes). Mientras `url` esté vacía se usa la de GitHub Pages del repositorio.
+**Para conectar el dominio propio:** completar `url` (ej. `https://dysconsa.com.ar`, sin barra final), crear `docs/CNAME` con el
+dominio y configurarlo en *Settings > Pages*. Un solo cambio actualiza todas las páginas en la próxima corrida.
+Las páginas fijas (inicio, obras, novedades, nosotros, contacto) toman su `<title>` y `description` del propio HTML;
+`build.js` completa el bloque entre `<!-- SEO:inicio -->` y `<!-- SEO:fin -->` (no editarlo a mano).
+
 **Borradores:** una obra o novedad con "Publicada en el sitio" desmarcado queda guardada pero no se ve en la página.
 
 ## Funciones agregadas (mapa, analítica, cifras, 404, tipografía)

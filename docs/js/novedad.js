@@ -18,7 +18,7 @@
   if (!document.querySelector('link[rel="canonical"]')) {
     const canonical = document.createElement('link');
     canonical.rel = 'canonical';
-    canonical.href = 'https://dysconsa.com.ar/novedad.html?id=' + n.id;
+    canonical.href = new URL('novedad-' + n.id + '.html', location.href).href;   // la página generada, sin dominio fijo
     document.head.appendChild(canonical);
   }
 

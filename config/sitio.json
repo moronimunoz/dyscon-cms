@@ -1,0 +1,19 @@
+{
+  "_nota": "Datos del sitio que usa build.js. Para publicar con dominio propio, completá \"url\" (ej: \"https://dysconsa.com.ar\", sin barra final) y creá docs/CNAME con el dominio. Si \"url\" queda vacía, se usa la dirección de GitHub Pages del repositorio.",
+  "url": "",
+  "empresa": {
+    "nombre": "DyScon S.A.",
+    "tipo_schema": "GeneralContractor",
+    "telefono": "+54 341 421-7667",
+    "calle": "Brown 2063, piso 2-4",
+    "ciudad": "Rosario",
+    "provincia": "Santa Fe",
+    "pais": "AR",
+    "horario": { "dias": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "desde": "08:00", "hasta": "17:00" },
+    "redes": [
+      "https://www.linkedin.com/company/dyscon-sa1/",
+      "https://www.instagram.com/dysconsa/"
+    ],
+    "imagen_compartir": "img/hero/poster.jpg"
+  }
+}

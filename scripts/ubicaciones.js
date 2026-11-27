@@ -53,6 +53,8 @@ const CIUDADES = {
 
 /* ---------- Utilidades ---------- */
 const sinTildes = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+// "Villa Gdor. Gálvez" -> "Villa Gobernador Gálvez" (con la abreviatura no se encontraba ni en la lista ni en OpenStreetMap)
+const expandirAbreviaturas = t => String(t || '').replace(/\bgdor\.?(?=\s|$)/gi, 'Gobernador').replace(/\bpcia\.?(?=\s|$)/gi, 'Provincia').replace(/\bsta\.?(?=\s|$)/gi, 'Santa').replace(/\s+/g, ' ').trim();
 const separar = ubicacion => String(ubicacion || '').split(/\s*·\s*/).map(s => s.trim()).filter(Boolean);
 const pausa = ms => new Promise(r => setTimeout(r, ms));
 
@@ -139,7 +141,8 @@ const limpiarDireccion = t => String(t).replace(/\b[A-Z]\d{4}[A-Z]{0,3}\b/g, ' '
 /* ---------- Decisión para una obra ----------
    buscar(consulta) devuelve [lat, lng], null (se buscó y no hay nada) o undefined (todavía no se buscó). */
 function ubicarObra(o, buscar, avisos) {
-  const [ciudad, provincia] = separar(o.ubicacion);
+  const [ciudadEscrita, provincia] = separar(o.ubicacion);
+  const ciudad = expandirAbreviaturas(ciudadEscrita);
   const centro = CIUDADES[sinTildes(ciudad)]
     || (ciudad ? buscar([ciudad, provincia, 'Argentina'].filter(Boolean).join(', ')) : null) || null;
 
