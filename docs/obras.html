@@ -17,7 +17,7 @@
 
   <link rel="preload" href="fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/styles.css?v=5">
+  <link rel="stylesheet" href="css/styles.css?v=6">
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
   <link rel="stylesheet" href="css/mapa.css">
   <!-- SEO:inicio -->
@@ -42,6 +42,12 @@
     </symbol>
     <symbol id="i-flecha" viewBox="0 0 24 24">
       <path d="M5 12h14M13 6l6 6-6 6" />
+    </symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24">
+      <path d="M6 9l6 6 6-6" />
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="M5 12.500l4.500 4.500L19 7.500" />
     </symbol>
     <symbol id="i-instagram" viewBox="0 0 24 24">
       <rect x="3" y="3" width="18" height="18" rx="5" />
@@ -139,14 +145,42 @@
 
           <div class="campo-filtro">
             <span class="filtros-rotulo" id="rotulo-estado">Estado</span>
-            <div class="segmentado" role="group" aria-labelledby="rotulo-estado">
-              <button type="button" class="filtro activo" data-grupo="estado" data-filtro="todos">Todas</button>
-              <button type="button" class="filtro" data-grupo="estado" data-filtro="inicio"><span
-                  class="punto punto--inicio punto--inline"></span> Iniciando</button>
-              <button type="button" class="filtro" data-grupo="estado" data-filtro="obra"><span
-                  class="punto punto--obra punto--inline"></span> En ejecución</button>
-              <button type="button" class="filtro" data-grupo="estado" data-filtro="terminado"><span
-                  class="punto punto--terminado punto--inline"></span> Terminadas</button>
+
+            <!-- Desplegable de estado: lo abre y cierra js/obras-lista.js; el filtrado lo hace js/main.js (botones .filtro) -->
+            <div class="desplegable" id="desplegable-estado">
+              <button type="button" class="desplegable-boton" id="boton-estado" aria-haspopup="listbox"
+                aria-expanded="false" aria-labelledby="rotulo-estado valor-estado">
+                <span class="desplegable-valor" id="valor-estado">Todas</span>
+                <svg class="icon desplegable-flecha" aria-hidden="true">
+                  <use href="#i-chevron" />
+                </svg>
+              </button>
+
+              <div class="desplegable-lista" id="lista-estado" role="listbox" aria-labelledby="rotulo-estado" hidden>
+                <button type="button" role="option" class="filtro desplegable-opcion activo" data-grupo="estado"
+                  data-filtro="todos" aria-selected="true"><span class="desplegable-texto">Todas</span><svg
+                    class="icon desplegable-check" aria-hidden="true">
+                    <use href="#i-check" />
+                  </svg></button>
+                <button type="button" role="option" class="filtro desplegable-opcion" data-grupo="estado"
+                  data-filtro="inicio" aria-selected="false"><span class="punto punto--inicio punto--inline"
+                    aria-hidden="true"></span><span class="desplegable-texto">Iniciando</span><svg
+                    class="icon desplegable-check" aria-hidden="true">
+                    <use href="#i-check" />
+                  </svg></button>
+                <button type="button" role="option" class="filtro desplegable-opcion" data-grupo="estado"
+                  data-filtro="obra" aria-selected="false"><span class="punto punto--obra punto--inline"
+                    aria-hidden="true"></span><span class="desplegable-texto">En ejecución</span><svg
+                    class="icon desplegable-check" aria-hidden="true">
+                    <use href="#i-check" />
+                  </svg></button>
+                <button type="button" role="option" class="filtro desplegable-opcion" data-grupo="estado"
+                  data-filtro="terminado" aria-selected="false"><span class="punto punto--terminado punto--inline"
+                    aria-hidden="true"></span><span class="desplegable-texto">Terminadas</span><svg
+                    class="icon desplegable-check" aria-hidden="true">
+                    <use href="#i-check" />
+                  </svg></button>
+              </div>
             </div>
           </div>
         </div>
@@ -245,8 +279,8 @@
 
   <script src="js/obras-data.js"></script>
   <script src="js/favoritos.js?v=5"></script>
-  <script src="js/obras-lista.js?v=6"></script>
-  <script src="js/main.js?v=6"></script>
+  <script src="js/obras-lista.js?v=7"></script>
+  <script src="js/main.js?v=7"></script>
   <script src="js/mapa-obras.js?v=6"></script>
   <script src="js/analitica.js" defer></script>
 </body>

@@ -106,7 +106,8 @@ if (botonesFiltro.length || selectsFiltro.length) {
     botonesFiltro.forEach(b => {
       const activo = (activos[grupoDe(b)] || 'todos') === b.dataset.filtro;
       b.classList.toggle('activo', activo);
-      b.setAttribute('aria-pressed', activo);
+      // Las opciones de un desplegable (role="option") usan aria-selected; los botones sueltos, aria-pressed
+      b.setAttribute(b.getAttribute('role') === 'option' ? 'aria-selected' : 'aria-pressed', activo);
     });
     selectsFiltro.forEach(s => { s.value = activos[grupoDe(s)] || 'todos'; });
 

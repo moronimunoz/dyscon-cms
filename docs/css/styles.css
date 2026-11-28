@@ -1584,10 +1584,8 @@ button {
     padding: .4rem .5rem;
   }
 
-  /* Estado: 4 botones en 2 filas de 2 */
-  .segmentado[aria-labelledby="rotulo-estado"] {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+  .desplegable {
+    width: 100%;
   }
 }
 
@@ -1849,5 +1847,145 @@ button {
   .fav-btn:hover,
   .fav-btn:active {
     transform: none;
+  }
+}
+
+/* ---------- Desplegable de Estado (obras.html): lista con el puntito de color de cada estado ---------- */
+.desplegable {
+  position: relative;
+  min-width: 15rem;
+}
+
+.desplegable-boton {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .6rem;
+  width: 100%;
+  padding: .6rem 1rem;
+  border: 1.5px solid var(--linea);
+  border-radius: 8px;
+  background: #fff;
+  font-size: .82rem;
+  font-weight: 600;
+  color: var(--teal-700);
+  text-align: left;
+  transition: border-color .3s, box-shadow .3s;
+}
+
+.desplegable-boton:hover,
+.desplegable.abierto .desplegable-boton {
+  border-color: var(--teal-500);
+}
+
+.desplegable.abierto .desplegable-boton {
+  border-color: var(--teal-700);
+  box-shadow: 0 0 0 3px rgba(48, 88, 90, .12);
+}
+
+.desplegable-valor {
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+}
+
+.desplegable-flecha {
+  width: 14px;
+  height: 14px;
+  stroke-width: 2.5;
+  transition: transform .25s;
+}
+
+.desplegable.abierto .desplegable-flecha {
+  transform: rotate(180deg);
+}
+
+.desplegable-lista {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  z-index: 50;
+  display: grid;
+  gap: 2px;
+  padding: 6px;
+  border: 1.5px solid var(--linea);
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 12px 28px rgba(27, 58, 60, .16);
+}
+
+.desplegable-lista:not([hidden]) {
+  animation: desplegar .15s ease-out;
+}
+
+@keyframes desplegar {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+}
+
+/* Cada opción reutiliza la clase .filtro (así la maneja main.js), pero con aspecto de fila de lista */
+.desplegable-opcion.filtro {
+  display: flex;
+  align-items: center;
+  gap: .7rem;
+  width: 100%;
+  padding: .6rem .8rem;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--teal-700);
+  text-align: left;
+}
+
+.desplegable-opcion.filtro:hover,
+.desplegable-opcion.filtro:focus-visible {
+  background: var(--teal-100);
+}
+
+.desplegable-opcion.filtro:focus-visible {
+  outline: 2px solid var(--teal-500);
+  outline-offset: -2px;
+}
+
+.desplegable-opcion.filtro.activo {
+  background: var(--teal-100);
+  color: var(--teal-700);
+}
+
+.desplegable-texto {
+  flex: 1;
+}
+
+.desplegable-check {
+  width: 16px;
+  height: 16px;
+  stroke-width: 2.5;
+  visibility: hidden;
+}
+
+.desplegable-opcion.activo .desplegable-check {
+  visibility: visible;
+}
+
+/* Los puntos acá van alineados con el texto (sin el desplazamiento que usaban en los botones) */
+.desplegable .punto {
+  display: inline-block;
+  transform: none;
+}
+
+.desplegable .punto--inicio,
+.desplegable .punto--terminado {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .25);
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .desplegable-lista:not([hidden]),
+  .desplegable-flecha {
+    animation: none;
+    transition: none;
   }
 }

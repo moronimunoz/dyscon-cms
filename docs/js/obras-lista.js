@@ -1,5 +1,5 @@
 /* Arma las tarjetas de obras a partir de obras-data.js. Se usa en dos páginas:
-   - obras.html (#lista-obras): todas las obras, más los botones de filtro por categoría.
+   - obras.html (#lista-obras): todas las obras, más los filtros (categoría, tipo y el desplegable de estado).
    - index.html (#obras-destacadas): solo las obras que tienen "destacada" en OBRAS.
      destacada: true  -> aparece (en el orden en que está escrita en OBRAS)
      destacada: 1, 2… -> aparece y el número define el orden (1 va primera) */
@@ -93,6 +93,64 @@
       opcionFavoritos();
       document.addEventListener('favoritos-cambiaron', opcionFavoritos);   // js/favoritos.js
     }
+  }
+
+  // ---------- obras.html: desplegable de Estado ----------
+  // El HTML trae las opciones como botones .filtro (data-grupo="estado"); el filtrado lo hace js/main.js.
+  // Acá solo se abre/cierra la lista, se maneja el teclado y se muestra en el botón la opción elegida
+  // (con su puntito de color). Se actualiza cada vez que main.js avisa que cambiaron los filtros
+  // (al elegir una opción, al quitar la etiqueta, con "Borrar filtros" o si se entra con ?estado=obra).
+  const desplegable = document.getElementById('desplegable-estado');
+  if (desplegable) {
+    const boton = desplegable.querySelector('.desplegable-boton');
+    const panel = desplegable.querySelector('.desplegable-lista');
+    const valor = desplegable.querySelector('.desplegable-valor');
+    const opciones = [...panel.querySelectorAll('[role="option"]')];
+    const elegida = () => opciones.find(o => o.classList.contains('activo')) || opciones[0];
+
+    const abrir = () => {
+      panel.hidden = false;
+      desplegable.classList.add('abierto');
+      boton.setAttribute('aria-expanded', 'true');
+      elegida().focus();
+    };
+    const cerrar = (devolverFoco) => {
+      if (panel.hidden) return;
+      panel.hidden = true;
+      desplegable.classList.remove('abierto');
+      boton.setAttribute('aria-expanded', 'false');
+      if (devolverFoco) boton.focus();
+    };
+
+    boton.addEventListener('click', () => (panel.hidden ? abrir() : cerrar(false)));
+    boton.addEventListener('keydown', e => {
+      if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); if (panel.hidden) abrir(); }
+    });
+
+    // Elegir una opción: main.js aplica el filtro; acá solo se cierra la lista
+    panel.addEventListener('click', e => { if (e.target.closest('[role="option"]')) cerrar(true); });
+    panel.addEventListener('keydown', e => {
+      const i = opciones.indexOf(document.activeElement);
+      const ir = n => { e.preventDefault(); opciones[(n + opciones.length) % opciones.length].focus(); };
+      if (e.key === 'ArrowDown') ir(i + 1);
+      else if (e.key === 'ArrowUp') ir(i - 1);
+      else if (e.key === 'Home') ir(0);
+      else if (e.key === 'End') ir(opciones.length - 1);
+      else if (e.key === 'Escape') { e.preventDefault(); cerrar(true); }
+      else if (e.key === 'Tab') cerrar(false);
+    });
+
+    // Clic (o toque) fuera del desplegable
+    document.addEventListener('click', e => { if (!desplegable.contains(e.target)) cerrar(false); });
+
+    // Muestra en el botón la opción elegida, con su punto de color si lo tiene
+    const mostrarElegida = () => {
+      const op = elegida();
+      const punto = op.querySelector('.punto');
+      valor.replaceChildren(...(punto ? [punto.cloneNode()] : []), op.querySelector('.desplegable-texto').textContent);
+    };
+    document.addEventListener('filtros-aplicados', mostrarElegida);   // lo dispara js/main.js
+    mostrarElegida();
   }
 
   // ---------- index.html: obras destacadas ----------
