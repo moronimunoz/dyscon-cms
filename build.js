@@ -300,6 +300,22 @@ PAGINAS_FIJAS.forEach(archivo => {
   fs.writeFileSync(path.join(DOCS, archivo), html);
 });
 
+/* ---------- Datos del sitio para el navegador (js/sitio-data.js) ----------
+   Salen de config/sitio.json: el WhatsApp (si está vacío NO se muestra el botón) y el mail de contacto de la página Contacto. */
+{
+  const e = CONFIG.empresa || {};
+  let whatsapp = String(e.whatsapp || '').replace(/[\s+()\-.]/g, '');
+  if (whatsapp && !/^[1-9]\d{9,14}$/.test(whatsapp)) {
+    avisos.push(`El WhatsApp de config/sitio.json ("${e.whatsapp}") no es válido: va con código de país y sin 0 ni 15 (Argentina, celular: 549 + código de área + número, ej. 5493415551234). El botón no se muestra.`);
+    whatsapp = '';
+  } else if (/^54(?!9)/.test(whatsapp)) {
+    avisos.push(`El WhatsApp de config/sitio.json ("${e.whatsapp}") empieza con 54 pero sin el 9: en Argentina los celulares van como 549 + código de área + número.`);
+  }
+  const datosSitio = { whatsapp, whatsappMensaje: String(e.whatsapp_mensaje || ''), correo: String(e.correo || '') };
+  fs.writeFileSync(path.join(DOCS, 'js/sitio-data.js'),
+    '// GENERADO por build.js a partir de config/sitio.json. No editar a mano.\nwindow.SITIO = ' + JSON.stringify(datosSitio) + ';\n');
+}
+
 // Controles de calidad: se informan como avisos en la pestaña Actions de GitHub
 const existe = r => fs.existsSync(path.join(DOCS, r));
 OBRAS.forEach(o => {

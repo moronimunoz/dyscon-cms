@@ -1994,3 +1994,36 @@ button {
     transition: none;
   }
 }
+
+/* ---------- Botón flotante de WhatsApp ----------
+   Lo crea js/main.js solo si config/sitio.json tiene un número en "whatsapp". El visor de fotos (<dialog>) queda por encima. */
+.whatsapp-flotante {
+  position: fixed;
+  right: calc(1rem + env(safe-area-inset-right, 0px));
+  bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+  z-index: 40;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-width: 3.5rem;
+  min-height: 3.5rem;
+  padding: 0.75rem;
+  border-radius: 999px;
+  background: #0f7a6b;               /* contraste 5,2:1 con el texto blanco */
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.whatsapp-flotante svg { width: 1.75rem; height: 1.75rem; flex: none; }
+.whatsapp-flotante span { display: none; }
+.whatsapp-flotante:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35); }
+.whatsapp-flotante:focus-visible { outline: 3px solid #fff; outline-offset: 2px; box-shadow: 0 0 0 6px #0f7a6b; }
+@media (min-width: 761px) {
+  .whatsapp-flotante { padding: 0.75rem 1.25rem; }
+  .whatsapp-flotante span { display: inline; }
+}
+@media (prefers-reduced-motion: reduce) { .whatsapp-flotante { transition: none; } .whatsapp-flotante:hover { transform: none; } }
+@media print { .whatsapp-flotante { display: none; } }

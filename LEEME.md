@@ -11,7 +11,7 @@ ubica las obras nuevas en el mapa, corre `build.js` (regenera las páginas de ca
 `docs/js/novedades-data.js`, las cifras de `docs/nosotros.html`, el sitemap y el robots) y GitHub Pages lo publica.
 Tarda de 2 a 4 minutos (en el navegador, Ctrl+F5 para ver lo último).
 
-**No editar a mano:** `docs/js/obras-data.js`, `docs/js/novedades-data.js`, las páginas `obra-*.html` / `novedad-*.html`
+**No editar a mano:** `docs/js/obras-data.js`, `docs/js/novedades-data.js`, `docs/js/sitio-data.js`, las páginas `obra-*.html` / `novedad-*.html`
 y las carpetas `docs/img/og/` (se pisan en cada corrida). Los datos de antes de la migración están en `legacy/`.
 
 **Dirección del sitio y datos de la empresa (`config/sitio.json`):** de ahí salen la dirección pública (canonical de todas
@@ -22,6 +22,12 @@ las páginas, sitemap, robots, vista previa al compartir) y los datos de la empr
 crear `docs/CNAME`: con publicación por Actions, GitHub lo ignora. Un solo cambio de `url` actualiza todas las páginas.
 Las páginas fijas (inicio, obras, novedades, nosotros, contacto) toman su `<title>` y `description` del propio HTML;
 `build.js` completa el bloque entre `<!-- SEO:inicio -->` y `<!-- SEO:fin -->` (no editarlo a mano).
+
+**WhatsApp y mail de contacto:** también salen de `config/sitio.json` (`empresa.whatsapp`, `empresa.whatsapp_mensaje` y `empresa.correo`);
+`build.js` los copia a `docs/js/sitio-data.js` y `docs/js/main.js` los usa. **Sin número en `whatsapp`, el botón flotante no aparece.**
+Para encenderlo cuando haya un número oficial: `GUIA-WHATSAPP.md`. El mail de la página Contacto está comentado en `contacto.html`
+y solo se muestra si se lo descomenta y se completa `correo`. Las cuentas de Formspree, Turnstile y Umami (hoy personales) se pasan
+a la empresa con `CUENTAS-DE-LA-EMPRESA.md`.
 
 **Borradores:** una obra o novedad con "Publicada en el sitio" desmarcado queda guardada pero no se ve en la página.
 

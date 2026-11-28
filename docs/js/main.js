@@ -260,11 +260,28 @@ if (videoPortada) {
 }
 
 // ---------- Email de contacto protegido contra spam ----------
+// El mail sale de config/sitio.json ("correo"), que build.js copia a js/sitio-data.js.
+// Hoy el bloque del mail está comentado en contacto.html; para mostrarlo: descomentarlo y completar "correo".
 const enlaceEmail = document.getElementById('email-contacto');
+const correoContacto = ((window.SITIO && window.SITIO.correo) || '').trim();
 
-if (enlaceEmail) {
-  const usuario = 'dysconsa';
-  const dominio = 'dysconsa.com.ar';
-  enlaceEmail.href = 'mailto:' + usuario + '@' + dominio;
-  enlaceEmail.textContent = usuario + '@' + dominio;
+if (enlaceEmail && correoContacto) {
+  enlaceEmail.href = 'mailto:' + correoContacto;
+  enlaceEmail.textContent = correoContacto;
 }
+
+// ---------- Botón flotante de WhatsApp ----------
+// Se muestra SOLO si config/sitio.json tiene un número en "whatsapp" (ver GUIA-WHATSAPP.md). Sin número, no aparece.
+(function () {
+  const sitio = window.SITIO || {};
+  if (!/^[1-9]\d{9,14}$/.test(sitio.whatsapp || '') || document.querySelector('.whatsapp-flotante')) return;
+  const boton = document.createElement('a');
+  boton.className = 'whatsapp-flotante';
+  boton.href = 'https://wa.me/' + sitio.whatsapp + (sitio.whatsappMensaje ? '?text=' + encodeURIComponent(sitio.whatsappMensaje) : '');
+  boton.target = '_blank';
+  boton.rel = 'noopener';
+  boton.setAttribute('aria-label', 'Escribinos por WhatsApp');
+  boton.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' +
+    '<path d="M7.9 20A9 9 0 1 0 4 16.1L2 22z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.3-2-1-.9.7a3.5 3.5 0 0 1-1.7-1.7l.7-.9-1-2z"/></svg><span>WhatsApp</span>';
+  document.body.appendChild(boton);
+})();

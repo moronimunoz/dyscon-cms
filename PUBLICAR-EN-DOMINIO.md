@@ -47,7 +47,7 @@ no hay que tocar nada para que empiece a medir ahí.
 
 ## 4. Servicios externos (verificar ANTES de anunciar el sitio)
 
-Estos no se arreglan con código; dependen de cuentas de terceros.
+Estos no se arreglan con código; dependen de cuentas de terceros. Cómo pasarlos a cuentas de la empresa: `CUENTAS-DE-LA-EMPRESA.md`.
 
 - [ ] **Cloudflare Turnstile** (antispam del formulario, sitekey `0x4AAAAAAFeVDfWm08bzI2Q-`): en el panel de Cloudflare,
       agregar `dysconsa.com.ar` y `www.dysconsa.com.ar` a los dominios permitidos del widget. Si no está permitido, el
@@ -56,7 +56,7 @@ Estos no se arreglan con código; dependen de cuentas de terceros.
       programador, pasarlo a un mail de la empresa) y que no tenga restricción de dominio que bloquee el nuevo.
 - [ ] **Umami**: el *Website ID* cargado en `docs/js/analitica.js` pertenece a la cuenta que lo creó. Confirmar que sea del cliente
       (o crear uno nuevo y reemplazar el ID) y que el dominio del sitio en Umami sea `dysconsa.com.ar`.
-- [ ] **Mail de contacto**: `docs/js/main.js` arma el mail `dysconsa@dysconsa.com.ar`. Confirmar que exista y que alguien lo lea.
+- [ ] **Mail de contacto**: hoy no se muestra ningún mail en la página Contacto (el bloque está comentado en `docs/contacto.html`). Si se quiere mostrar uno, descomentarlo y completar `empresa.correo` en `config/sitio.json`; usar una dirección que exista y que alguien lea.
 
 ## 5. Verificación después de publicar
 
