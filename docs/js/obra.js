@@ -124,14 +124,14 @@
   const enlaceMapa = puntosMapa.length
     ? `https://www.openstreetmap.org/?mlat=${puntosMapa[0].coords[0]}&amp;mlon=${puntosMapa[0].coords[1]}#map=16/${puntosMapa[0].coords[0]}/${puntosMapa[0].coords[1]}`
     : `https://www.openstreetmap.org/search?query=${encodeURIComponent(textoMapa)}`;
-  const avisoAprox = puntosMapa.length && puntosMapa.every(p => p.aprox) ? '<p class="sub">Ubicación aproximada.</p>' : '';
+  const avisoAprox = puntosMapa.length && puntosMapa.every(p => p.aprox) ? '<p class="mapa-aprox">Ubicación aproximada</p>' : '';
   const esCodigoPlus = /^[A-Z0-9]{4,}\+[A-Z0-9]{2,}/.test(o.mapa || '');   // "X98V+JHG ..." no es una dirección legible
   const sonCoordenadas = /^\s*-?\d+(\.\d+)?\s*,\s*-?\d+(\.\d+)?\s*$/.test(o.mapa || '');
   const direccion = (o.direccion && o.direccion.trim()) || ((o.mapa && !esCodigoPlus && !sonCoordenadas) ? o.mapa : o.ubicacion);
 
   const lateral = `<aside class="obra-lateral">
       ${modalidadEnBarra ? '' : `<div><p class="obra-rotulo">Modalidad</p><p class="valor">${esc(modalidad.valor)}</p>${modalidad.sub ? `<p class="sub">${esc(modalidad.sub)}</p>` : ''}</div>`}
-      ${textoMapa ? `<div><p class="obra-rotulo">Ubicación</p>${puntosMapa.length ? `<div class="mapa"><div class="mapa-ficha" id="mapa-ficha" role="region" aria-label="Mapa: ${esc(o.nombre)}"></div></div>` : ''}${direccion ? `<p class="sub">${esc(direccion)}</p>` : ''}${avisoAprox}<p class="sub"><a class="mapa-enlace" href="${enlaceMapa}" target="_blank" rel="noopener">Ver en OpenStreetMap</a></p></div>` : ''}
+      ${textoMapa ? `<div><p class="obra-rotulo">Ubicación</p>${puntosMapa.length ? `<div class="mapa"><div class="mapa-ficha" id="mapa-ficha" role="region" aria-label="Mapa: ${esc(o.nombre)}"></div></div>` : ''}<div class="mapa-pie"><span class="mapa-pie-pin" aria-hidden="true"><svg class="icon"><use href="#i-pin"/></svg></span><div class="mapa-pie-texto">${direccion ? `<p class="mapa-direccion">${esc(direccion)}</p>` : ''}${avisoAprox}<a class="mapa-enlace" href="${enlaceMapa}" target="_blank" rel="noopener">Ver en OpenStreetMap <svg class="icon" aria-hidden="true"><use href="#i-flecha"/></svg></a></div></div></div>` : ''}
       <a href="contacto.html" class="btn btn--teal obra-cta" data-evento="Consulta por obra similar">Consultar por una obra similar</a>
     </aside>`;
 

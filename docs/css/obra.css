@@ -188,7 +188,9 @@
 .mapa-ficha {
   width: 100%;
   height: 340px;
-  border-radius: 6px;
+  border-radius: 10px;
+  border: 1px solid var(--linea);
+  box-shadow: 0 6px 18px rgba(27, 58, 60, .12);
   background: var(--teal-100);
   isolation: isolate;
   /* los niveles internos de Leaflet no pasan por encima del menú */
@@ -200,9 +202,82 @@
   font-size: .9rem;
 }
 
-.mapa-enlace {
+/* Dirección y enlace debajo del mapa */
+.mapa-pie {
+  display: flex;
+  align-items: flex-start;
+  gap: .8rem;
+  margin-top: 1rem;
+}
+
+.mapa-pie-pin {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--teal-100);
   color: var(--teal-700);
-  text-decoration: underline;
+}
+
+.mapa-pie-pin .icon {
+  width: 20px;
+  height: 20px;
+}
+
+.mapa-pie-texto {
+  display: grid;
+  justify-items: start;
+  gap: .6rem;
+  min-width: 0;
+}
+
+.mapa-direccion {
+  margin: 0;
+  font-size: .95rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--teal-900);
+}
+
+.mapa-aprox {
+  margin: 0;
+  padding: .15rem .6rem;
+  border-radius: 999px;
+  background: var(--teal-100);
+  font-size: .72rem;
+  font-weight: 600;
+  color: var(--teal-700);
+}
+
+.mapa-enlace {
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  padding: .45rem 1rem;
+  border: 1.5px solid var(--teal-700);
+  border-radius: 999px;
+  font-size: .8rem;
+  font-weight: 600;
+  color: var(--teal-700);
+  text-decoration: none;
+  transition: background .2s, color .2s;
+}
+
+.mapa-enlace .icon {
+  transition: transform .2s;
+}
+
+.mapa-enlace:hover,
+.mapa-enlace:focus-visible {
+  background: var(--teal-700);
+  color: #fff;
+}
+
+.mapa-enlace:hover .icon,
+.mapa-enlace:focus-visible .icon {
+  transform: translateX(4px);
 }
 
 .pin-ficha {
@@ -624,8 +699,8 @@
 
 .obra-bloque h2 span {
   font-size: .875rem;
-  font-weight: 400;
-  color: var(--gris);
+  font-weight: 700;
+  color: var(--teal-700);
 }
 
 .obra-bloque .video {
