@@ -300,6 +300,34 @@ PAGINAS_FIJAS.forEach(archivo => {
   fs.writeFileSync(path.join(DOCS, archivo), html);
 });
 
+/* ---------- Pie de página (ciudad y redes) desde config/sitio.json ----------
+   Se rellena lo que hay entre <!-- PIE-DATOS:inicio --> y <!-- PIE-DATOS:fin -->.
+   Incluye 404.html, obra.html y novedad.html: las dos últimas son plantillas, así que
+   este bloque tiene que correr ANTES de leerlas más abajo (para que las obra-*.html y
+   novedad-*.html salgan con el pie ya armado). */
+const PAGINAS_CON_PIE = [...PAGINAS_FIJAS, '404.html', 'obra.html', 'novedad.html'];
+const ICONO_RED = [['linkedin.com', 'i-linkedin', 'LinkedIn'], ['instagram.com', 'i-instagram', 'Instagram']];
+function htmlPie() {
+  const e = CONFIG.empresa || {};
+  const lugar = [e.ciudad, e.provincia, e.pais_nombre].filter(Boolean).join(' · ');
+  const partes = [];
+  if (lugar) partes.push(`<span><svg class="icon"><use href="#i-pin" /></svg> ${esc(lugar)}</span>`);
+  (e.redes || []).forEach(u => {
+    const url = enlaceSeguro(u);
+    if (!url) return;
+    let host = '';
+    try { host = new URL(url).hostname.toLowerCase(); } catch { /* sin host válido */ }
+    const red = ICONO_RED.find(r => host === r[0] || host.endsWith('.' + r[0]));
+    if (!red) { avisos.push(`La red "${u}" de config/sitio.json no tiene ícono en el pie (solo LinkedIn e Instagram): no se muestra.`); return; }
+    partes.push(`<a href="${esc(url)}" aria-label="${red[2]} de DyScon" target="_blank" rel="noopener"><svg class="icon"><use href="#${red[1]}" /></svg></a>`);
+  });
+  return '\n        ' + partes.join('\n        ') + '\n      ';
+}
+PAGINAS_CON_PIE.forEach(archivo => {
+  if (!fs.existsSync(path.join(DOCS, archivo))) return;
+  fs.writeFileSync(path.join(DOCS, archivo), entreMarcas(leer(archivo), 'PIE-DATOS', htmlPie(), archivo, avisos));
+});
+
 /* ---------- Datos del sitio para el navegador (js/sitio-data.js) ----------
    Salen de config/sitio.json: el WhatsApp (si está vacío NO se muestra el botón) y el mail de contacto de la página Contacto. */
 {

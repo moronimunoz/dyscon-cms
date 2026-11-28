@@ -9,6 +9,7 @@
     "ciudad": "Rosario",
     "provincia": "Santa Fe",
     "pais": "AR",
+    "pais_nombre": "Argentina",
     "horario": {
       "dias": [
         "Monday",
