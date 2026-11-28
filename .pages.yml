@@ -191,7 +191,7 @@ content:
           multiple:
             max: 60
           unique: true
-        description: "La primera foto es la principal. Formato .jpg, máximo 2 MB por foto (más pesadas dan error: achicalas antes en squoosh.app). El sitio las prepara y publica solo (unos 6 a 8 minutos desde el último guardado)."
+        description: "La primera foto es la principal. Formato .jpg, máximo 2 MB por foto (más pesadas dan error: achicalas antes en squoosh.app). El sitio las prepara y publica solo (unos 5 a 6 minutos desde el último guardado; con muchas fotos puede tardar más)."
       - name: videos
         label: Videos
         type: object
@@ -525,7 +525,7 @@ content:
           - name: whatsapp
             label: Número de WhatsApp
             type: string
-            description: "Con código de país; el formato exacto está en GUIA-WHATSAPP.md. Si lo dejás vacío, el botón de WhatsApp NO se muestra."
+            description: "Celular de Argentina: 549 + código de área sin 0 + número sin 15. Ej: 5493415551234 (se aceptan espacios, guiones o +). Si lo dejás vacío o con otro formato, el botón de WhatsApp NO se muestra."
           - name: whatsapp_mensaje
             label: Mensaje de saludo de WhatsApp
             type: string

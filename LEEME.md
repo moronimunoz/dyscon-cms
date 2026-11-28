@@ -10,7 +10,7 @@ cuenta empieza de nuevo y se publica una sola vez). También se puede correr a m
 *Generar páginas* > *Run workflow*). El flujo optimiza las fotos,
 ubica las obras nuevas en el mapa, corre `build.js` (regenera las páginas de cada obra/novedad, `docs/js/obras-data.js`,
 `docs/js/novedades-data.js`, las cifras de `docs/nosotros.html`, el sitemap y el robots) y GitHub Pages lo publica.
-Desde el último guardado tarda unos 6 a 8 minutos (4 de espera y 2 a 4 de armado y publicación; en el navegador, Ctrl+F5 para ver lo último).
+Desde el último guardado tarda unos 5 a 6 minutos (4 de espera y 1 a 2 de armado y publicación; en el navegador, Ctrl+F5 para ver lo último).
 
 **No editar a mano:** `docs/js/obras-data.js`, `docs/js/novedades-data.js`, `docs/js/sitio-data.js`, las páginas `obra-*.html` / `novedad-*.html`
 y las carpetas `docs/img/og/` (se pisan en cada corrida). Los datos de antes de la migración están en `legacy/`.
