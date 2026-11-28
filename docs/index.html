@@ -122,9 +122,10 @@
     <!-- HERO CON SLIDER -->
     <section class="hero" id="inicio" aria-label="Presentación">
       <div class="slides">
-        <video autoplay muted loop playsinline preload="auto" poster="img/hero/poster.jpg">
-          <source src="video/portada.mp4" type="video/mp4">
-        </video>
+        <!-- El video se carga por JS (js/main.js) cuando la página ya terminó de cargar: en celulares usa una versión liviana
+             y no se descarga con "ahorro de datos" o conexión lenta. Mientras tanto (o sin JS) se ve la foto de portada. -->
+        <video autoplay muted loop playsinline preload="none" poster="img/hero/poster.jpg"
+          data-src="video/portada.mp4" data-src-movil="video/portada-movil.mp4"></video>
       </div>
 
       <div class="hero-contenido">
@@ -389,7 +390,7 @@
   <script src="js/favoritos-fondo.js?v=1"></script>
   <script src="js/novedades-data.js"></script>
   <script src="js/novedades-lista.js"></script>
-  <script src="js/main.js?v=5"></script>
+  <script src="js/main.js?v=8"></script>
   <script src="js/analitica.js" defer></script>
 </body>
 

@@ -228,16 +228,34 @@ if (heroSec && heroTxt) {
   desvanecer();
 }
 
-// Video de portada: pausa el video cuando ya bajaste y no se ve la portada (ahorra batería y datos en celulares)
-const videoPortada = document.querySelector('.slides video');
+// Video de portada.
+//  - Se carga recién cuando la página terminó de cargar (no compite con lo importante).
+//  - En pantallas chicas usa una versión liviana (portada-movil.mp4, ~1,5 MB en vez de ~4,7 MB).
+//  - Con "ahorro de datos", conexión 2G/3G o "reducir movimiento" no se descarga: queda la foto de portada.
+//  - Se pausa cuando ya no se ve la portada (ahorra batería y datos).
+const videoPortada = document.querySelector('.slides video[data-src]');
 if (videoPortada) {
-  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    videoPortada.pause();
-  } else if (heroSec) {
-    new IntersectionObserver(([e]) => {
-      if (e.isIntersecting) videoPortada.play().catch(() => { });
-      else videoPortada.pause();
-    }).observe(heroSec);
+  const conexion = navigator.connection || {};
+  const sinMovimiento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const conexionLenta = conexion.saveData === true || /(^|-)(2g|3g)$/.test(conexion.effectiveType || '');
+
+  if (!sinMovimiento && !conexionLenta) {
+    const cargarVideo = () => {
+      const chico = window.matchMedia('(max-width: 760px)').matches;
+      videoPortada.src = (chico && videoPortada.dataset.srcMovil) || videoPortada.dataset.src;
+      videoPortada.load();
+      videoPortada.play().catch(() => { });
+    };
+    if (document.readyState === 'complete') cargarVideo();
+    else window.addEventListener('load', cargarVideo, { once: true });
+
+    if (heroSec) {
+      new IntersectionObserver(([e]) => {
+        if (!videoPortada.src) return;                     // todavía no se cargó
+        if (e.isIntersecting) videoPortada.play().catch(() => { });
+        else videoPortada.pause();
+      }).observe(heroSec);
+    }
   }
 }
 

@@ -82,7 +82,7 @@ const NOVEDADES = [
       "2026_03_21_nodo/mwctadoi-avxj0oxl.jpeg"
     ],
     "video": {
-      "src": "novedades/nodo.mp4",
+      "src": "obras/nodo.mp4",
       "poster": "2026_03_21_nodo/poster.jpg"
     }
   },

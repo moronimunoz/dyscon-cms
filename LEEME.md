@@ -31,6 +31,16 @@ Las páginas fijas (inicio, obras, novedades, nosotros, contacto) toman su `<tit
 
 **Obras relacionadas y anterior/siguiente.** Las calcula `build.js` (misma categoría, ciudad y tipo) y las dibuja `docs/js/obra.js`.
 
+**Video de portada y peso del sitio.** El video del inicio se carga por JS cuando la página terminó de cargar (`docs/js/main.js`):
+en pantallas de hasta 760 px usa `docs/video/portada-movil.mp4` (~1,5 MB) y en las demás `docs/video/portada.mp4` (~4,7 MB). Con
+"ahorro de datos", conexión 2G/3G o "reducir movimiento" no se descarga y se ve la foto de portada. **Si se cambia el video, hay que
+reemplazar los dos.** Para generar la versión de celulares: `ffmpeg -i portada.mp4 -vf scale=854:-2 -c:v libx264 -preset slow -crf 28 -pix_fmt yuv420p -an -movflags +faststart portada-movil.mp4`.
+Los videos de obras y novedades se cargan solo al apretar *play* (`preload="metadata"`). Para que un mismo video no quede guardado dos veces,
+las obras y novedades pueden apuntar al mismo archivo de `docs/video/`.
+**Archivos sin uso:** `node scripts/limpiar-medios.js` muestra qué fotos y videos de `docs/img/obras`, `docs/img/novedades` y `docs/video`
+no usa ninguna obra ni novedad (no borra nada); con `--aplicar` los borra (queda en el historial de Git). Revisar la lista antes: un video
+sin uso puede ser uno que falta vincular a su obra.
+
 **Analítica.** Está configurada con Umami en `docs/js/analitica.js` (`CONFIG.proveedor`; también admite Plausible o GA4) y **solo mide en los dominios de `CONFIG.dominios`** (hoy `dysconsa.com.ar` y `www.dysconsa.com.ar`): las visitas a la dirección de pruebas de GitHub no se cuentan. No mide en pruebas locales ni con "No rastrear". Registra llamadas, mails, WhatsApp, PDF, redes, formulario enviado, mapa y páginas 404.
 
 **Cifras y línea de tiempo del inicio.** Salen del panel: *Cifras de la empresa* (casilla "Mostrar en el inicio") y *Línea de tiempo (inicio)*. `build.js` reescribe lo que está entre las marcas `<!-- ...:inicio -->` y `<!-- ...:fin -->` de `docs/index.html`: no las borres.
