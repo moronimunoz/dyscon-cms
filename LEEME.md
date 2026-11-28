@@ -53,6 +53,9 @@ las obras y novedades pueden apuntar al mismo archivo de `docs/video/`.
 no usa ninguna obra ni novedad (no borra nada); con `--aplicar` los borra (queda en el historial de Git); con `--sin-videos` deja los videos y toca solo fotos. Revisar la lista antes: un video
 sin uso puede ser uno que falta vincular a su obra.
 
+**Ordenar las fotos de obras por carpeta:** el panel guarda las fotos nuevas sueltas en `docs/img/obras/`, con nombre al azar, y con el tiempo se desordenan. Para ordenarlas, una carpeta por obra, está el flujo *Ordenar fotos de obras* (pestaña *Actions* > *Ordenar fotos de obras* > *Run workflow*; usa `organizar-fotos.js`).
+**Probalo siempre primero con "aplicar" SIN tildar**: solo muestra en el registro lo que movería y no cambia nada. Con "aplicar" tildado mueve las fotos, corrige las rutas en `content/obras/*.json`, regenera el sitio y guarda todo (queda en el historial de Git).
+
 **Analítica.** Está configurada con Umami en `docs/js/analitica.js` (`CONFIG.proveedor`; también admite Plausible o GA4) y **solo mide en los dominios de `CONFIG.dominios`** (hoy `dysconsa.com.ar` y `www.dysconsa.com.ar`): las visitas a la dirección de pruebas de GitHub no se cuentan. No mide en pruebas locales ni con "No rastrear". Registra llamadas, mails, WhatsApp, PDF, redes, formulario enviado, mapa y páginas 404.
 
 **Cifras y línea de tiempo del inicio.** Salen del panel: *Cifras de la empresa* (casilla "Mostrar en el inicio") y *Línea de tiempo (inicio)*. `build.js` reescribe lo que está entre las marcas `<!-- ...:inicio -->` y `<!-- ...:fin -->` de `docs/index.html`: no las borres.
