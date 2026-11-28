@@ -29,7 +29,7 @@ Para encenderlo cuando haya un número oficial: `GUIA-WHATSAPP.md`. El mail de l
 y solo se muestra si se lo descomenta y se completa `correo`. Las cuentas de Formspree, Turnstile y Umami (hoy personales) se pasan
 a la empresa con `CUENTAS-DE-LA-EMPRESA.md`.
 
-**Borradores:** una obra o novedad con "Publicada en el sitio" desmarcado queda guardada pero no se ve en la página.
+**Borradores:** una obra o novedad con "Publicada en el sitio" desmarcado queda guardada pero no se ve en la página. Para ver qué le falta a cada obra en borrador: `node scripts/listar-borradores.js` (o con `--guardar`, que escribe `BORRADORES-PENDIENTES.md`; la lista se vuelve a generar a mano).
 
 ## Funciones agregadas (mapa, analítica, cifras, 404, tipografía)
 
