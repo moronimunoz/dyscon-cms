@@ -4,12 +4,13 @@
 - `content/obras/*.json` · `content/novedades/*.json` · `content/empresa/cifras.json` · `content/inicio/*.json` (orden de secciones y proyecto destacado)
 - Las fotos y videos que se suben van a `docs/img/obras/`, `docs/img/novedades/` y `docs/video/`.
 
-**Publicación:** guardar en el panel (obras, novedades, fotos) **no publica nada por sí solo**: los cambios se acumulan en el
-repositorio. Para que salgan en el sitio hay que correr el flujo "Generar páginas" a mano (pestaña *Actions* >
-*Generar páginas* > *Run workflow*), o subir un cambio de código/páginas, que lo dispara solo. El flujo optimiza las fotos,
+**Publicación:** guardar en el panel (obras, novedades, fotos), o subir un cambio de código, páginas, fotos, videos o PDF,
+**publica solo**: el flujo "Generar páginas" espera 4 minutos desde el último cambio (si llega otro durante la espera, la
+cuenta empieza de nuevo y se publica una sola vez). También se puede correr a mano, sin espera (pestaña *Actions* >
+*Generar páginas* > *Run workflow*). El flujo optimiza las fotos,
 ubica las obras nuevas en el mapa, corre `build.js` (regenera las páginas de cada obra/novedad, `docs/js/obras-data.js`,
 `docs/js/novedades-data.js`, las cifras de `docs/nosotros.html`, el sitemap y el robots) y GitHub Pages lo publica.
-Tarda de 2 a 4 minutos (en el navegador, Ctrl+F5 para ver lo último).
+Desde el último guardado tarda unos 6 a 8 minutos (4 de espera y 2 a 4 de armado y publicación; en el navegador, Ctrl+F5 para ver lo último).
 
 **No editar a mano:** `docs/js/obras-data.js`, `docs/js/novedades-data.js`, `docs/js/sitio-data.js`, las páginas `obra-*.html` / `novedad-*.html`
 y las carpetas `docs/img/og/` (se pisan en cada corrida). Los datos de antes de la migración están en `legacy/`.
