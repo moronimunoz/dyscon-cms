@@ -383,7 +383,7 @@ const OBRAS = [
     ],
     "video": {
       "src": "obras/up.mp4",
-      "poster": "unidad-penitenciaria-15/mw48512u-uf2iwa27.jpg"
+      "poster": "unidad-penitenciaria-15/00.jpg"
     },
     "coords": [
       -33.097313,
@@ -425,7 +425,7 @@ const OBRAS = [
     ],
     "video": {
       "src": "obras/up.mp4",
-      "poster": "unidad-penitenciaria-8/mw484i20-kjet3k3t.jpg"
+      "poster": "unidad-penitenciaria-15/00.jpg"
     },
     "coords": [
       -33.097313,
@@ -866,8 +866,8 @@ const OBRAS = [
     "datos": [
       "Plazo: Agosto 2025 - Junio 2026 "
     ],
-    "miniatura": "mw7e2z6m-arobkotx.jpeg",
-    "portada": "mw7e3266-j9dte8yv.jpeg",
+    "miniatura": "mw7e2tuc-kw4usbh0.jpeg",
+    "portada": "mw7e2l3i-b00mi4ps.jpeg",
     "fotos": [
       "mw7e2tuc-kw4usbh0.jpeg",
       "mw7e2l3i-b00mi4ps.jpeg",
@@ -947,8 +947,8 @@ const OBRAS = [
     "datos": [
       "Plazo: 150 días."
     ],
-    "miniatura": "mw7duftp-vuqk9ifi.jpeg",
-    "portada": "mw7dukio-unxjllkl.jpeg",
+    "miniatura": "mw7du5v9-sasjax07.jpeg",
+    "portada": "mw7du8k7-kbrmwm29.jpeg",
     "fotos": [
       "mw7dtruw-tlopnwva.jpeg",
       "mw7du5v9-sasjax07.jpeg",
@@ -998,8 +998,8 @@ const OBRAS = [
     "datos": [
       "Plazo: Abril 2025 - En ejecución."
     ],
-    "miniatura": "mw8on9rp-fbra1lke.jpeg",
-    "portada": "mw8onllq-kiz0t94u.jpeg",
+    "miniatura": "mw8ol833-961f0720.jpeg",
+    "portada": "mw8oliff-c8boj211.jpeg",
     "fotos": [
       "mw8ol833-961f0720.jpeg",
       "mw8olerj-qa8thxzb.jpeg",
@@ -1042,8 +1042,8 @@ const OBRAS = [
       "Superficie: 1.577 m²",
       "Plazo: Marzo, 2025 - Abril, 2025."
     ],
-    "miniatura": "mw55ejke-nai9ut75.jpeg",
-    "portada": "mw55ep3j-btntpw0c.jpeg",
+    "miniatura": "mw55e37r-zxfbfnhm.jpeg",
+    "portada": "mw55e37r-zxfbfnhm.jpeg",
     "fotos": [
       "mw55e37r-zxfbfnhm.jpeg",
       "mw55e97p-uulpy8h5.jpeg",
@@ -1084,8 +1084,8 @@ const OBRAS = [
       "Superficie: 33.550 m²",
       "Plazo: Diciembre 2024 - Finalizado."
     ],
-    "miniatura": "mw7cvh9l-8k49m2cg.png",
-    "portada": "mw7cvkac-q80v8wdr.png",
+    "miniatura": "mw7cv6lu-m973ejy8.png",
+    "portada": "mw7cv6lu-m973ejy8.png",
     "fotos": [
       "mw7cujo1-8tvpj56i.png",
       "mw7cuwbq-q9os7wux.png",
@@ -1123,8 +1123,8 @@ const OBRAS = [
       "Superficie: 2.177 m²",
       "Plazo: Julio, 2023 - Febrero, 2025."
     ],
-    "miniatura": "mw55p0hb-v5whdse2.jpeg",
-    "portada": "mw55p6ht-9acn5gfj.jpeg",
+    "miniatura": "mw55pr6l-ibdzt13m.jpeg",
+    "portada": "mw55pr6l-ibdzt13m.jpeg",
     "fotos": [
       "mw55pfk8-64msbp82.jpeg",
       "mw55pm04-pzney0ba.jpeg",
@@ -1139,7 +1139,7 @@ const OBRAS = [
       "mw55w09v-w4vcifxp.jpg",
       "mw55w4u6-60kwynvw.jpg",
       "mw55w91s-tldxeygn.jpg",
-      "mw55wh8q-i3x2onlt.jpg",
+      "mw55w4u6-60kwynvw.jpg",
       "mw55wn3n-f5zyusux.jpg"
     ],
     "coords": [
@@ -1171,8 +1171,8 @@ const OBRAS = [
       "Superficie: 8.000 m².",
       "Plazo: Septiembre, 2022 - Mayo, 2023."
     ],
-    "miniatura": "mwf4iyp6-zm47mrq6.jpeg",
-    "portada": "mwf4jcir-i7213uzy.jpeg",
+    "miniatura": "mwf4i05e-969xg4is.jpeg",
+    "portada": "mwf4i2fk-xkf4p2vi.jpeg",
     "fotos": [
       "mwf4hwxl-qwzybufj.jpeg",
       "mwf4i05e-969xg4is.jpeg",
@@ -1221,8 +1221,8 @@ const OBRAS = [
       "Superficie: 1.200 m².",
       "Plazo: Abril, 2022 - Febrero, 2023."
     ],
-    "miniatura": "mw8tadmm-vt9nkarw.jpg",
-    "portada": "mw8tdb1w-ib7vjcsk.jpg",
+    "miniatura": "mw8tbs9f-oe9wk6zn.jpg",
+    "portada": "mw8tb9qx-84sjg93q.jpg",
     "fotos": [
       "mw8tb2af-538cze98.jpg",
       "mw8tbs9f-oe9wk6zn.jpg",
@@ -1264,8 +1264,8 @@ const OBRAS = [
       "Superficie: 3.000 m².",
       "Plazo: Septiembre, 2021 - Septiembre, 2023."
     ],
-    "miniatura": "mwatxbdu-d9j1vwc9.jpeg",
-    "portada": "mwatxkur-7wos5gio.jpeg",
+    "miniatura": "mwatxxqp-rw5hf1vx.jpeg",
+    "portada": "mwaty3j1-4tx1urg1.jpeg",
     "fotos": [
       "mwausdbm-kkglqm5j.jpg",
       "mwatxxqp-rw5hf1vx.jpeg",
@@ -1307,8 +1307,8 @@ const OBRAS = [
       "Superficie: 595 m²",
       "Plazo: Agosto, 2021 - Mayo, 2023."
     ],
-    "miniatura": "mwapp561-gejsbdgp.png",
-    "portada": "mwappaf7-05j3fnqp.jpeg",
+    "miniatura": "mwapow2u-7f8i3uee.png",
+    "portada": "mwapotf4-cx1yxilj.jpeg",
     "fotos": [
       "mwapotf4-cx1yxilj.jpeg",
       "mwapow2u-7f8i3uee.png"
@@ -1341,8 +1341,8 @@ const OBRAS = [
       "Superficie: 2.800 m².",
       "Plazo: Abril, 2019 - Febrero, 2021."
     ],
-    "miniatura": "mwathagi-1x2xi749.jpg",
-    "portada": "mwathdrf-lslkagta.jpg",
+    "miniatura": "mwath6h9-sqfr7il0.jpg",
+    "portada": "mwath6h9-sqfr7il0.jpg",
     "fotos": [
       "mwath6h9-sqfr7il0.jpg",
       "mwathio1-2q0yyvdr.jpeg",
@@ -1378,8 +1378,8 @@ const OBRAS = [
       "Superficie: 2.500 m²",
       "Plazo: Septiembre, 2018 - Julio, 2019."
     ],
-    "miniatura": "mwapdjqs-p9a6cxn6.jpeg",
-    "portada": "mwapdeap-hhkky0vs.jpeg",
+    "miniatura": "mwapcelt-h3v6r2zj.jpeg",
+    "portada": "mwapc0wk-yoijuydw.jpeg",
     "fotos": [
       "mwapc0wk-yoijuydw.jpeg",
       "mwapcbkf-o89mpeqz.jpeg",
@@ -1419,8 +1419,8 @@ const OBRAS = [
       "Superficie: 637,47 m²",
       "Plazo: Junio, 2018 - Agosto, 2019."
     ],
-    "miniatura": "mwf5d2fx-rzmuyt44.jpeg",
-    "portada": "mwf5ctp1-qpi3rm76.jpeg",
+    "miniatura": "mwf5apl9-2y55g62c.jpeg",
+    "portada": "mwf5b25i-c5mj340c.jpeg",
     "fotos": [
       "mwf5apl9-2y55g62c.jpeg",
       "mwf5b9wd-3cb7gybw.jpeg",
@@ -1458,8 +1458,8 @@ const OBRAS = [
       "Superficie: 2.000 m².",
       "Plazo: Noviembre, 2017 - Agosto, 2019."
     ],
-    "miniatura": "mwaoy8p1-olzwror7.jpeg",
-    "portada": "mwaoy12z-c7d51kq3.jpeg",
+    "miniatura": "mwaowy84-lyqy692z.jpeg",
+    "portada": "mwaox221-e3dyg5u8.jpeg",
     "fotos": [
       "mwaokjni-o5eqp29q.jpeg",
       "mwaowy84-lyqy692z.jpeg",
@@ -1497,8 +1497,8 @@ const OBRAS = [
       "Superficie: 480 m².",
       "Plazo: Junio, 2016 - Agosto, 2017."
     ],
-    "miniatura": "mwku69sh-j61q1vob.jpg",
-    "portada": "mwku67c4-mi01705j.jpg",
+    "miniatura": "mwku5z05-qzamqnes.jpg",
+    "portada": "mwku5z05-qzamqnes.jpg",
     "fotos": [
       "mwku5z05-qzamqnes.jpg",
       "mwku63ux-9ts0hoz5.jpg"
@@ -1534,8 +1534,8 @@ const OBRAS = [
       "Superficie: 450 m².",
       "Plazo: Septiembre, 2015 - Octubre, 2017."
     ],
-    "miniatura": "mwkuoofm-eskghqob.jpg",
-    "portada": "mwkuot2g-6seup15f.jpg",
+    "miniatura": "mwkuovnf-ttgm4osc.jpg",
+    "portada": "mwkup1cm-2wi5jx7m.jpg",
     "fotos": [
       "mwkuovnf-ttgm4osc.jpg",
       "mwkuoy5z-0jhx7llp.jpg",
@@ -1572,8 +1572,8 @@ const OBRAS = [
       "Superficie: 690 m².",
       "Plazo: Noviembre, 2015 - Marzo, 2017."
     ],
-    "miniatura": "mwkrhlmn-yh18usrh.jpeg",
-    "portada": "mwkrhqrj-v2hoct1u.jpeg",
+    "miniatura": "mwkrhxjb-n8c49ytd.jpeg",
+    "portada": "mwkrhxjb-n8c49ytd.jpeg",
     "fotos": [
       "mwkrhxjb-n8c49ytd.jpeg"
     ],
@@ -1608,8 +1608,8 @@ const OBRAS = [
       "Superficie: 480 m².",
       "Plazo: Octubre, 2015 - Noviembre, 2017."
     ],
-    "miniatura": "mwkr0syl-57a9icuf.jpg",
-    "portada": "mwkr0oyl-avpr1p1p.jpeg",
+    "miniatura": "mwkr06jw-evn49lrm.jpg",
+    "portada": "mwkr040q-ii46pew2.jpeg",
     "fotos": [
       "mwkr040q-ii46pew2.jpeg",
       "mwkr06jw-evn49lrm.jpg"
@@ -1642,8 +1642,8 @@ const OBRAS = [
       "Superficie: 400 m².",
       "Plazo: Octubre, 2015 - Noviembre, 2017."
     ],
-    "miniatura": "mwaqn4hg-dkygn6xx.jpeg",
-    "portada": "mwaqn1ob-1lxnwzqr.jpeg",
+    "miniatura": "mwaqmym1-6hrh6hsw.jpeg",
+    "portada": "mwaqmym1-6hrh6hsw.jpeg",
     "fotos": [
       "mwaqmym1-6hrh6hsw.jpeg"
     ],
@@ -1673,8 +1673,8 @@ const OBRAS = [
     "datos": [
       "Plazo: Marzo, 2015 - Marzo, 2016."
     ],
-    "miniatura": "mwm9ku88-25jtktfl.jpg",
-    "portada": "mwm9ten2-drsejl2z.jpg",
+    "miniatura": "mwm9kzd7-xp2ccqsy.jpg",
+    "portada": "mwm9rxl4-pm5eme1e.jpg",
     "fotos": [
       "mwm9kzd7-xp2ccqsy.jpg",
       "mwm9rxl4-pm5eme1e.jpg",
@@ -1715,8 +1715,8 @@ const OBRAS = [
     "datos": [
       "Plazo: Marzo, 2015 - Diciembre, 2017."
     ],
-    "miniatura": "mwmajmtf-x2sm6ag7.jpg",
-    "portada": "mwmam6n6-2pua2rx8.jpg",
+    "miniatura": "mwmak65g-9wekugg6.jpg",
+    "portada": "mwmakc5h-7rvjutbg.jpg",
     "fotos": [
       "mwmak8ui-4kgwzb5w.jpg",
       "mwmak65g-9wekugg6.jpg",
@@ -1752,8 +1752,8 @@ const OBRAS = [
     "datos": [
       "Plazo: Junio, 2013 - Mayo, 2014."
     ],
-    "miniatura": "mwmayftd-uo5k7eyn.jpeg",
-    "portada": "mwmayiov-ny8rny5z.jpeg",
+    "miniatura": "mwmaymsk-grigdtop.jpeg",
+    "portada": "mwmayp66-awm6c1e9.jpeg",
     "fotos": [
       "mwmaymsk-grigdtop.jpeg",
       "mwmayp66-awm6c1e9.jpeg"
@@ -1785,8 +1785,8 @@ const OBRAS = [
     "datos": [
       "Plazo: Marzo, 2013 - Febrero, 2015."
     ],
-    "miniatura": "mwkpck9s-xlxl1k7g.jpeg",
-    "portada": "mwkpcn80-ha4dkf3k.jpeg",
+    "miniatura": "mwkpcrp9-az1lour7.jpeg",
+    "portada": "mwkpcrp9-az1lour7.jpeg",
     "fotos": [
       "mwkpcrp9-az1lour7.jpeg"
     ],
@@ -1820,8 +1820,8 @@ const OBRAS = [
       "Superficie: 305 m².",
       "Plazo: Agosto, 2012 - Mayo, 2015."
     ],
-    "miniatura": "mwkqb9ts-lhigtz6n.jpeg",
-    "portada": "mwkqb71x-btzbkegy.jpeg",
+    "miniatura": "mwkqb45n-g7irv9hn.jpeg",
+    "portada": "mwkqb45n-g7irv9hn.jpeg",
     "fotos": [
       "mwkqb45n-g7irv9hn.jpeg"
     ],
@@ -1856,8 +1856,8 @@ const OBRAS = [
       "Superficie: 928 m².",
       "Plazo: Junio, 2012 - Mayo, 2014."
     ],
-    "miniatura": "mwavfmz0-r4in8gl3.jpg",
-    "portada": "mwavfkc8-mudi6t7r.jpg",
+    "miniatura": "mwavfigb-hh931j5d.jpg",
+    "portada": "mwavfigb-hh931j5d.jpg",
     "fotos": [
       "mwavfigb-hh931j5d.jpg"
     ],
@@ -1889,8 +1889,8 @@ const OBRAS = [
       "Superficie: 2.500 m².",
       "Plazo: Octubre, 2006 - Septiembre, 2007 / Junio, 2008."
     ],
-    "miniatura": "mwkprlfy-ujs164xr.jpeg",
-    "portada": "mwkprqjd-u77rriex.jpeg",
+    "miniatura": "mwkprta4-wo0an5ja.jpeg",
+    "portada": "mwkprta4-wo0an5ja.jpeg",
     "fotos": [
       "mwkprta4-wo0an5ja.jpeg",
       "mwkps2hs-bg5iya93.jpeg",
@@ -1924,8 +1924,8 @@ const OBRAS = [
       "Superficie: 1.670 m²",
       "Plazo: Abril, 2007 - Septiembre, 2007 / Septiembre, 2008."
     ],
-    "miniatura": "mwasv139-acb3roca.jpg",
-    "portada": "mwat3inf-njvb5x7z.jpg",
+    "miniatura": "mwasuw34-393ssh14.jpg",
+    "portada": "mwat3lhd-i6pl8mp8.jpg",
     "fotos": [
       "mwasuw34-393ssh14.jpg",
       "mwat3lhd-i6pl8mp8.jpg"
