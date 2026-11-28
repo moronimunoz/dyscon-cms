@@ -114,14 +114,24 @@
   const totalFotos = new Set(Array.from(o.fotos || []).filter(Boolean)).size;
 
   // El número es el zoom: 14 muestra el barrio, 16 la cuadra y 18 casi el edificio
-  const mapa = `https://www.google.com/maps?q=${encodeURIComponent(o.mapa || o.ubicacion)}&z=16&output=embed`;
+  // Mapa: usa las coordenadas que calcula build.js (o.coords) y, si la obra está en varios lugares, puntos_extra.
+  // Se dibuja con Leaflet + OpenStreetMap, igual que el mapa de obras.html (no usa Google Maps).
+  const coordValida = c => Array.isArray(c) && c.length === 2 && isFinite(c[0]) && isFinite(c[1]);
+  const puntosMapa = [];
+  if (coordValida(o.coords)) puntosMapa.push({ coords: o.coords, aprox: !!o.aprox, lugar: '' });
+  (o.puntos_extra || []).forEach(p => { if (coordValida(p.coords)) puntosMapa.push({ coords: p.coords, aprox: !!p.aprox, lugar: p.nombre || '' }); });
+  const textoMapa = o.mapa || o.ubicacion || '';
+  const enlaceMapa = puntosMapa.length
+    ? `https://www.openstreetmap.org/?mlat=${puntosMapa[0].coords[0]}&amp;mlon=${puntosMapa[0].coords[1]}#map=16/${puntosMapa[0].coords[0]}/${puntosMapa[0].coords[1]}`
+    : `https://www.openstreetmap.org/search?query=${encodeURIComponent(textoMapa)}`;
+  const avisoAprox = puntosMapa.length && puntosMapa.every(p => p.aprox) ? '<p class="sub">Ubicación aproximada.</p>' : '';
   const esCodigoPlus = /^[A-Z0-9]{4,}\+[A-Z0-9]{2,}/.test(o.mapa || '');   // "X98V+JHG ..." no es una dirección legible
   const sonCoordenadas = /^\s*-?\d+(\.\d+)?\s*,\s*-?\d+(\.\d+)?\s*$/.test(o.mapa || '');
   const direccion = (o.direccion && o.direccion.trim()) || ((o.mapa && !esCodigoPlus && !sonCoordenadas) ? o.mapa : o.ubicacion);
 
   const lateral = `<aside class="obra-lateral">
       ${modalidadEnBarra ? '' : `<div><p class="obra-rotulo">Modalidad</p><p class="valor">${esc(modalidad.valor)}</p>${modalidad.sub ? `<p class="sub">${esc(modalidad.sub)}</p>` : ''}</div>`}
-      ${(o.mapa || o.ubicacion) ? `<div><p class="obra-rotulo">Ubicación</p><div class="mapa"><iframe src="${mapa}" title="Mapa: ${o.nombre}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>${direccion ? `<p class="sub">${esc(direccion)}</p>` : ''}</div>` : ''}
+      ${textoMapa ? `<div><p class="obra-rotulo">Ubicación</p>${puntosMapa.length ? `<div class="mapa"><div class="mapa-ficha" id="mapa-ficha" role="region" aria-label="Mapa: ${esc(o.nombre)}"></div></div>` : ''}${direccion ? `<p class="sub">${esc(direccion)}</p>` : ''}${avisoAprox}<p class="sub"><a class="mapa-enlace" href="${enlaceMapa}" target="_blank" rel="noopener">Ver en OpenStreetMap</a></p></div>` : ''}
       <a href="contacto.html" class="btn btn--teal obra-cta" data-evento="Consulta por obra similar">Consultar por una obra similar</a>
     </aside>`;
 
@@ -178,6 +188,62 @@
     hero.insertAdjacentHTML('afterbegin', '<div class="hero-fondo"></div>');
     ponerFondo(hero.querySelector('.hero-fondo'), portada);   // js/visor.js: versión grande, o la original si falta
   }
+
+  // ---------- Mapa de la ficha (Leaflet + OpenStreetMap, guardado en vendor/leaflet/) ----------
+  // Leaflet se descarga recién cuando el mapa está por entrar en pantalla. Si falla, queda el enlace a OpenStreetMap.
+  const PIN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6-5.5-6-11a6 6 0 0112 0c0 5.5-6 11-6 11z"/><circle cx="12" cy="10" r="2"/></svg>';
+  function iniciarMapaFicha(lienzo, puntos) {
+    const cargarCss = () => new Promise((ok, falla) => {
+      if (document.querySelector('link[href$="vendor/leaflet/leaflet.css"]')) return ok();
+      const c = document.createElement('link');
+      c.rel = 'stylesheet'; c.href = 'vendor/leaflet/leaflet.css';
+      c.onload = () => ok(); c.onerror = () => falla(new Error('css'));
+      document.head.appendChild(c);
+    });
+    const cargarJs = () => new Promise((ok, falla) => {
+      if (window.L) return ok(window.L);
+      const s = document.createElement('script');
+      s.src = 'vendor/leaflet/leaflet.js';
+      s.onload = () => ok(window.L); s.onerror = () => falla(new Error('js'));
+      document.head.appendChild(s);
+    });
+    const dibujar = L => {
+      const sinAnimacion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const mapa = L.map(lienzo, { scrollWheelZoom: false, zoomAnimation: !sinAnimacion, fadeAnimation: !sinAnimacion, markerZoomAnimation: !sinAnimacion });
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        maxZoom: 19,
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a>'
+      }).addTo(mapa);
+      puntos.forEach(p => {
+        const icono = L.divIcon({
+          className: 'pin-wrap',
+          html: `<span class="pin-ficha${p.aprox ? ' pin-ficha--aprox' : ''}">${PIN}</span>`,
+          iconSize: [34, 34], iconAnchor: [17, 17]
+        });
+        const titulo = o.nombre + (p.lugar ? ' - ' + p.lugar : '');
+        L.marker(p.coords, { icon: icono, title: titulo, alt: titulo, keyboard: false }).addTo(mapa);
+      });
+      if (puntos.length === 1) mapa.setView(puntos[0].coords, puntos[0].aprox ? 13 : 16);
+      else mapa.fitBounds(L.latLngBounds(puntos.map(p => p.coords)), { padding: [30, 30], maxZoom: 16 });
+      // La rueda del mouse hace zoom solo después de hacer clic en el mapa (si no, atrapa el scroll de la página)
+      mapa.on('click', () => mapa.scrollWheelZoom.enable());
+      lienzo.addEventListener('mouseleave', () => mapa.scrollWheelZoom.disable());
+    };
+    let empezo = false;
+    const empezar = () => {
+      if (empezo) return;
+      empezo = true;
+      Promise.all([cargarCss(), cargarJs()]).then(r => dibujar(r[1])).catch(() => {
+        lienzo.innerHTML = '<p class="mapa-error">No se pudo cargar el mapa. Podés verlo en OpenStreetMap con el enlace de abajo.</p>';
+      });
+    };
+    if ('IntersectionObserver' in window) {
+      const vigia = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { vigia.disconnect(); empezar(); } }, { rootMargin: '300px' });
+      vigia.observe(lienzo);
+    } else empezar();
+  }
+  const lienzoMapa = main.querySelector('#mapa-ficha');
+  if (lienzoMapa && puntosMapa.length) iniciarMapaFicha(lienzoMapa, puntosMapa);
 
   //Visor de fotos ampliadas (con flechas y puntos: js/visor.js)
   iniciarVisor(main.querySelectorAll('.galeria button'));

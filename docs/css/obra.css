@@ -184,12 +184,54 @@
   transform: scale(1.06);
 }
 
-/* Mapa */
-.mapa iframe {
+/* Mapa (Leaflet + OpenStreetMap; lo arma js/obra.js) */
+.mapa-ficha {
   width: 100%;
   height: 340px;
-  border: 0;
   border-radius: 6px;
+  background: var(--teal-100);
+  isolation: isolate;
+  /* los niveles internos de Leaflet no pasan por encima del menú */
+}
+
+.mapa-error {
+  margin: 0;
+  padding: 1rem;
+  font-size: .9rem;
+}
+
+.mapa-enlace {
+  color: var(--teal-700);
+  text-decoration: underline;
+}
+
+.pin-ficha {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  background: var(--teal-700);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, .4);
+  color: #fff;
+}
+
+.pin-ficha svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Ubicación aproximada: anillo vacío */
+.pin-ficha--aprox {
+  background: #fff;
+  border-color: var(--teal-700);
+  color: var(--teal-700);
 }
 
 .ficha-volver {
@@ -556,8 +598,8 @@
   margin-top: .5rem;
 }
 
-.obra-lateral .mapa iframe {
-  height: 170px;
+.obra-lateral .mapa-ficha {
+  height: 220px;
 }
 
 .obra-cta {
