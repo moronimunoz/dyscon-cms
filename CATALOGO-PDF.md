@@ -42,7 +42,7 @@ Es un archivo **fijo**: no se arma solo desde las obras del panel. Si no se reem
    ```
 6. Esperar unos minutos y probar el botón desde el sitio. Si baja el archivo viejo, recargar con Ctrl+F5 (el navegador guarda copia).
 
-Subir el PDF dispara la publicación del sitio solo, con una espera de 4 minutos desde el último cambio. Para publicar sin esperar: pestaña Actions > "Generar páginas" > Run workflow.
+Subir el PDF dispara la publicación del sitio solo, con una espera de 4 minutos antes de armar el sitio. Para publicar sin esperar: pestaña Actions > "Generar páginas" > Run workflow.
 
 ## Si el nuevo no gusta
 

@@ -2,8 +2,10 @@
 #   1) A mano: pestaña Actions > "Generar páginas" > Run workflow > Run workflow
 #   2) Solo, cuando se sube un cambio de código, de páginas, de contenido (obras, novedades, textos),
 #      de fotos, de videos o de PDF: sea con commit y push desde VS Code o guardando en Pages CMS.
-# Para juntar muchos guardados seguidos, el armado espera 4 minutos desde el ÚLTIMO cambio: si llega otro
-# durante la espera, la cuenta empieza de nuevo y se publica una sola vez. A mano (caso 1) no espera.
+# Cada corrida espera 4 minutos antes de armar el sitio, y las corridas se hacen de a una (ver "concurrency").
+# Lo que se guarde mientras una espera entra en esa misma publicación: el armado siempre toma la última
+# versión de main. Lo que llegue después sale en la corrida siguiente (queda una sola en cola).
+# A mano (caso 1) no espera.
 # (Requiere Settings > Pages > Source: "GitHub Actions".)
 name: Generar páginas
 on:
@@ -38,9 +40,10 @@ concurrency:
   group: generar-paginas
   cancel-in-progress: false
 jobs:
-  # Espera 4 minutos desde el último cambio. Si llega otro cambio mientras espera, esta corrida se cancela
-  # y la nueva empieza su propia espera (así 30 guardados seguidos publican una sola vez).
-  # Es una cola aparte de la de "build": cancelar la espera nunca corta un armado que ya está en marcha.
+  # Espera 4 minutos antes de armar. OJO: la cola "generar-paginas" de arriba es de todo el flujo, así que una
+  # corrida nueva no arranca (ni espera) hasta que termina la anterior; por eso el "cancel-in-progress" de este
+  # trabajo no llega a cancelar nada. Se deja porque no molesta. Los cambios que lleguen mientras se espera
+  # entran igual en el armado, que toma la última versión de main.
   esperar:
     if: github.event_name == 'push'
     runs-on: ubuntu-latest
