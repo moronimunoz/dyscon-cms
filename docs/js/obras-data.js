@@ -1139,7 +1139,6 @@ const OBRAS = [
       "mw55w09v-w4vcifxp.jpg",
       "mw55w4u6-60kwynvw.jpg",
       "mw55w91s-tldxeygn.jpg",
-      "mw55w4u6-60kwynvw.jpg",
       "mw55wn3n-f5zyusux.jpg"
     ],
     "coords": [
