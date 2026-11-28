@@ -191,7 +191,7 @@ content:
           multiple:
             max: 60
           unique: true
-        description: "La primera foto es la principal. Formato .jpg, máximo 2 MB por foto (más pesadas dan error: achicalas antes en squoosh.app). El sitio las prepara solo (tarda 1 a 3 minutos)."
+        description: "La primera foto es la principal. Formato .jpg, máximo 2 MB por foto (más pesadas dan error: achicalas antes en squoosh.app). El sitio las prepara y publica solo (unos 6 a 8 minutos desde el último guardado)."
       - name: videos
         label: Videos
         type: object
@@ -484,6 +484,95 @@ content:
           - name: enlace
             label: Enlace (opcional)
             type: string
+
+  # ===================== DATOS DE LA EMPRESA =====================
+  # Pages CMS borra lo que no esté definido acá, por eso están TODOS los campos de config/sitio.json.
+  # Los marcados "hidden: true" no se muestran en el panel (se conservan tal cual): son los que, mal
+  # editados, rompen el sitio (dirección web, tipo de empresa para Google, país, imagen al compartir).
+  - name: datos_empresa
+    label: Datos de la empresa (teléfono, WhatsApp, mail, horario)
+    type: file
+    path: config/sitio.json
+    format: json
+    operations:
+      create: false
+      delete: false
+    fields:
+      - name: _nota
+        label: Nota interna
+        type: text
+        hidden: true
+      - name: url
+        label: Dirección del sitio
+        type: string
+        hidden: true
+      - name: empresa
+        label: Empresa
+        type: object
+        fields:
+          - name: nombre
+            label: Nombre
+            type: string
+            hidden: true
+          - name: tipo_schema
+            label: Tipo de empresa (para Google)
+            type: string
+            hidden: true
+          - name: telefono
+            label: Teléfono
+            type: string
+            description: "Como se muestra en el sitio. Ej: +54 341 421-7667"
+          - name: whatsapp
+            label: Número de WhatsApp
+            type: string
+            description: "Con código de país; el formato exacto está en GUIA-WHATSAPP.md. Si lo dejás vacío, el botón de WhatsApp NO se muestra."
+          - name: whatsapp_mensaje
+            label: Mensaje de saludo de WhatsApp
+            type: string
+            description: "Es el texto que aparece escrito cuando alguien toca el botón."
+          - name: correo
+            label: Correo electrónico
+            type: string
+            description: "Si lo dejás vacío, no se muestra en el sitio. Cargalo solo cuando esté confirmado que la casilla existe."
+          - name: calle
+            label: Calle y número
+            type: string
+          - name: ciudad
+            label: Ciudad
+            type: string
+          - name: provincia
+            label: Provincia
+            type: string
+          - name: pais
+            label: País (código)
+            type: string
+            hidden: true
+          - name: horario
+            label: Horario de atención
+            type: object
+            fields:
+              - name: dias
+                label: Días de atención
+                type: string
+                list: true
+                hidden: true
+              - name: desde
+                label: Abre a las
+                type: string
+                description: "Formato de 24 horas con dos dígitos. Ej: 08:00"
+              - name: hasta
+                label: Cierra a las
+                type: string
+                description: "Formato de 24 horas con dos dígitos. Ej: 17:00"
+          - name: redes
+            label: Redes sociales
+            type: string
+            list: true
+            description: "Una dirección completa por renglón (https://...). Ej: https://www.instagram.com/dysconsa/"
+          - name: imagen_compartir
+            label: Imagen al compartir el enlace
+            type: string
+            hidden: true
 
 # ---------- Mensajes de los cambios en el historial de GitHub ----------
 # identity: app = NO se publica el email de cada empleado en el historial (el repositorio es público).
