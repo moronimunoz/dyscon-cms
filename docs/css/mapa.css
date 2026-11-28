@@ -237,3 +237,22 @@
     min-height: 360px;
   }
 }
+
+/* =========================================================
+   BUSCADOR DE OBRAS (solo obras.html): primera fila de la barra de filtros
+   ========================================================= */
+.campo-busqueda { flex: 1 1 100%; }
+.busqueda-input {
+  width: 100%;
+  max-width: 30rem;
+  padding: .6rem 1rem .6rem 2.6rem;
+  border: 1.5px solid var(--linea);
+  border-radius: 8px;
+  background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2358696a' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M21 21l-4.3-4.3'/%3E%3C/svg%3E") no-repeat .9rem center / 1.1rem;
+  font: inherit;
+  font-size: .9rem;
+  color: var(--teal-700);
+}
+.busqueda-input::placeholder { color: var(--gris); opacity: 1; }
+.busqueda-input:hover { border-color: var(--teal-500); }
+.busqueda-input:focus-visible { outline: 3px solid var(--teal-500); outline-offset: 2px; border-color: var(--teal-500); }

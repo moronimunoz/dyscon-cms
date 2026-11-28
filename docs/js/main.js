@@ -92,6 +92,33 @@ if (botonesFiltro.length || selectsFiltro.length) {
   const grupoDe = el => el.dataset.grupo || 'estado';
   const activos = {};                                                // grupo -> valor elegido
 
+  // Buscador de texto (solo obras.html): busca en nombre, ubicación, dirección, comitente y categoría. Cada tarjeta guarda
+  // ese texto, sin tildes ni mayúsculas, en data-busqueda (lo arma js/obras-lista.js). Con varias palabras deben estar todas.
+  const buscador = document.getElementById('buscador-obras');
+  const normalizar = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  let textoBusqueda = '';      // lo escrito, para mostrarlo
+  let palabras = [];           // lo escrito, normalizado y separado en palabras
+  const fijarBusqueda = valor => {
+    textoBusqueda = String(valor || '').replace(/\s+/g, ' ').trim().slice(0, 80);
+    palabras = normalizar(textoBusqueda).split(' ').filter(Boolean);
+  };
+  // Etiqueta "Búsqueda: «texto» ✕" junto a los filtros aplicados
+  const etiquetaBusqueda = () => {
+    const li = document.createElement('li');
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'etiqueta-filtro';
+    b.setAttribute('aria-label', 'Quitar la búsqueda: ' + textoBusqueda);
+    b.append('Búsqueda: «' + textoBusqueda + '» ');
+    const x = document.createElement('span');
+    x.setAttribute('aria-hidden', 'true');
+    x.textContent = '✕';
+    b.appendChild(x);
+    b.addEventListener('click', () => { buscador.value = ''; fijarBusqueda(''); aplicar(); buscador.focus(); });
+    li.appendChild(b);
+    return li;
+  };
+
   // Texto (y punto de color, si lo tiene) del filtro elegido, para mostrarlo como etiqueta
   const datosDe = (g, v) => {
     const b = [...botonesFiltro].find(x => grupoDe(x) === g && x.dataset.filtro === v);
@@ -118,7 +145,9 @@ if (botonesFiltro.length || selectsFiltro.length) {
       if (!vacio.dataset.textoBase) vacio.dataset.textoBase = vacio.textContent.trim().replace(/\s+/g, ' ');
       vacio.textContent = soloFavoritas && !favoritas.length
         ? 'Todavía no marcaste obras favoritas. Tocá el corazón de una obra para guardarla acá.'
-        : vacio.dataset.textoBase;
+        : textoBusqueda
+          ? 'No encontramos obras para «' + textoBusqueda + '». Probá con otra palabra o borrá los filtros.'
+          : vacio.dataset.textoBase;
     }
 
     let visibles = 0;
@@ -127,7 +156,7 @@ if (botonesFiltro.length || selectsFiltro.length) {
         if (v === 'todos') return false;
         if (g === 'categoria' && v === 'favoritos') return !favoritas.includes(t.dataset.id);
         return t.dataset[g] !== v;
-      });
+      }) || (palabras.length > 0 && !palabras.every(p => (t.dataset.busqueda || '').includes(p)));
       t.classList.toggle('filtrada', oculta);
       if (!oculta) visibles++;
     });
@@ -135,9 +164,9 @@ if (botonesFiltro.length || selectsFiltro.length) {
     if (contador) contador.textContent = visibles === 1 ? '1 obra' : visibles + ' obras';
 
     const elegidos = Object.entries(activos).filter(([, v]) => v !== 'todos');
-    if (borrar) borrar.hidden = !elegidos.length;
+    if (borrar) borrar.hidden = !(elegidos.length || textoBusqueda);
     if (etiquetas) {
-      etiquetas.replaceChildren(...elegidos.map(([g, v]) => {
+      etiquetas.replaceChildren(...(textoBusqueda ? [etiquetaBusqueda()] : []), ...elegidos.map(([g, v]) => {
         const { texto, punto } = datosDe(g, v);
         const li = document.createElement('li');
         const b = document.createElement('button');
@@ -155,6 +184,18 @@ if (botonesFiltro.length || selectsFiltro.length) {
         return li;
       }));
     }
+    // Con buscador (obras.html), la dirección guarda la búsqueda y los filtros: así se puede compartir el resultado.
+    // "Favoritos" no se guarda (es personal de cada navegador) y los demás datos de la dirección (ej. ?vista=) no se tocan.
+    if (buscador) {
+      const url = new URL(location.href);
+      const poner = (clave, valor) => (valor ? url.searchParams.set(clave, valor) : url.searchParams.delete(clave));
+      poner('q', textoBusqueda);
+      ['categoria', 'tipo', 'estado'].forEach(g => {
+        const v = activos[g];
+        poner(g, v && v !== 'todos' && !(g === 'categoria' && v === 'favoritos') ? v : '');
+      });
+      if (url.href !== location.href) history.replaceState(null, '', url);
+    }
     document.dispatchEvent(new CustomEvent('filtros-aplicados'));   // lo escucha js/mapa-obras.js
   };
 
@@ -168,8 +209,15 @@ if (botonesFiltro.length || selectsFiltro.length) {
   }));
   if (borrar) borrar.addEventListener('click', () => {
     Object.keys(activos).forEach(g => { activos[g] = 'todos'; });
+    if (buscador) { buscador.value = ''; fijarBusqueda(''); }
     aplicar();
   });
+  if (buscador) {
+    buscador.addEventListener('input', () => { fijarBusqueda(buscador.value); aplicar(); });
+    buscador.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && buscador.value) { buscador.value = ''; fijarBusqueda(''); aplicar(); }
+    });
+  }
 
   // Filtro que llega por la dirección (ej. obras.html?categoria=patrimonio)
   const params = new URLSearchParams(location.search);
@@ -180,6 +228,8 @@ if (botonesFiltro.length || selectsFiltro.length) {
     const v = params.get(grupoDe(s));
     if (v && [...s.options].some(o => o.value === v)) activos[grupoDe(s)] = v;
   });
+  // Búsqueda que llega por la dirección (ej. obras.html?q=hospital)
+  if (buscador && params.get('q')) { buscador.value = params.get('q').slice(0, 80); fijarBusqueda(buscador.value); }
   // Cambió la vista (Lista / Mapa) o se marcó o quitó un favorito: se recalcula lo que se ve
   document.addEventListener('vista-cambio', aplicar);
   document.addEventListener('favoritos-cambiaron', () => {

@@ -20,6 +20,10 @@
   // "Espacio público" -> "espacio-publico" (valor que usan los filtros y los vínculos ?categoria=...)
   const slug = t => String(t).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim().replace(/\s+/g, '-');
 
+  // Texto para el buscador de obras.html: "Escuela N° 12 · Gálvez" -> "escuela n 12 galvez" (sin tildes, mayúsculas ni signos)
+  const normalizar = t => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  const textoBusqueda = o => normalizar([o.nombre, o.ubicacion, o.direccion, o.comitente, o.categoria].filter(Boolean).join(' '));
+
   // Ciudad de la obra: "Rosario · Santa Fe" -> "Rosario"
   const ciudad = o => String(o.ubicacion || '').split(/\s*·\s*/)[0].trim();
 
@@ -39,7 +43,7 @@
       : '';
 
     return `
-      <article class="obra-card reveal" data-id="${esc(o.id)}" data-categoria="${slug(o.categoria)}" data-tipo="${o.tipo}" data-estado="${o.estado}">
+      <article class="obra-card reveal" data-id="${esc(o.id)}" data-categoria="${slug(o.categoria)}" data-tipo="${o.tipo}" data-estado="${o.estado}" data-busqueda="${esc(textoBusqueda(o))}">
         <a href="obra-${o.id}.html">
           <div class="obra-img">
             ${estado}

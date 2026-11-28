@@ -29,6 +29,11 @@ Para encenderlo cuando haya un número oficial: `GUIA-WHATSAPP.md`. El mail de l
 y solo se muestra si se lo descomenta y se completa `correo`. Las cuentas de Formspree, Turnstile y Umami (hoy personales) se pasan
 a la empresa con `CUENTAS-DE-LA-EMPRESA.md`.
 
+**Buscador de obras (`obras.html`):** busca mientras se escribe, sin distinguir mayúsculas ni tildes, en nombre, ubicación, dirección,
+comitente y categoría; con varias palabras deben aparecer todas. Se combina con los filtros (el mapa, el contador y las etiquetas lo siguen)
+y la dirección guarda la búsqueda y los filtros (`obras.html?q=hospital&categoria=salud`) para poder compartir el resultado. El texto
+de cada obra para buscar lo arma `docs/js/obras-lista.js` (`data-busqueda`) y la lógica está en `docs/js/main.js` (sección "Filtros").
+
 **Borradores:** una obra o novedad con "Publicada en el sitio" desmarcado queda guardada pero no se ve en la página. Para ver qué le falta a cada obra en borrador: `node scripts/listar-borradores.js` (o con `--guardar`, que escribe `BORRADORES-PENDIENTES.md`; la lista se vuelve a generar a mano).
 
 ## Funciones agregadas (mapa, analítica, cifras, 404, tipografía)
