@@ -205,9 +205,11 @@
 /* Dirección y enlace debajo del mapa */
 .mapa-pie {
   display: flex;
-  align-items: flex-start;
-  gap: .8rem;
+  flex-direction: column;
+  align-items: center;
+  gap: .6rem;
   margin-top: 1rem;
+  text-align: center;
 }
 
 .mapa-pie-pin {
@@ -228,7 +230,7 @@
 
 .mapa-pie-texto {
   display: grid;
-  justify-items: start;
+  justify-items: center;
   gap: .6rem;
   min-width: 0;
 }
