@@ -489,8 +489,11 @@ content:
   # Pages CMS borra lo que no esté definido acá, por eso están TODOS los campos de config/sitio.json.
   # Los marcados "hidden: true" no se muestran en el panel (se conservan tal cual): son los que, mal
   # editados, rompen el sitio (dirección web, tipo de empresa para Google, país, imagen al compartir).
+  # También están ocultos teléfono, calle, ciudad, provincia, horario y redes: el sitio los muestra escritos
+  # a mano en contacto.html y en el pie de página, así que cambiarlos acá solo cambiaría lo que lee Google.
+  # Se muestran solo WhatsApp, su mensaje y el mail, que sí cambian lo que ve el visitante.
   - name: datos_empresa
-    label: Datos de la empresa (teléfono, WhatsApp, mail, horario)
+    label: Contacto (WhatsApp y mail)
     type: file
     path: config/sitio.json
     format: json
@@ -507,7 +510,7 @@ content:
         type: string
         hidden: true
       - name: empresa
-        label: Empresa
+        label: Contacto
         type: object
         fields:
           - name: nombre
@@ -521,6 +524,7 @@ content:
           - name: telefono
             label: Teléfono
             type: string
+            hidden: true
             description: "Como se muestra en el sitio. Ej: +54 341 421-7667"
           - name: whatsapp
             label: Número de WhatsApp
@@ -537,12 +541,15 @@ content:
           - name: calle
             label: Calle y número
             type: string
+            hidden: true
           - name: ciudad
             label: Ciudad
             type: string
+            hidden: true
           - name: provincia
             label: Provincia
             type: string
+            hidden: true
           - name: pais
             label: País (código)
             type: string
@@ -550,6 +557,7 @@ content:
           - name: horario
             label: Horario de atención
             type: object
+            hidden: true
             fields:
               - name: dias
                 label: Días de atención
@@ -559,15 +567,18 @@ content:
               - name: desde
                 label: Abre a las
                 type: string
+                hidden: true
                 description: "Formato de 24 horas con dos dígitos. Ej: 08:00"
               - name: hasta
                 label: Cierra a las
                 type: string
+                hidden: true
                 description: "Formato de 24 horas con dos dígitos. Ej: 17:00"
           - name: redes
             label: Redes sociales
             type: string
             list: true
+            hidden: true
             description: "Una dirección completa por renglón (https://...). Ej: https://www.instagram.com/dysconsa/"
           - name: imagen_compartir
             label: Imagen al compartir el enlace
