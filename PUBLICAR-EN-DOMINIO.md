@@ -78,4 +78,4 @@ Dejar `"url": ""` en `config/sitio.json`, quitar el dominio en Settings > Pages 
 
 - Hay 81 obras como borrador (con foto provisoria) y la cifra "obras ejecutadas" de Nosotros dice 120 mientras se ven 48.
 - Los textos alternativos de las fotos principales están sin completar (campo "Descripción de la foto" en el panel).
-- El catálogo PDF (`docs/pdf/catalogo-obras.pdf`) es un archivo fijo: no se actualiza con las obras nuevas.
+- El catálogo PDF (`docs/pdf/catalogo-obras.pdf`) es un archivo fijo: no se actualiza con las obras nuevas. Cómo reemplazarlo: ver `CATALOGO-PDF.md`.
