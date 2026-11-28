@@ -42,7 +42,7 @@ Es un archivo **fijo**: no se arma solo desde las obras del panel. Si no se reem
    ```
 6. Esperar unos minutos y probar el botón desde el sitio. Si baja el archivo viejo, recargar con Ctrl+F5 (el navegador guarda copia).
 
-Subir el PDF **no** dispara el armado automático de páginas (el workflow no mira `docs/pdf/`), y no hace falta que lo haga.
+Subir el PDF dispara la publicación del sitio solo, con una espera de 4 minutos desde el último cambio. Para publicar sin esperar: pestaña Actions > "Generar páginas" > Run workflow.
 
 ## Si el nuevo no gusta
 

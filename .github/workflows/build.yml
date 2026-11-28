@@ -1,8 +1,9 @@
 # Genera Y PUBLICA el sitio en dos casos:
 #   1) A mano: pestaña Actions > "Generar páginas" > Run workflow > Run workflow
-#   2) Solo, cuando se sube (con commit y push desde VS Code) un cambio de código o de las páginas del sitio.
-# Editar en Pages CMS (obras, novedades, fotos) NO publica nada: se acumula en el repositorio hasta que
-# se publique por alguno de los dos caminos de arriba, y en ese momento sale todo lo acumulado.
+#   2) Solo, cuando se sube un cambio de código, de páginas, de contenido (obras, novedades, textos),
+#      de fotos, de videos o de PDF: sea con commit y push desde VS Code o guardando en Pages CMS.
+# Para juntar muchos guardados seguidos, el armado espera 4 minutos desde el ÚLTIMO cambio: si llega otro
+# durante la espera, la cuenta empieza de nuevo y se publica una sola vez. A mano (caso 1) no espera.
 # (Requiere Settings > Pages > Source: "GitHub Actions".)
 name: Generar páginas
 on:
@@ -13,6 +14,10 @@ on:
       - 'docs/css/**'
       - 'docs/js/**'
       - 'docs/*.html'
+      - 'content/**'
+      - 'docs/img/**'
+      - 'docs/video/**'
+      - 'docs/pdf/**'
       - 'build.js'
       - 'config/**'
       - 'optimizar-imagenes.js'
@@ -23,6 +28,7 @@ on:
       - '!docs/js/*-data.js'
       - '!docs/obra-*.html'
       - '!docs/novedad-*.html'
+      - '!docs/img/og/**'
 permissions:
   contents: write
   pages: write
@@ -32,7 +38,23 @@ concurrency:
   group: generar-paginas
   cancel-in-progress: false
 jobs:
+  # Espera 4 minutos desde el último cambio. Si llega otro cambio mientras espera, esta corrida se cancela
+  # y la nueva empieza su propia espera (así 30 guardados seguidos publican una sola vez).
+  # Es una cola aparte de la de "build": cancelar la espera nunca corta un armado que ya está en marcha.
+  esperar:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: esperar-publicacion
+      cancel-in-progress: true
+    steps:
+      - name: Esperar 4 minutos
+        run: sleep 240
+
   build:
+    needs: esperar
+    if: always() && (needs.esperar.result == 'success' || needs.esperar.result == 'skipped')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
