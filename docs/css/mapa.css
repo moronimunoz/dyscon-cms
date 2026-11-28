@@ -241,7 +241,6 @@
 /* =========================================================
    BUSCADOR DE OBRAS (solo obras.html): primera fila de la barra de filtros
    ========================================================= */
-.campo-busqueda { flex: 1 1 16rem; min-width: 12rem; }
 .busqueda-input {
   width: 100%;
   padding: .6rem 1rem .6rem 2.6rem;
@@ -256,15 +255,42 @@
 .busqueda-input:hover { border-color: var(--teal-500); }
 .busqueda-input:focus-visible { outline: 3px solid var(--teal-500); outline-offset: 2px; border-color: var(--teal-500); }
 
-/* Barra de filtros en una sola fila: Buscar | Tipo | Categoría | Estado | Vista.
-   El buscador se estira con el espacio que sobra; en pantallas más angostas los campos pasan a la fila de abajo. */
-@media (min-width: 1101px) {
-  .barra-filtros .filtro-select,
-  .barra-filtros .desplegable { min-width: 11rem; }
+/* Barra de filtros (obras.html): Buscar, Tipo, Categoría y Estado miden lo mismo y la Vista (Lista / Mapa) queda a la
+   derecha, todo en una fila. Con menos ancho van de a 2 y la Vista abajo; en el celular, uno debajo del otro. */
+.barra-filtros {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: end;
+  gap: 1rem 1.6rem;
+}
 
-  /* Línea que separa la vista (Lista / Mapa) de los filtros */
-  .vista-selector {
-    padding-left: 1.6rem;
-    border-left: 1px solid var(--linea);
+.barra-filtros .campo-filtro:not(.vista-selector),
+.barra-filtros .filtro-select,
+.barra-filtros .desplegable,
+.barra-filtros .busqueda-input {
+  width: 100%;
+  min-width: 0;
+}
+
+.barra-filtros .vista-selector {
+  grid-column: 1 / -1;
+  justify-self: start;
+  margin-left: 0;
+}
+
+@media (min-width: 1280px) {
+  .barra-filtros {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) auto;
+  }
+
+  .barra-filtros .vista-selector {
+    grid-column: auto;
+    justify-self: end;
+  }
+}
+
+@media (max-width: 600px) {
+  .barra-filtros {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
