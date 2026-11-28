@@ -1915,6 +1915,11 @@ button {
   box-shadow: 0 12px 28px rgba(27, 58, 60, .16);
 }
 
+/* "display" pisa al atributo hidden: sin esta regla la lista quedaría siempre abierta */
+.desplegable-lista[hidden] {
+  display: none;
+}
+
 .desplegable-lista:not([hidden]) {
   animation: desplegar .15s ease-out;
 }

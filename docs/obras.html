@@ -19,7 +19,7 @@
   <link rel="preload" href="fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css?v=6">
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="css/mapa.css">
+  <link rel="stylesheet" href="css/mapa.css?v=2">
   <!-- SEO:inicio -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="DyScon S.A.">
@@ -183,20 +183,21 @@
               </div>
             </div>
           </div>
+
+          <!-- Vista Lista / Mapa (js/mapa-obras.js lo muestra si hay obras con ubicación) -->
+          <div class="campo-filtro vista-selector" id="vista-selector" hidden>
+            <span class="filtros-rotulo" id="rotulo-vista">Vista</span>
+            <div class="segmentado" role="group" aria-labelledby="rotulo-vista">
+              <button type="button" class="vista-btn" data-vista="lista" aria-pressed="true">Lista</button>
+              <button type="button" class="vista-btn" data-vista="mapa" aria-pressed="false">Mapa</button>
+            </div>
+          </div>
         </div>
 
         <div class="resultados-filtro">
           <p class="contador-obras" id="contador-obras" aria-live="polite"></p>
           <ul class="filtros-activos" id="filtros-activos" aria-label="Filtros aplicados"></ul>
           <button type="button" class="borrar-filtros" id="borrar-filtros" hidden>Borrar filtros</button>
-
-          <!-- Vista Lista / Mapa (js/mapa-obras.js lo muestra si hay obras con ubicación) -->
-          <div class="vista-selector" id="vista-selector" hidden>
-            <div class="segmentado" role="group" aria-label="Ver las obras como">
-              <button type="button" class="vista-btn" data-vista="lista" aria-pressed="true">Lista</button>
-              <button type="button" class="vista-btn" data-vista="mapa" aria-pressed="false">Mapa</button>
-            </div>
-          </div>
         </div>
 
         <!-- Las tarjetas se dibujan solas desde js/obras-data.js (js/obras-lista.js) -->

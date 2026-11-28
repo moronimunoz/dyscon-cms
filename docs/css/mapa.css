@@ -2,9 +2,21 @@
    MAPA DE OBRAS (solo obras.html) - se carga junto con vendor/leaflet/leaflet.css
    ========================================================= */
 
-/* Selector Lista / Mapa, a la derecha de los filtros */
+/* Selector Lista / Mapa: cuarto campo de la barra de filtros (junto a Categoría, Tipo y Estado), a la derecha */
 .vista-selector {
   margin-left: auto;
+}
+
+/* En el celular los cuatro filtros van uno arriba del otro, a todo el ancho */
+@media (max-width: 600px) {
+  .vista-selector {
+    margin-left: 0;
+  }
+
+  .vista-btn {
+    flex: 1 1 0;
+    justify-content: center;
+  }
 }
 
 .vista-selector[hidden] {
