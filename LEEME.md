@@ -38,7 +38,7 @@ reemplazar los dos.** Para generar la versión de celulares: `ffmpeg -i portada.
 Los videos de obras y novedades se cargan solo al apretar *play* (`preload="metadata"`). Para que un mismo video no quede guardado dos veces,
 las obras y novedades pueden apuntar al mismo archivo de `docs/video/`.
 **Archivos sin uso:** `node scripts/limpiar-medios.js` muestra qué fotos y videos de `docs/img/obras`, `docs/img/novedades` y `docs/video`
-no usa ninguna obra ni novedad (no borra nada); con `--aplicar` los borra (queda en el historial de Git). Revisar la lista antes: un video
+no usa ninguna obra ni novedad (no borra nada); con `--aplicar` los borra (queda en el historial de Git); con `--sin-videos` deja los videos y toca solo fotos. Revisar la lista antes: un video
 sin uso puede ser uno que falta vincular a su obra.
 
 **Analítica.** Está configurada con Umami en `docs/js/analitica.js` (`CONFIG.proveedor`; también admite Plausible o GA4) y **solo mide en los dominios de `CONFIG.dominios`** (hoy `dysconsa.com.ar` y `www.dysconsa.com.ar`): las visitas a la dirección de pruebas de GitHub no se cuentan. No mide en pruebas locales ni con "No rastrear". Registra llamadas, mails, WhatsApp, PDF, redes, formulario enviado, mapa y páginas 404.

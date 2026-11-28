@@ -7,6 +7,7 @@
      node scripts/limpiar-medios.js            -> solo MUESTRA lo que sobra (no borra nada)
      node scripts/limpiar-medios.js --lista    -> además imprime cada archivo
      node scripts/limpiar-medios.js --aplicar  -> BORRA lo que sobra (queda en el historial de Git: se puede recuperar)
+     Con --sin-videos no se tocan los videos (por si alguno falta vincular a su obra): solo fotos.
 
    Qué mira: docs/img/obras, docs/img/novedades y docs/video. No toca el resto (logos, fondos, marcas, favicon, og),
    ni la carpeta "_sin-asignar" (fotos por ordenar). Una foto cuenta como "usada" si su ruta aparece en cualquier
@@ -18,7 +19,8 @@ const path = require('path');
 const RAIZ = path.join(__dirname, '..');
 const aplicar = process.argv.includes('--aplicar');
 const lista = process.argv.includes('--lista');
-const EXT = /\.(jpe?g|png|webp|mp4|webm)$/i;
+const sinVideos = process.argv.includes('--sin-videos');
+const EXT = sinVideos ? /\.(jpe?g|png|webp)$/i : /\.(jpe?g|png|webp|mp4|webm)$/i;
 const CARPETAS = ['docs/img/obras', 'docs/img/novedades', 'docs/video'];
 const IGNORAR = ['_sin-asignar'];
 
