@@ -19,7 +19,7 @@
   <link rel="preload" href="fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css?v=9">
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="css/mapa.css?v=3">
+  <link rel="stylesheet" href="css/mapa.css?v=4">
   <!-- SEO:inicio -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="DyScon S.A.">
@@ -134,19 +134,19 @@
           </div>
 
           <div class="campo-filtro">
-            <label class="filtros-rotulo" for="filtro-categoria">Categoría</label>
-            <select id="filtro-categoria" class="filtro-select" data-grupo="categoria">
-              <option value="todos">Todas las categorías</option>
-              <!-- las categorías (y "Favoritos", si la persona marcó alguno) las agrega js/obras-lista.js -->
-            </select>
-          </div>
-
-          <div class="campo-filtro">
             <label class="filtros-rotulo" for="filtro-tipo">Tipo</label>
             <select id="filtro-tipo" class="filtro-select" data-grupo="tipo">
               <option value="todos">Todas</option>
               <option value="propia">Propias</option>
               <option value="colaboracion">UT (Unión Transitoria)</option>
+            </select>
+          </div>
+
+          <div class="campo-filtro">
+            <label class="filtros-rotulo" for="filtro-categoria">Categoría</label>
+            <select id="filtro-categoria" class="filtro-select" data-grupo="categoria">
+              <option value="todos">Todas las categorías</option>
+              <!-- las categorías (y "Favoritos", si la persona marcó alguno) las agrega js/obras-lista.js -->
             </select>
           </div>
 
