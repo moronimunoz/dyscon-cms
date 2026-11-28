@@ -1,5 +1,5 @@
 /* contenido.js - lee content/*.json y los devuelve en el MISMO formato que hoy tienen
-   OBRAS y NOVEDADES en obras-data.js / novedades-data.js. Lo usan build.js y migrar-datos.js. */
+   OBRAS y NOVEDADES en obras-data.js / novedades-data.js. Lo usa build.js. */
 const fs = require('fs');
 const path = require('path');
 

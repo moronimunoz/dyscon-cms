@@ -13,7 +13,7 @@ ubica las obras nuevas en el mapa, corre `build.js` (regenera las páginas de ca
 Desde el guardado tarda unos 5 a 6 minutos (4 de espera y 1 a 2 de armado y publicación; en el navegador, Ctrl+F5 para ver lo último).
 
 **No editar a mano:** `docs/js/obras-data.js`, `docs/js/novedades-data.js`, `docs/js/sitio-data.js`, las páginas `obra-*.html` / `novedad-*.html`
-y las carpetas `docs/img/og/` (se pisan en cada corrida). Los datos de antes de la migración están en `legacy/`.
+y las carpetas `docs/img/og/` (se pisan en cada corrida). Los datos de antes de la migración ya no están en el proyecto: se recuperan del historial de Git (`git checkout bba5af8 -- legacy`).
 
 **Dirección del sitio y datos de la empresa (`config/sitio.json`):** de ahí salen la dirección pública (canonical de todas
 las páginas, sitemap, robots, vista previa al compartir) y los datos de la empresa que se publican para buscadores
