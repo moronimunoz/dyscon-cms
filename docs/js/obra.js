@@ -131,7 +131,7 @@
 
   const lateral = `<aside class="obra-lateral">
       ${modalidadEnBarra ? '' : `<div><p class="obra-rotulo">Modalidad</p><p class="valor">${esc(modalidad.valor)}</p>${modalidad.sub ? `<p class="sub">${esc(modalidad.sub)}</p>` : ''}</div>`}
-      ${textoMapa ? `<div><p class="obra-rotulo">Ubicación</p>${puntosMapa.length ? `<div class="mapa"><div class="mapa-ficha" id="mapa-ficha" role="region" aria-label="Mapa: ${esc(o.nombre)}"></div></div>` : ''}<div class="mapa-pie"><span class="mapa-pie-pin" aria-hidden="true"><svg class="icon"><use href="#i-pin"/></svg></span><div class="mapa-pie-texto">${direccion ? `<p class="mapa-direccion">${esc(direccion)}</p>` : ''}${avisoAprox}<a class="mapa-enlace" href="${enlaceMapa}" target="_blank" rel="noopener">Ver en OpenStreetMap <svg class="icon" aria-hidden="true"><use href="#i-flecha"/></svg></a></div></div></div>` : ''}
+      ${textoMapa ? `<div><p class="obra-rotulo">Ubicación</p>${puntosMapa.length ? `<div class="mapa"><div class="mapa-ficha" id="mapa-ficha" role="region" aria-label="Mapa: ${esc(o.nombre)}"></div></div>` : ''}<div class="mapa-pie"><span class="mapa-pie-pin" aria-hidden="true"><svg class="icon"><use href="#i-pin"/></svg></span><div class="mapa-pie-texto">${direccion ? `<p class="mapa-direccion">${esc(direccion)}</p>` : ''}${avisoAprox}</div></div><a class="mapa-enlace" href="${enlaceMapa}" target="_blank" rel="noopener">Ver en OpenStreetMap <svg class="icon" aria-hidden="true"><use href="#i-flecha"/></svg></a></div>` : ''}
       <a href="contacto.html" class="btn btn--teal obra-cta" data-evento="Consulta por obra similar">Consultar por una obra similar</a>
     </aside>`;
 
