@@ -95,4 +95,4 @@ sin uso puede ser uno que falta vincular a su obra.
 - Todo cambio queda en el historial de GitHub (pestaña *Commits*): nada se pierde. Para recuperar un archivo o una foto borrada,
   abrir `https://raw.githubusercontent.com/moronimunoz/dyscon-cms/<código-del-commit>/<ruta-del-archivo>` con el código de un commit anterior.
 - Copia fuera de GitHub: *Code > Download ZIP* en la página principal del repositorio, guardada cada tanto en el Drive de la empresa.
-- Detalle completo en el "Manual del administrador" (documento aparte).
+- Detalle completo en el "Manual del administrador": `MANUAL-ADMINISTRADOR.md`.

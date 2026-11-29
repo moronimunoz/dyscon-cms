@@ -6,8 +6,8 @@ Es un archivo **fijo**: no se arma solo desde las obras del panel. Si no se reem
 ## Cómo está armado hoy
 
 - Se enlaza desde `docs/obras.html` (botón "descarga"). Al bajarlo se llama `Catalogo-de-obras-DyScon.pdf`.
-- Fue hecho en Canva: presentación horizontal de 25 páginas (tapa, datos de la empresa, filosofía, staff, separador y fichas de obras). Pesa alrededor de 1,8 MB.
-- Las fichas están de a 6 por página (páginas 6 a 25). Cada una trae: ubicación, tipología, comitente, período y, a veces, superficie.
+- Fue hecho en Canva: presentación horizontal de 24 páginas (tapa, datos de la empresa, filosofía, staff, separador y fichas de obras). Pesa alrededor de 1,7 MB. (Antes tenía 25: se sacó una hoja el 28/11/2026.)
+- Las fichas están de a 6 por página (desde la página 6). No confirmado: en qué página termina ni si la hoja que se sacó era de fichas. Cada una trae: ubicación, tipología, comitente, período y, a veces, superficie.
 - El archivo de Canva (el diseño editable) **no está en el repo**. Dónde está guardado: No confirmado.
 - Citado en `PUBLICAR-EN-DOMINIO.md` (línea sobre el catálogo fijo).
 
