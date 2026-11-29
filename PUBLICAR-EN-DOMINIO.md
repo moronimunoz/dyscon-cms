@@ -1,7 +1,7 @@
 # Publicar el sitio en dysconsa.com.ar
 
 El sitio ya está preparado: todo lo que depende de la dirección (canonical, sitemap, robots, vista previa al compartir, datos
-para Google) sale de **un solo campo**, `url` en `config/sitio.json`. Mientras esté vacío, el sitio se ve en la dirección de
+para Google) sale de **un solo campo**, `url` en `config/sitio.json`. Mientras no esté cargado, el sitio se ve en la dirección de
 GitHub Pages y todo apunta ahí. El día de la publicación se hace esto, en este orden.
 
 ## 1. GitHub: cargar el dominio
@@ -33,14 +33,26 @@ Los valores salen de la documentación oficial de GitHub; conviene volver a mira
 
 ## 3. Cambiar la dirección en el sitio (el interruptor)
 
-Editar `config/sitio.json` (se puede hacer desde la web de GitHub: abrir el archivo > lápiz > *Commit changes*):
+La dirección **no se edita desde el panel**: está oculta a propósito, porque si se cambia mal rompe el sitio. Se hace en la web
+de GitHub:
+
+1. Abrir el archivo `config/sitio.json` y tocar el lápiz (*Edit this file*).
+2. Hoy el archivo **no tiene** la línea `url` (el panel borra los campos vacíos al guardar). Agregarla justo arriba de la línea
+   `"empresa": {`, con la coma al final:
 
 ```json
-"url": "https://dysconsa.com.ar",
+  "url": "https://dysconsa.com.ar",
+  "empresa": {
 ```
 
-Sin barra final y sin `www`. Al guardar, se dispara solo "Generar páginas" (el archivo está dentro de `config/**`), que
-rehace las 52 páginas de obras y novedades, el sitemap y el robots con la dirección nueva. Tarda de 2 a 4 minutos.
+   Sin barra final y sin `www`. Si la línea ya existiera, solo se cambia lo que está entre comillas.
+3. Tocar **Commit changes**.
+
+Al guardar, se dispara solo "Generar páginas" (el archivo está dentro de `config/**`): espera 4 minutos y después rehace las
+páginas de obras y novedades, el sitemap y el robots con la dirección nueva. En total, unos 5 a 6 minutos.
+
+*No confirmado:* que el panel conserve la línea `url` en los guardados siguientes (la configuración del panel dice que sí). Después
+del primer guardado desde el panel con el dominio ya cargado, revisar en `config/sitio.json` que la línea siga ahí.
 
 La analítica ya está limitada a `dysconsa.com.ar` y `www.dysconsa.com.ar` (`CONFIG.dominios` en `docs/js/analitica.js`):
 no hay que tocar nada para que empiece a medir ahí.
@@ -72,7 +84,7 @@ Estos no se arreglan con código; dependen de cuentas de terceros. Cómo pasarlo
 
 ## 6. Volver atrás
 
-Dejar `"url": ""` en `config/sitio.json`, quitar el dominio en Settings > Pages y esperar la corrida de "Generar páginas".
+Borrar la línea `"url"` de `config/sitio.json` (o dejarla vacía: `"url": ""`), quitar el dominio en Settings > Pages y esperar la corrida de "Generar páginas".
 
 ## Pendientes de contenido que conviene resolver antes de anunciar
 

@@ -1,7 +1,7 @@
 # Guía: activar el botón de WhatsApp
 
 El sitio ya trae el botón de WhatsApp hecho y probado. Hoy está **apagado** porque la empresa todavía no tiene un número
-oficial. Cuando lo tengan, se enciende cambiando **una sola línea** (no hay que tocar código).
+oficial. Cuando lo tengan, se enciende cargando el número **desde el panel** (no hay que tocar código).
 
 ## Cómo funciona
 
@@ -35,24 +35,18 @@ limpia solo. Pero **no** acepta el 0 del código de área ni el 15: si los dejá
 
 ## Paso a paso
 
-1. Entrá al repositorio en GitHub y abrí el archivo **`config/sitio.json`**.
-2. Tocá el lápiz (*Edit this file*).
-3. Buscá la línea `"whatsapp": "",` y poné el número entre las comillas:
-
-   ```json
-   "whatsapp": "5493415551234",
-   ```
-
-4. (Opcional) Cambiá el mensaje que aparece escrito en el chat, en la línea de abajo:
-
-   ```json
-   "whatsapp_mensaje": "Hola, quisiera hacer una consulta.",
-   ```
-
-   Si lo dejás vacío (`""`), el chat se abre sin texto. Evitá las comillas dobles dentro del mensaje.
-5. Tocá **Commit changes**. Al guardar, "Generar páginas" arranca solo (el archivo está dentro de `config/`).
-   En la pestaña **Actions** tiene que terminar en verde. Tarda de 2 a 4 minutos.
+1. Entrá al panel (https://app.pagescms.org) con tu usuario de GitHub y abrí el proyecto **dyscon-cms**.
+2. En el menú, entrá a **Contacto (WhatsApp y mail)**.
+3. En **Número de WhatsApp** escribí el número (ver la tabla de arriba), por ejemplo `5493415551234`.
+4. (Opcional) Cambiá el **Mensaje de saludo de WhatsApp**: es el texto que aparece escrito en el chat. Si lo dejás vacío, el chat
+   se abre sin texto. Evitá las comillas dobles dentro del mensaje.
+5. Tocá **Guardar**. Al guardar, el sitio se publica solo: espera 4 minutos y después arma y publica (en total, unos 5 a 6
+   minutos). Podés seguirlo en GitHub, pestaña **Actions** > **Generar páginas**: tiene que terminar en verde.
 6. Abrí el sitio y actualizá con **Ctrl+F5** (en el celular, cerrá y abrí la página).
+
+> Si en algún momento el panel no está disponible, también se puede cargar editando `config/sitio.json` en la web de GitHub
+> (lápiz > *Commit changes*): agregá `"whatsapp": "5493415551234",` dentro del bloque `"empresa"`. Ojo: el panel borra los campos
+> vacíos al guardar, por eso hoy esa línea no figura en el archivo; no es un error.
 
 ## Cómo comprobar que quedó bien
 
@@ -69,7 +63,7 @@ limpia solo. Pero **no** acepta el 0 del código de área ni el 15: si los dejá
 | No aparece el botón | Que el número esté entre las comillas, que la corrida de Actions haya terminado en verde y que hayas actualizado con Ctrl+F5. |
 | La corrida muestra un aviso del WhatsApp | El formato está mal (ver "Cómo escribir el número"). El botón no se muestra hasta corregirlo. |
 | Abre WhatsApp pero dice que el número no existe | Casi siempre falta el 9 después del 54, o quedó el 15 en el medio. |
-| Quiero apagarlo otra vez | Dejá `"whatsapp": "",` (vacío) y guardá. |
+| Quiero apagarlo otra vez | En el panel, borrá el número (que quede vacío) y guardá. |
 
 ## Opcional: mostrar también el número en la página Contacto
 
