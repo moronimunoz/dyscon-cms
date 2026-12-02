@@ -6,24 +6,24 @@ const NOVEDADES = [
     "titulo": "Participamos de Experiencia TIIC 2026",
     "categoria": "Eventos",
     "fecha": "2026-10-20",
-    "portada": "2026_10_20_tiic/poster.jpg",
+    "portada": "placeholder/00.jpg",
     "resumen": "",
     "texto": [
-      "🚀 Innovación que transforma la construcción.<br><br>Desde <b>Dyscon S.A.</b> participamos de <b>Experiencia TIIC 2026</b>, un encuentro organizado por <b>la Cámara Argentina de la Construcción en Buenos Aires.</b><br><br>Una jornada para conocer nuevas tecnologías, descubrir tendencias y conectar con ideas que están transformando el futuro de nuestra industria.<br><br>Seguimos apostando a la innovación, el aprendizaje y la evolución constante. 🏗️"
+      "🚀 Incididunt est incididunt ex exercitation.<br><br>Nulla <b>Mollit D.A.</b> exercitation ad <b>Consectetur ENIM 2026</b>, in cupidatat adipiscing est <b>et Aliqua Consequat ea in Exercitation do Labore Lorem.</b><br><br>Est aliquip esse officia mollit consectetur, voluptate adipiscing l pariatur est magna sed irure reprehenderit et aliqua ex commodo excepteur.<br><br>Deserunt consequat u et incididunt, ex consectetur a id consequat voluptate. 🏗️"
     ],
     "fotos": [
-      "2026_10_20_tiic/poster.jpg",
-      "2026_10_20_tiic/01.jpg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg"
     ],
     "video": [
       {
         "src": "novedades/tiic.mp4",
-        "poster": "2026_10_20_tiic/v1.webp",
+        "poster": "placeholder/00.jpg",
         "vertical": true
       },
       {
         "src": "novedades/tiic2.mp4",
-        "poster": "2026_10_20_tiic/v2.webp",
+        "poster": "placeholder/00.jpg",
         "vertical": true,
         "titulo": "Charla: segunda parte"
       }
@@ -34,15 +34,15 @@ const NOVEDADES = [
     "titulo": "Inauguración de Tecnoteca",
     "categoria": "Eventos",
     "fecha": "2025-11-12",
-    "portada": "2025_11_12_tecnoteca/03.jpg",
+    "portada": "placeholder/00.jpg",
     "resumen": "",
     "texto": [
-      "El intendente Pablo Javkin encabezó este miércoles 12 de noviembre la inauguración oficial de Tecnoteca Rosario, una nueva escuela de tecnología y oficios digitales que funcionará en el Galpón 13 (Estévez Boero 700), sobre la Rambla del Tricentenario. Este espacio educativo integra una de las obras del legado por los 300 años de la ciudad y se proyecta como polo de referencia para el crecimiento tecnológico y comunitario de las juventudes rosarinas.<br>Impulsada por la Municipalidad de Rosario, la Tecnoteca busca acercar a jóvenes al mundo de la tecnología, el trabajo y la creatividad digital. Su creación apunta a fortalecer el talento local y generar nuevas oportunidades para el desarrollo de conocimientos y habilidades tecnológicas. De esta manera, Rosario se consolida como una ciudad líder en innovación y creatividad, conectando talento local con oportunidades reales de formación y crecimiento."
+      "Et incididunt Nulla Cillum proident sint consequat 12 ut excepteur ad exercitation commodo in Cupidatat Eiusmod, sit magna laboris ex incididunt c laborum consequat qui adipiscing ad ex Cillum 13 (Officia Nulla 700), culpa ut Dolore qui Reprehenderit. Duis officia cupidatat eiusmod est et sed dolor qui fugiat sit sed 300 aute et ad veniam t in deserunt enim quis et incididunt aute ea consectetur consectetur v consectetur et sit adipiscing voluptate.<br>Excepteur est do Reprehenderit et Laboris, ex Voluptate lorem laborum r nostrud et irure ex ea adipiscing, id eiusmod s et consectetur aliquip. Ea proident mollit q incididunt et laboris minim i officia mollit reprehenderit esse et incididunt ex reprehenderit a consectetur exercitation. Ut duis aliqua, Aliquip ea excepteur anim qui labore culpa ad adipiscing m consectetur, incididunt eiusmod velit qui reprehenderit veniam ea excepteur e consectetur."
     ],
     "fotos": [
-      "2025_11_12_tecnoteca/01.jpg",
-      "2025_11_12_tecnoteca/02.jpg",
-      "2025_11_12_tecnoteca/00.jpg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg"
     ],
     "video": "c6oSxMGdOtA"
   },
@@ -51,39 +51,39 @@ const NOVEDADES = [
     "titulo": "Lanzamiento de \"Nodo\", el nuevo parque Industrial",
     "categoria": "Eventos",
     "fecha": "2026-03-21",
-    "portada": "2026_03_21_nodo/poster.jpg",
-    "resumen": "Lanzamiento de \"Nodo\", el nuevo parque Industrial",
+    "portada": "placeholder/00.jpg",
+    "resumen": "Consectetur et \"Sint\", ex lorem fugiat Incididunt",
     "texto": [
-      "<h2>Nace Nodo, el parque industrial que apunta a captar empresas alimenticias</h2><p>Con foco en la industria alimenticia y una apuesta fuerte a la infraestructura, un nuevo parque industrial busca abrirse camino en el cordón sur del Gran Rosario. Se trata de <strong>Nodo</strong>, un desarrollo privado impulsado por <strong>Grupo Nasini</strong> Inversiones junto a <strong>Mariano Schor</strong>, de la constructora <strong>Dyscon</strong>, que ya puso en marcha las obras y apunta a captar empresas que hoy operan “atrapadas” dentro del tejido urbano.<br>Según explicó <strong>Nasini</strong>, el foco en las alimenticias surgió tras detectar una demanda creciente de empresas que necesitan expandirse pero enfrentan limitaciones dentro de las ciudades.<br>“Hay muchas industrias alimenticias que quedaron atrapadas dentro del eje urbano, con problemas logísticos, de habilitaciones y de crecimiento”, señaló. “Muchas veces no se mudan porque los parques industriales no tienen los servicios específicos que necesitan”.<br>Por eso, Nodo incorporó infraestructura especialmente diseñada para ese segmento: planta potabilizadora de agua, red cloacal, acceso a gas y capacidad eléctrica industrial.<br><br>Enlace de Instagram (Presione aqui): <a target=\"_blank\" rel=\"noopener\" href=\"https://www.instagram.com/econodoproductivo/\"><strong><u>Eco Nodo Productivo</u></strong></a></p>"
+      "<h2>Enim Quis, et aliqua adipiscing non fugiat s tempor occaecat exercitation</h2><p>Qui quis ea in cupidatat consectetur m sit laboris veniam l in ipsumdolorsitam, ad minim cillum adipiscing nulla eiusmod labore et ad veniam est sit Sint Eiusmod. Ut lorem ad <strong>Enim</strong>, ea adipiscing laborum consequat sed <strong>Culpa Aliqua</strong> Consectetur dolor c <strong>Laborum Irure</strong>, ut et exercitation <strong>Veniam</strong>, qui in anim do labore qui nulla e cillum o mollit pariatur sit sed aliqua “consequat” cillum sit mollit tempor.<br>Magna ullamco <strong>Aliqua</strong>, ex anim in est exercitation labore nisi deserunt est commodo excepteur id pariatur est excepteur incididunt quis voluptate exercitation mollit do non proident.<br>“Est veniam incididunt exercitation qui pariatur voluptate dolore non qui cillum, sit cupidatat adipiscing, ut reprehenderitv v ea consectetur”, mollit. “Tempor velit et ad lorem cillum sed laborum exercitation ut dolore sed consequat consectetur est cupidatat”.<br>Sed non, Duis cupidatat dolorsitametcon reprehenderit occaecat enim non pariatur: cillum incididuntutla ut anim, sit aliquip, cillum a est v voluptate excepteur incididunt.<br><br>Veniam ea Excepteur (Deserunt enim): <a target=\"_blank\" rel=\"noopener\" href=\"https://www.instagram.com/econodoproductivo/\"><strong><u>Est Nisi Incididunt</u></strong></a></p>"
     ],
     "fotos": [
-      "2026_03_21_nodo/mwct7v7e-6diedjo5.jpg",
-      "2026_03_21_nodo/mwct813n-3izbjc7w.jpg",
-      "2026_03_21_nodo/mwct84q3-ejmvjdlk.jpg",
-      "2026_03_21_nodo/mwct88yz-okjjqrdq.jpg",
-      "2026_03_21_nodo/mwct8dbf-nvwzv4bn.jpg",
-      "2026_03_21_nodo/mwct8hoc-rvv18ztl.jpg",
-      "2026_03_21_nodo/mwct8m2h-lzw4dy1e.jpg",
-      "2026_03_21_nodo/mwct8oto-8ds9ygmk.jpg",
-      "2026_03_21_nodo/mwct8sn6-s119f7oh.jpg",
-      "2026_03_21_nodo/mwct8wxb-pz36shvz.jpg",
-      "2026_03_21_nodo/mwct8zj1-06u3ohe0.jpg",
-      "2026_03_21_nodo/mwct921i-jmwp9ml2.jpg",
-      "2026_03_21_nodo/mwct94tc-z7eibn7j.jpg",
-      "2026_03_21_nodo/mwct977o-lrp0embc.jpg",
-      "2026_03_21_nodo/mwct99rv-qv3wwh24.jpg",
-      "2026_03_21_nodo/mwct9d2w-uigm5sx3.jpg",
-      "2026_03_21_nodo/mwct9kqd-cwbegym6.jpg",
-      "2026_03_21_nodo/mwct9pfc-14hnqtuw.jpg",
-      "2026_03_21_nodo/mwct9uan-wk0jze01.jpg",
-      "2026_03_21_nodo/mwct9xsb-tnm8gugu.jpg",
-      "2026_03_21_nodo/mwcta41i-b16vvqrm.jpg",
-      "2026_03_21_nodo/mwcta8s7-3hc5x28i.jpg",
-      "2026_03_21_nodo/mwctadoi-avxj0oxl.jpeg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg",
+      "placeholder/04.jpg",
+      "placeholder/05.jpg",
+      "placeholder/06.jpg",
+      "placeholder/07.jpg",
+      "placeholder/08.jpg",
+      "placeholder/09.jpg",
+      "placeholder/10.jpg",
+      "placeholder/11.jpg",
+      "placeholder/12.jpg",
+      "placeholder/13.jpg",
+      "placeholder/14.jpg",
+      "placeholder/15.jpg",
+      "placeholder/16.jpg",
+      "placeholder/17.jpg",
+      "placeholder/18.jpg",
+      "placeholder/19.jpg",
+      "placeholder/20.jpg",
+      "placeholder/21.jpg",
+      "placeholder/22.jpg"
     ],
     "video": {
       "src": "obras/nodo.mp4",
-      "poster": "2026_03_21_nodo/poster.jpg"
+      "poster": "placeholder/00.jpg"
     }
   },
   {
@@ -91,15 +91,15 @@ const NOVEDADES = [
     "titulo": "Reinauguración del Monumento Nacional a la Bandera",
     "categoria": "Eventos",
     "fecha": "2026-06-17",
-    "portada": "2026_06_17_monumento/02.jpeg",
+    "portada": "placeholder/00.jpg",
     "resumen": "",
     "texto": [
-      "El <strong>Monumento Nacional a la Bandera en Rosario</strong> fue reinaugurado oficialmente el miércoles 17 de junio de 2026, tras una restauración integral que concluyó más de una década de obras inconclusas.  La iniciativa, asumida por <strong>el gobierno de la provincia de Santa Fe</strong> bajo la conducción de Maximiliano Pullaro, permitió recuperar sectores históricos como la Fuente de las Proas, la Sala de las Banderas y el mirador de la torre principal, que ahora cuenta con un nuevo ascensor.<br>La celebración culminó el 20 de junio de 2026 con el acto central por el Día de la Bandera, que contó con la presencia del presidente <strong>Javier Milei</strong> y el gobernador <strong>Maximiliano Pullaro</strong>, seguido de una gran fiesta popular con el cierre musical de <strong>Abel Pintos</strong>.  Durante las jornadas de reinauguración, miles de estudiantes de todo el país participaron de la tradicional Promesa de Lealtad a la Bandera en el Patio Cívico. <br><br><strong>Aspectos clave de la restauración:</strong><br><strong>· Inversión y gestión:</strong> La provincia asumió una deuda millonaria y financió los trabajos pendientes que los gobiernos nacionales anteriores no completaron. <br><strong>· Recuperación patrimonial:</strong> Se restauraron esculturas, elementos de bronce, la llama votiva y se renovaron los sistemas eléctricos e iluminación con tecnología LED.<br><strong>· Accesibilidad:</strong> Se incorporaron mejoras en accesibilidad, incluyendo rampas y la habilitación definitiva del ascensor para el mirador a 70 metros de altura."
+      "Ex <strong>Voluptate Proident i do Nostrud et Laboris</strong> sit exercitation exercitation id consequat 17 ut culpa ad 2026, amet est exercitation deserunt non occaecat est ad sed cillum in magna consectetur.  Ut adipiscing, laboris est <strong>ea proident id do voluptate et Velit Ex</strong> quis in incididunt do Consectetur Ullamco, deserunt consequat occaecat adipiscing enim do Labore et non Irure, ea Sunt id non Occaecat d ad aliquip ea in nulla consequat, sed ipsum aliqua est ea irure deserunt.<br>Do consectetur ullamco ad 20 ex magna in 2026 sit do quis ullamco est ex Sed in id Eiusmod, sit nulla non ex voluptate sit incididunt <strong>Tempor Irure</strong> i ad adipiscing <strong>Consectetur Officia</strong>, laborum do sed aute aliqua aliquip sit in mollit eiusmod ut <strong>Quis Aliqua</strong>.  Aliquip qui proident id duisauteirurei, irure ea consectetur id aute ut sint exercitation ex ea consectetur Laborum do Nostrud s ad Aliquip ea in Velit Tempor. <br><br><strong>Occaecat lorem ad ex exercitation:</strong><br><strong>· Excepteur s eiusmod:</strong> Ut excepteur aliqua non dolor adipiscing t pariatur non proident incididunt sit sed excepteur incididunt adipiscing ut consectetur. <br><strong>· Exercitation consectetur:</strong> Ea consectetur incididunt, consequat ut dolore, ad nulla cillum d id consequat sed proident incididunt v consectetur sed incididunt QUI.<br><strong>· Reprehenderit:</strong> Et exercitation aliquip ea reprehenderit, incididunt tempor c et exercitation adipiscing sed proident sint do nostrud l 70 aliqua ex cillum."
     ],
     "fotos": [
-      "2026_06_17_monumento/00.jpg",
-      "2026_06_17_monumento/01.jpg",
-      "2026_06_17_monumento/02.jpeg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg"
     ],
     "video": "Hg_EGB0ZTkc"
   }

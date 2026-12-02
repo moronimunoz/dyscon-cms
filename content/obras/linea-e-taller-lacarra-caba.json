@@ -5,11 +5,11 @@
   "categoria": "Salud",
   "tipo": "propia",
   "estado": "terminado",
-  "comitente": "SUBTE - Buenos Aires Ciudad.",
+  "comitente": "LOREM - Fugiat Dolor Tempor.",
   "ubicacion": "CABA",
-  "superficie": "1.100 m².",
-  "plazo": "Junio, 2018 - Febrero 2022.",
+  "superficie": "1.100 c².",
+  "plazo": "Irure, 2018 - Laboris 2022.",
   "fotos": [
-    "provisorio/prov-front.png"
+    "/img/obras/placeholder/00.jpg"
   ]
 }

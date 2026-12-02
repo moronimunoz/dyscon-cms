@@ -5,19 +5,19 @@
   "categoria": "Viviendas",
   "tipo": "propia",
   "estado": "terminado",
-  "comitente": "Particular",
+  "comitente": "Adipiscing",
   "ubicacion": "Rosario · Santa Fe",
   "mapa": "España 543, Rosario, Santa Fe",
   "direccion": "España 543, Rosario, Santa Fe",
-  "superficie": "45 m².",
-  "resumen": "<p>restauración y puesta en valor de un departamento ubicado en calle España 543</p>",
+  "superficie": "45 e².",
+  "resumen": "<p>exercitation f fugiat id magna ut et exercitation aliquip ea lorem Mollit 543</p>",
   "descripcion": [
-    "<p>Se llevó adelante la restauración y puesta en valor de un departamento ubicado en calle España 543, en la ciudad de Rosario. La intervención comprendió trabajos de pintura y encerado de superficies, renovación del mobiliario y actualización integral del baño.</p><p>Además, se realizó el recambio de muebles y equipamiento, incorporando nuevos elementos para mejorar la funcionalidad, el confort y la estética de los ambientes.</p><p>La obra permitió renovar los espacios interiores y optimizar sus condiciones de uso, mediante una intervención que combinó tareas de mantenimiento, restauración y modernización.</p>"
+    "<p>Do magna proident ad exercitation i fugiat id ipsum ut et exercitation aliquip ea nulla Mollit 543, do ut dolore ad Aliquip. Ea exercitation incididunt pariatur ut ullamco e pariatur ea consectetur, incididunt sed incididunt u reprehenderit pariatur sed aute.</p><p>Mollit, do nostrud et deserunt ex commodo r exercitation, exercitation labore excepteur sint aliquip ea reprehenderit, id eiusmod c et deserunt ex sit excepteur.</p><p>Id anim occaecat ullamco sed pariatur incididunt l cupidatat sed consectetur et est, pariatur sed exercitation qui eiusmod labore et reprehenderit, exercitation e reprehenderit.</p>"
   ],
   "fotos": [
-    "restauracion-espana-543/00.jpg",
-    "restauracion-espana-543/01.jpeg",
-    "restauracion-espana-543/02.jpeg",
-    "restauracion-espana-543/03.jpeg"
+    "/img/obras/placeholder/00.jpg",
+    "/img/obras/placeholder/01.jpg",
+    "/img/obras/placeholder/02.jpg",
+    "/img/obras/placeholder/03.jpg"
   ]
 }

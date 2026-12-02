@@ -2050,3 +2050,9 @@ button {
 }
 @media (prefers-reduced-motion: reduce) { .whatsapp-flotante { transition: none; } .whatsapp-flotante:hover { transform: none; } }
 @media print { .whatsapp-flotante { display: none; } }
+
+/* ===== Logo Cumorah: blanco sobre fondo oscuro, negro sobre fondo claro ===== */
+.header:not(.con-sombra) .logo-sobre-claro,
+.header.con-sombra .logo-sobre-oscuro {
+  display: none;
+}

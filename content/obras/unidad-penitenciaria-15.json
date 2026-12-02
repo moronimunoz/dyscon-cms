@@ -6,27 +6,27 @@
   "categoria": "Comunidad",
   "tipo": "propia",
   "estado": "obra",
-  "comitente": "Unidad Ejecutora de Infraestructura.",
+  "comitente": "Fugiat Cupidatat do Temporincididun.",
   "ubicacion": "Piñero · Santa Fe",
   "mapa": "W633+3G Piñero, Santa Fe",
   "direccion": "Ruta A012 y 14",
-  "superficie": "46.000 m².",
-  "plazo": "Abril 2025 - En ejecución.",
-  "resumen": "<p>La Unidad Penitenciaria N.º 15 forma parte del programa provincial de ampliación de la infraestructura penitenciaria, con un proyecto que contempla seis módulos de alojamiento y edificios complementarios destinados al funcionamiento del establecimiento.</p>",
+  "superficie": "46.000 u².",
+  "plazo": "Velit 2025 - Ea excepteur.",
+  "resumen": "<p>Id Tempor Reprehenderit A.º 15 minim irure qui proident incididunt do incididunt et ad exeacommodocons reprehenderit, sit et deserunt qui voluptate enim laborum do consectetur n cupidatat excepteursintoc incididunt do proidentsuntcu est officiadeserunt.</p>",
   "descripcion": [
-    "<p>La Unidad Penitenciaria N.º 15 forma parte del programa provincial de ampliación de la infraestructura penitenciaria, con un proyecto que contempla seis módulos de alojamiento y edificios complementarios destinados al funcionamiento del establecimiento.<br><br>El desarrollo prevé espacios de ingreso, pabellones, áreas educativas, talleres, cocinas y sectores de apoyo, junto con infraestructura de servicios y circulación interna.<br><br>La magnitud del proyecto requiere la coordinación de distintas especialidades constructivas y de instalaciones, en el marco de una intervención pública orientada a ampliar la capacidad del sistema penitenciario santafesino.</p>"
+    "<p>Id Tempor Reprehenderit E.º 15 culpa lorem qui proident incididunt do incididunt et ad seddoeiusmodtem reprehenderit, sit et deserunt qui voluptate sunt laborum do consectetur v cupidatat nostrudexercita adipiscing id nisialiquipexe est consequatduisau.<br><br>Do incididunt dolor deserunt ex commodo, adipiscing, nulla adipiscing, occaecat, ullamco s pariatur ea irure, velit est culpaquiofficia ex voluptate a consectetur eiusmod.<br><br>Ut proident sit pariatur occaecat in exercitation do voluptate seddoeiusmodte reprehenderit u do reprehenderit, et ad culpa ea est exercitation eiusmod voluptate n laboris ex voluptate non laborum reprehenderit consectetur.</p>"
   ],
-  "portada": "unidad-penitenciaria-15/02.jpeg",
+  "portada": "/img/obras/placeholder/00.jpg",
   "fotos": [
-    "unidad-penitenciaria-15/02.jpeg",
-    "unidad-penitenciaria-15/00.jpg",
-    "unidad-penitenciaria-15/01.webp",
-    "unidad-penitenciaria-15/03.jpeg"
+    "/img/obras/placeholder/00.jpg",
+    "/img/obras/placeholder/01.jpg",
+    "/img/obras/placeholder/02.jpg",
+    "/img/obras/placeholder/03.jpg"
   ],
   "videos": [
     {
       "archivo": "obras/up.mp4",
-      "poster": "/img/obras/unidad-penitenciaria-15/00.jpg",
+      "poster": "/img/obras/placeholder/00.jpg",
       "vertical": false
     }
   ]

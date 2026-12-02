@@ -4,20 +4,20 @@
   "nombre": "Remodelación Plaza San Martín",
   "categoria": "Espacio Público",
   "tipo": "colaboracion",
-  "con": "<b>Del Sol</b> - Empresa Constructora",
+  "con": "<b>Est Sit</b> - Nostrud Exercitation",
   "estado": "terminado",
   "ubicacion": "Rosario · Santa Fe",
   "mapa": "3942+G4 Rosario, Santa Fe",
   "direccion": "Plaza San Martin, Rosario, Santa Fe",
-  "superficie": "14.000 m².",
-  "plazo": "Noviembre, 2014 - Mayo, 2015.",
-  "portada": "plaza-san-martin/00.jpg",
+  "superficie": "14.000 a².",
+  "plazo": "Consequat, 2014 - Aute, 2015.",
+  "portada": "/img/obras/placeholder/00.jpg",
   "fotos": [
-    "plaza-san-martin/04.webp",
-    "plaza-san-martin/01.webp",
-    "plaza-san-martin/02.webp",
-    "plaza-san-martin/03.webp",
-    "plaza-san-martin/00.jpg",
-    "plaza-san-martin/05.jpg"
+    "/img/obras/placeholder/00.jpg",
+    "/img/obras/placeholder/01.jpg",
+    "/img/obras/placeholder/02.jpg",
+    "/img/obras/placeholder/03.jpg",
+    "/img/obras/placeholder/04.jpg",
+    "/img/obras/placeholder/05.jpg"
   ]
 }

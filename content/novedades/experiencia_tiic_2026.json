@@ -3,23 +3,23 @@
   "titulo": "Participamos de Experiencia TIIC 2026",
   "categoria": "Eventos",
   "fecha": "2026-10-20",
-  "portada": "2026_10_20_tiic/poster.jpg",
+  "portada": "/img/novedades/placeholder/00.jpg",
   "texto": [
-    "🚀 Innovación que transforma la construcción.<br><br>Desde <b>Dyscon S.A.</b> participamos de <b>Experiencia TIIC 2026</b>, un encuentro organizado por <b>la Cámara Argentina de la Construcción en Buenos Aires.</b><br><br>Una jornada para conocer nuevas tecnologías, descubrir tendencias y conectar con ideas que están transformando el futuro de nuestra industria.<br><br>Seguimos apostando a la innovación, el aprendizaje y la evolución constante. 🏗️"
+    "🚀 Incididunt est incididunt ex exercitation.<br><br>Nulla <b>Mollit D.A.</b> exercitation ad <b>Consectetur ENIM 2026</b>, in cupidatat adipiscing est <b>et Aliqua Consequat ea in Exercitation do Labore Lorem.</b><br><br>Est aliquip esse officia mollit consectetur, voluptate adipiscing l pariatur est magna sed irure reprehenderit et aliqua ex commodo excepteur.<br><br>Deserunt consequat u et incididunt, ex consectetur a id consequat voluptate. 🏗️"
   ],
   "fotos": [
-    "2026_10_20_tiic/poster.jpg",
-    "2026_10_20_tiic/01.jpg"
+    "/img/novedades/placeholder/00.jpg",
+    "/img/novedades/placeholder/01.jpg"
   ],
   "videos": [
     {
       "archivo": "novedades/tiic.mp4",
-      "poster": "2026_10_20_tiic/v1.webp",
+      "poster": "/img/novedades/placeholder/00.jpg",
       "vertical": true
     },
     {
       "archivo": "novedades/tiic2.mp4",
-      "poster": "2026_10_20_tiic/v2.webp",
+      "poster": "/img/novedades/placeholder/00.jpg",
       "vertical": true,
       "titulo": "Charla: segunda parte"
     }

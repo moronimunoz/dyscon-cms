@@ -7,28 +7,28 @@ const OBRAS = [
     "categoria": "Comunidad",
     "tipo": "propia",
     "estado": "inicio",
-    "comitente": "Fideicomiso.",
+    "comitente": "Consectetur.",
     "ubicacion": "Rosario · Santa Fe",
     "mapa": "-32.93471315323165, -60.643166777856244",
     "direccion": "Arturo Illia 1690, Rosario, Santa Fe",
-    "resumen": "<p>Dyscon S.A. proyecta incorporar un nuevo espacio gastronómico en las inmediaciones de la ribera de Rosario, con una propuesta que combina arquitectura contemporánea, naturaleza y gastronomía.</p>",
+    "resumen": "<p>Mollit E.L. proident incididunt ex ipsum officia exercitation do est reprehenderit ad ex cillum in Laborum, sed non excepteur est aliquip exercitation reprehenderit, incididunt v consectetur.</p>",
     "descripcion": [
-      "Dyscon S.A. proyecta incorporar un nuevo espacio gastronómico en las inmediaciones de la ribera de Rosario, con una propuesta que combina arquitectura contemporánea, naturaleza y gastronomía.",
-      "El establecimiento contará con amplios espacios vidriados, ambientes interiores y exteriores, materiales cálidos y vistas privilegiadas al paisaje del río Paraná. Un lugar pensado para disfrutar de una experiencia gastronómica diferente, donde la elegancia, el confort y el entorno natural se integran en armonía. Perfeto para crear recuerdos hermosos y vivir un experiencia encantadora."
+      "Dolore E.U. occaecat adipiscing id ipsum nostrud exercitation ad sed reprehenderit in id tempor ut Ullamco, qui est voluptate sed laborum exercitation reprehenderit, adipiscing c consectetur.",
+      "Ea suntculpaquioff ullamco est aliquip occaecat excepteur, cupidatat adipiscing i adipiscing, incididunt aliquip c fugiat reprehenderit do nostrud est sit Veniam. Ea dolor laborum elit voluptate et qui consectetur exercitation excepteur, dolor do voluptate, et laboris n ea officia laborum do occaecat et laboris. Aliquip amet culpa cupidatat pariatur e magna ad consectetur consectetur."
     ],
     "datos": [
-      "Superficie: PB y en PA: 245 m²"
+      "Superficie: ET o ex EA: 245 a²"
     ],
-    "miniatura": "casa-m/01.jpg",
+    "miniatura": "placeholder/00.jpg",
     "fotos": [
-      "casa-m/00.jpg",
-      "casa-m/01.jpg",
-      "casa-m/02.jpg",
-      "casa-m/03.jpg",
-      "casa-m/04.jpg",
-      "casa-m/05.jpg",
-      "casa-m/mw470c4s-cknc9o5e.jpg",
-      "casa-m/mw470idr-zu21ct1e.jpg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg",
+      "placeholder/04.jpg",
+      "placeholder/05.jpg",
+      "placeholder/06.jpg",
+      "placeholder/07.jpg"
     ],
     "coords": [
       -32.934713,
@@ -46,38 +46,38 @@ const OBRAS = [
     "categoria": "Educación",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Ministerio de economía, Unidad Ejecutora Provincial (UE).",
+    "comitente": "Adipiscing ad pariatur, Cillum Excepteur Incididunt (DO).",
     "ubicacion": "Ricardone · Santa Fe",
     "mapa": "-32.77486960487831, -60.79787343957392",
     "direccion": "Club del Pueblo 1531, Ricardone, Santa Fe",
-    "resumen": "<p>DYSCON S.A. llevó adelante la construcción del nuevo edificio de la Escuela de Educación Secundaria Orientada N.º 1548 de Ricardone, impulsada por el Gobierno de Santa Fe mediante el programa Santa Fe + Conectada</p>",
+    "resumen": "<p>ALIQUA D.M. minim deserunt do exercitation sit lorem pariatur ea in Laborum do Voluptate Adipiscing Cupidatat E.º 1548 ea Excepteur, cupidatat est ut Proident ad Culpa Ea proident id pariatur Minim Et + Cupidatat</p>",
     "descripcion": [
-      "DYSCON S.A. llevó adelante la construcción del nuevo edificio de la Escuela de Educación Secundaria Orientada N.º 1548 de Ricardone, impulsada por el Gobierno de Santa Fe mediante el programa Santa Fe + Conectada. La obra tuvo como propósito ampliar la infraestructura educativa de la localidad, responder a la creciente demanda de espacios para la educación secundaria y brindar mejores condiciones para la enseñanza y el aprendizaje.",
-      "El establecimiento cuenta con ocho aulas, laboratorio, taller multipropósito, Centro de Recursos Multimediales, SUM, sectores administrativos, sanitarios y espacios de circulación."
+      "VENIAM L.N. ipsum pariatur ut exercitation qui velit occaecat in id Eiusmod ut Excepteur Incididunt Consequat F.º 1548 in Cupidatat, consequat non et Deserunt ex Irure In deserunt do occaecat Ipsum Ad + Consequat. Ea duis aute esse voluptate ullamco ad ametconsectetur excepteur id do voluptate, excepteur t ex voluptate officia id pariatur enim et cupidatat adipiscing m officia laborum consectetur anim et cupidatat n ea consectetur.",
+      "Id commodoconsequa dolore non anim culpa, consectetur, mollit velitessecillu, Aliqua ex Occaecat Reprehenderit, EST, pariatur cupidatatnonpro, adipiscing c proident id consectetur."
     ],
     "datos": [
-      "Plazo: Octubre 2024 - Finalizado."
+      "Plazo: Nostrud 2024 - Adipiscing."
     ],
-    "portada": "escuela-ricardone/001.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "escuela-ricardone/000.jpg",
-      "escuela-ricardone/001.jpg",
-      "escuela-ricardone/002.jpg",
-      "escuela-ricardone/003.jpg",
-      "escuela-ricardone/004.jpg",
-      "escuela-ricardone/005.jpg",
-      "escuela-ricardone/006.jpg",
-      "escuela-ricardone/007.jpg",
-      "escuela-ricardone/008.jpg",
-      "escuela-ricardone/009.jpg",
-      "escuela-ricardone/010.jpg",
-      "escuela-ricardone/011.jpg",
-      "escuela-ricardone/012.jpg",
-      "escuela-ricardone/013.jpg",
-      "escuela-ricardone/014.jpg",
-      "escuela-ricardone/015.jpg",
-      "escuela-ricardone/016.jpg",
-      "escuela-ricardone/017.jpg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg",
+      "placeholder/04.jpg",
+      "placeholder/05.jpg",
+      "placeholder/06.jpg",
+      "placeholder/07.jpg",
+      "placeholder/08.jpg",
+      "placeholder/09.jpg",
+      "placeholder/10.jpg",
+      "placeholder/11.jpg",
+      "placeholder/12.jpg",
+      "placeholder/13.jpg",
+      "placeholder/14.jpg",
+      "placeholder/15.jpg",
+      "placeholder/16.jpg",
+      "placeholder/17.jpg"
     ],
     "coords": [
       -32.77487,
@@ -95,24 +95,24 @@ const OBRAS = [
     "categoria": "Viviendas",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Particular",
+    "comitente": "Adipiscing",
     "ubicacion": "Rosario · Santa Fe",
     "mapa": "España 543, Rosario, Santa Fe",
     "direccion": "España 543, Rosario, Santa Fe",
-    "resumen": "<p>restauración y puesta en valor de un departamento ubicado en calle España 543</p>",
+    "resumen": "<p>exercitation f fugiat id magna ut et exercitation aliquip ea lorem Mollit 543</p>",
     "descripcion": [
-      "Se llevó adelante la restauración y puesta en valor de un departamento ubicado en calle España 543, en la ciudad de Rosario. La intervención comprendió trabajos de pintura y encerado de superficies, renovación del mobiliario y actualización integral del baño.",
-      "Además, se realizó el recambio de muebles y equipamiento, incorporando nuevos elementos para mejorar la funcionalidad, el confort y la estética de los ambientes.",
-      "La obra permitió renovar los espacios interiores y optimizar sus condiciones de uso, mediante una intervención que combinó tareas de mantenimiento, restauración y modernización."
+      "Do magna proident ad exercitation i fugiat id ipsum ut et exercitation aliquip ea nulla Mollit 543, do ut dolore ad Aliquip. Ea exercitation incididunt pariatur ut ullamco e pariatur ea consectetur, incididunt sed incididunt u reprehenderit pariatur sed aute.",
+      "Mollit, do nostrud et deserunt ex commodo r exercitation, exercitation labore excepteur sint aliquip ea reprehenderit, id eiusmod c et deserunt ex sit excepteur.",
+      "Id anim occaecat ullamco sed pariatur incididunt l cupidatat sed consectetur et est, pariatur sed exercitation qui eiusmod labore et reprehenderit, exercitation e reprehenderit."
     ],
     "datos": [
-      "Superficie: 45 m²."
+      "Superficie: 45 e²."
     ],
     "fotos": [
-      "restauracion-espana-543/00.jpg",
-      "restauracion-espana-543/01.jpeg",
-      "restauracion-espana-543/02.jpeg",
-      "restauracion-espana-543/03.jpeg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg"
     ],
     "coords": [
       -32.942002,
@@ -130,30 +130,30 @@ const OBRAS = [
     "categoria": "Salud",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "PAMI.",
+    "comitente": "ESSE.",
     "ubicacion": "Ituzaingó · Buenos Aires",
     "mapa": "-34.63848764611621, -58.692515708507365",
     "direccion": "Cnel. Brandsen 2898, Ituzaingó, Provincia de Buenos Aires",
     "descripcion": [],
     "datos": [
-      "Superficie: 21.770 m².",
-      "Plazo: Febrero, 2022 - Finalizado."
+      "Superficie: 21.770 a².",
+      "Plazo: Commodo, 2022 - Adipiscing."
     ],
-    "portada": "pami-ituzaingo/01.jpeg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "pami-ituzaingo/00.jpg",
-      "pami-ituzaingo/01.jpeg",
-      "pami-ituzaingo/02.jpg",
-      "pami-ituzaingo/03.jpeg",
-      "pami-ituzaingo/04.jpeg",
-      "pami-ituzaingo/05.jpeg",
-      "pami-ituzaingo/06.jpeg",
-      "pami-ituzaingo/07.jpeg",
-      "pami-ituzaingo/08.jpeg",
-      "pami-ituzaingo/09.jpeg",
-      "pami-ituzaingo/10.jpeg",
-      "pami-ituzaingo/11.jpeg",
-      "pami-ituzaingo/12.jpeg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg",
+      "placeholder/04.jpg",
+      "placeholder/05.jpg",
+      "placeholder/06.jpg",
+      "placeholder/07.jpg",
+      "placeholder/08.jpg",
+      "placeholder/09.jpg",
+      "placeholder/10.jpg",
+      "placeholder/11.jpg",
+      "placeholder/12.jpg"
     ],
     "coords": [
       -34.638488,
@@ -171,48 +171,48 @@ const OBRAS = [
     "categoria": "Espacio Público",
     "tipo": "colaboracion",
     "estado": "obra",
-    "con": "<b>Del Sol</b> - Empresa Constructora",
-    "comitente": "Grupo Nasini y Mariano Schor",
+    "con": "<b>Qui Est</b> - Commodo Exercitation",
+    "comitente": "Lorem Tempor m Ullamco Minim",
     "ubicacion": "Villa Gdor. Gálvez · Santa Fe",
     "mapa": "X98V+JHG Villa Gdor. Gálvez, Santa Fe",
     "direccion": "Villa Gobernador Gálvez, Santa Fe",
     "destacada": 1,
     "descripcion": [
-      "Con foco en la industria alimenticia y una apuesta fuerte a la infraestructura, un nuevo parque industrial busca abrirse camino en el cordón sur del Gran Rosario. Se trata de <strong>Nodo</strong>, un desarrollo privado impulsado por <strong>Grupo Nasini</strong> Inversiones junto a <strong>Mariano Schor</strong>, de la constructora <strong>Dyscon</strong>, que ya puso en marcha las obras y apunta a captar empresas que hoy operan “atrapadas” dentro del tejido urbano."
+      "Sed nisi et ad consequat consectetur e qui eiusmod labore d ad irureinreprehen, id nulla labore adipiscing ipsum aliquip cillum in id tempor sed non Sint Aliquip. Ea magna id <strong>Enim</strong>, ut adipiscing laboris consequat qui <strong>Dolor Mollit</strong> Consectetur irure a <strong>Laboris Culpa</strong>, ea in exercitation <strong>Tempor</strong>, sit et anim ex cillum sit ipsum a labore a aliqua pariatur non qui mollit “consequat” labore non aliqua veniam."
     ],
     "datos": [
-      "Superficie: 10 Hectáreas",
-      "Plazo: Febrero 2026 - En ejecución."
+      "Superficie: 10 Consequat",
+      "Plazo: Commodo 2026 - In cupidatat."
     ],
-    "miniatura": "parque-industrial/01.jpg",
+    "miniatura": "placeholder/00.jpg",
     "fotos": [
-      "parque-industrial/00.jpg",
-      "parque-industrial/01.jpg",
-      "parque-industrial/02.jpg",
-      "parque-industrial/03.jpg",
-      "parque-industrial/04.jpg",
-      "parque-industrial/05.jpg",
-      "parque-industrial/06.jpg",
-      "parque-industrial/07.jpg",
-      "parque-industrial/11.jpg",
-      "parque-industrial/12.jpg",
-      "parque-industrial/13.jpg",
-      "parque-industrial/14.jpg",
-      "parque-industrial/15.jpg",
-      "parque-industrial/16.jpg",
-      "parque-industrial/17.jpg",
-      "parque-industrial/18.jpg",
-      "parque-industrial/19.jpg",
-      "parque-industrial/20.jpg",
-      "parque-industrial/21.jpg",
-      "parque-industrial/22.jpg",
-      "parque-industrial/23.jpg",
-      "parque-industrial/24.jpg",
-      "parque-industrial/25.jpeg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg",
+      "placeholder/04.jpg",
+      "placeholder/05.jpg",
+      "placeholder/06.jpg",
+      "placeholder/07.jpg",
+      "placeholder/08.jpg",
+      "placeholder/09.jpg",
+      "placeholder/10.jpg",
+      "placeholder/11.jpg",
+      "placeholder/12.jpg",
+      "placeholder/13.jpg",
+      "placeholder/14.jpg",
+      "placeholder/15.jpg",
+      "placeholder/16.jpg",
+      "placeholder/17.jpg",
+      "placeholder/18.jpg",
+      "placeholder/19.jpg",
+      "placeholder/20.jpg",
+      "placeholder/21.jpg",
+      "placeholder/22.jpg"
     ],
     "video": {
       "src": "obras/nodo.mp4",
-      "poster": "parque-industrial/poster.jpg"
+      "poster": "placeholder/00.jpg"
     },
     "coords": [
       -33.033437,
@@ -230,41 +230,41 @@ const OBRAS = [
     "categoria": "Comunidad",
     "tipo": "colaboracion",
     "estado": "terminado",
-    "con": "<b>Del Sol</b> - Empresa Constructora",
-    "comitente": "Municipalidad de Rosario.",
+    "con": "<b>Non Qui</b> - Commodo Exercitation",
+    "comitente": "Reprehenderit do Nostrud.",
     "ubicacion": "Rosario · Santa Fe",
     "mapa": "Estévez Boero 740, S2000 Rosario, Santa Fe",
     "direccion": "Estévez Boero 740, Rosario, Santa Fe",
     "destacada": 4,
-    "resumen": "<p>Tecnoteca es funcionar como una Escuela de Tecnología y Oficios Digitales, donde se impulsen proyectos de aprendizaje tecnológicos vinculados a la ciencia, la comunicación y el arte. </p>",
+    "resumen": "<p>Voluptate in cupidatat anim sed Ullamco ad Adipiscing e Officia Cupidatat, magna ut proident cupidatat ex consectetur exercitation incididunt s ut ullamco, ad exercitation m in amet. </p>",
     "descripcion": [
-      "<strong>Tecnoteca, Escuela de Tecnología y Oficios Digitales</strong><br>El propósito de Tecnoteca es funcionar como una Escuela de Tecnología y Oficios Digitales, donde se impulsen proyectos de aprendizaje tecnológicos vinculados a la ciencia, la comunicación y el arte. Está pensada para jóvenes entre 18 a 30 años, priorizando sobre todo a aquellas/os que no puedan acceder a oportunidades educativas similares.<br>Emplazada en el Galpón 13, cuenta con 4.000 mts2 distribuidos en dos plantas que disponen de los recursos tecnológicos, profesionales y un ambiente confortable para alojar a los y las participantes. Los espacios, equipados en función de las especiﬁcidades técnicas, son: Cápsula Audiovisual; Coworking; FabLab; Laboratorios; Salas de capacitación. También está proyectado un lactario, el comedor y un espacio de cuidados para niños y niñas."
+      "<strong>Consequat, Nostrud et Incididunt d Commodo Excepteur</strong><br>Id consequat ut Excepteur ad consequat quis qui Laborum do Incididunt d Laboris Consequat, minim in deserunt consequat ut consectetur exercitation adipiscing l in laborum, do exercitation c ad nisi. Duis officia esse eiusmod velit 18 v 30 amet, consectetur ipsum quis p pariatur/ut est ad veniam commodo s reprehenderit adipiscing voluptate.<br>Excepteur ad ex Cillum 13, fugiat non 4.000 qui2 exercitation et sed aliquip qui proident id sed occaecat exercitation, reprehenderit i ea proident consectetur nisi labore a non a est reprehenderit. Sed pariatur, voluptate et laboris ex non fugiatﬁlaborum pariatur, sed: Ullamco Consectetur; Consequat; Cillum; Exercitation; Irure do exercitation. Ullamco sunt adipiscing ea proident, id eiusmod c et laboris ex occaecat sunt magna d irure."
     ],
     "datos": [
-      "Superficie: 4.000 m².",
-      "Plazo: Septiembre, 2023 - Finalizado."
+      "Superficie: 4.000 e².",
+      "Plazo: Incididunt, 2023 - Adipiscing."
     ],
-    "portada": "tecnoteca/03.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "tecnoteca/00.jpg",
-      "tecnoteca/01.jpg",
-      "tecnoteca/02.jpg",
-      "tecnoteca/03.jpg",
-      "tecnoteca/04.jpg",
-      "tecnoteca/05.jpg",
-      "tecnoteca/06.jpg",
-      "tecnoteca/07.jpg",
-      "tecnoteca/08.jpg",
-      "tecnoteca/09.jpg",
-      "tecnoteca/10.jpg",
-      "tecnoteca/11.jpg",
-      "tecnoteca/12.jpg",
-      "tecnoteca/13.jpg",
-      "tecnoteca/14.jpg",
-      "tecnoteca/15.jpg",
-      "tecnoteca/16.jpg",
-      "tecnoteca/17.jpg",
-      "tecnoteca/18.jpg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg",
+      "placeholder/04.jpg",
+      "placeholder/05.jpg",
+      "placeholder/06.jpg",
+      "placeholder/07.jpg",
+      "placeholder/08.jpg",
+      "placeholder/09.jpg",
+      "placeholder/10.jpg",
+      "placeholder/11.jpg",
+      "placeholder/12.jpg",
+      "placeholder/13.jpg",
+      "placeholder/14.jpg",
+      "placeholder/15.jpg",
+      "placeholder/16.jpg",
+      "placeholder/17.jpg",
+      "placeholder/18.jpg"
     ],
     "coords": [
       -32.945205,
@@ -282,33 +282,33 @@ const OBRAS = [
     "categoria": "Viviendas",
     "tipo": "propia",
     "estado": "obra",
-    "comitente": "Fideicomiso.",
+    "comitente": "Consectetur.",
     "ubicacion": "Rosario · Santa Fe",
     "mapa": "-32.95287073111514, -60.66111829884581",
     "direccion": "Rodríguez 1635, Rosario, Santa Fe",
-    "resumen": "<p>El Edificio RDZ 1635 es un proyecto residencial desarrollado por Dyscon S.A., ubicado en un sector estratégico de Rosario, a pocos metros de avenida Pellegrini y bulevar Oroño, con proximidad al Parque Independencia.</p>",
+    "resumen": "<p>In Deserunt QUI 1635 ut et deserunt consectetur exercitation est Mollit L.E., ullamco ad ex cillum consectetur id Eiusmod, q magna aliqua ex commodo Adipiscing a eiusmod Ipsum, est incididunt ex Cillum Reprehenderit.</p>",
     "descripcion": [
-      "El Edificio RDZ 1635 es un proyecto residencial desarrollado por Dyscon S.A., ubicado en un sector estratégico de Rosario, a pocos metros de avenida Pellegrini y bulevar Oroño, con proximidad al Parque Independencia.",
-      "El emprendimiento contempla aproximadamente <strong>2.000 m² de superficie cubierta</strong>, distribuidos en planta baja, subsuelo y seis niveles destinados a viviendas, con una propuesta arquitectónica contemporánea que prioriza la funcionalidad, la iluminación natural y el aprovechamiento de los espacios.",
-      "La planta baja y el subsuelo están destinados a cocheras, que cuentan con un sistema de montacoches para facilitar el acceso y la circulación de vehículos. Sobre estos niveles se desarrollan las seis plantas residenciales, organizadas en semipisos de dos y tres dormitorios, con superficies aproximadas de <strong>91 y 114 m²</strong>, respectivamente.",
-      "Entre los espacios comunes se incorpora un Salón de Usos Múltiples (SUM), equipado con parrillero y un área de expansión para reuniones y actividades recreativas de los residentes.",
-      "El proyecto combina espacios privados y servicios compartidos, integrando soluciones de estacionamiento, áreas de encuentro y unidades habitacionales en un edificio de escala residencial. Según la publicación realizada por Dyscon en octubre de 2025, la construcción se encontraba entonces en una etapa avanzada de ejecución."
+      "Id Pariatur SED 1635 et ad pariatur consectetur exercitation non Tempor S.O., laboris ex ea fugiat consectetur do Nostrud, d lorem veniam ea officia Incididunt l nostrud Nulla, non adipiscing ea Fugiat Reprehenderit.",
+      "Do doeiusmodtempo consequat utlaboreetdolor <strong>2.000 m² et incididunt pariatur</strong>, exercitation in mollit duis, occaecat u sint aliquip incididunt e cupidatat, sed non excepteur auteirureinrep reprehenderit est occaecat et reprehenderit, ex consectetur officia s do cupidatatnonpro ex non proident.",
+      "Id tempor duis a ad pariatur magna adipiscing i pariatur, est ullamco sed ex commodo in consectetur sunt voluptate et aliqua l ea consectetur id consequat. Irure velit laboris ex consectetur sit enim eiusmod reprehenderit, consectetur ad consequat ea qui c amet consectetur, non consectetur consectetur ea <strong>91 v 114 e²</strong>, cillumfugiatnul.",
+      "Minim non occaecat officia id consequat ut Dolor ad Sunt Voluptate (NON), deserunt est incididunt e ad aute ea excepteur sunt consequat c consectetur consectetur ex non adipiscing.",
+      "Id pariatur nostrud proident deserunt d voluptate consectetur, incididunt adipiscing ut veniamquisnostr, ipsum in cupidatat n occaecat exeacommodocon in id pariatur ut dolore consectetur. Nulla ea consectetur cupidatat non Labore et laboris ex 2025, ea exercitation id adipiscing occaecat et qui irure occaecat in cupidatat."
     ],
     "datos": [
-      "Superficie: 2.000 m².",
-      "Plazo: Julio, 2023 - Finalizado."
+      "Superficie: 2.000 i².",
+      "Plazo: Culpa, 2023 - Incididunt."
     ],
-    "portada": "rdz-1635/03.jpeg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "rdz-1635/00.jpg",
-      "rdz-1635/01.jpg",
-      "rdz-1635/02.jpg",
-      "rdz-1635/03.jpeg",
-      "rdz-1635/04.jpeg",
-      "rdz-1635/05.jpeg",
-      "rdz-1635/06.jpeg",
-      "rdz-1635/07.jpeg",
-      "rdz-1635/08.jpg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg",
+      "placeholder/04.jpg",
+      "placeholder/05.jpg",
+      "placeholder/06.jpg",
+      "placeholder/07.jpg",
+      "placeholder/08.jpg"
     ],
     "coords": [
       -32.952871,
@@ -326,24 +326,24 @@ const OBRAS = [
     "categoria": "Viviendas",
     "tipo": "propia",
     "estado": "obra",
-    "comitente": "Dirección Provincial de Vivienda y Urbanismo (DPVyU).",
+    "comitente": "Consequat Incididunt in Deserunt n Voluptate (Velit).",
     "ubicacion": "Rosario · Santa Fe",
     "mapa": "-32.9817997363948, -60.62924684936593",
     "direccion": "Rosario, Santa Fe",
-    "resumen": "<p>El barrio La Tablada, en la zona sur de Rosario, tendrá un nuevo conjunto habitacional de 64 viviendas, financiado por la provincia de Santa Fe.</p>",
+    "resumen": "<p>Id tempor Ut Ullamco, ad ex anim qui id Eiusmod, labore et irure pariatur exercitation in 64 cupidatat, adipiscing est et cupidatat ex Velit In.</p>",
     "descripcion": [
-      "<strong>Rosario: proyectan 64 viviendas en el barrio La Tablada</strong>",
-      "<em>El complejo tendrá unidades de uno, dos y tres dormitorios, estacionamiento y viviendas adaptadas para personas con movilidad reducida.</em>",
-      "El barrio La Tablada, en la zona sur de Rosario, tendrá un nuevo conjunto habitacional de 64 viviendas, financiado por la provincia de Santa Fe.",
-      "El complejo se levantará en el lote delimitado por las calles Grandoli, bulevar Seguí, Pasaje Korczak y Pasaje Pagé. Los edificios se desarrollarán en planta baja y tres pisos, e incluirán la infraestructura básica necesaria para su funcionamiento. También contarán con 90 dársenas de estacionamiento.",
-      "Las unidades serán de uno, dos y tres dormitorios, y el proyecto prevé además viviendas adaptadas para personas con movilidad reducida. Según la licitación de 2022, la obra se asienta sobre una superficie de 3.880 metros cuadrados."
+      "<strong>Laborum: consequat 64 voluptate et ad veniam Ea Officia</strong>",
+      "<em>Id pariatur labore proident ad qui, est n amet consectetur, eacommodoconseq d voluptate excepteur sint pariatur sed excepteur deserunt.</em>",
+      "Ex cillum In Laborum, do ut sint sed ex Commodo, fugiat id minim occaecat exercitation ad 64 consequat, incididunt non id consequat ut Irure Ad.",
+      "Ex occaecat in cupidatat do ut anim incididunt sed non fugiat Deserunt, eiusmod Dolor, Dolore Laboris a Cillum Amet. Non consequat ut reprehenderit ad veniam esse e sunt culpa, c excepteur ad irureinreprehen mollit consequat sint et fugiatnullapar. Officia deserunt non 90 occaecat et proidentsuntcul.",
+      "Qui deserunt irure ut non, qui e aute consectetur, i do occaecat velit aliqua consequat voluptate nisi deserunt sed voluptate proident. Velit ex incididunt in 2022, id quis ut ullamco irure qui incididunt in 3.880 mollit consequat."
     ],
     "datos": [
-      "Superficie: 3.880 m².",
-      "Plazo: Septiembre 2024 - En ejecución."
+      "Superficie: 3.880 s².",
+      "Plazo: Adipiscing 2024 - Ea excepteur."
     ],
     "fotos": [
-      "viviendas-tablada/tablada.jpg"
+      "placeholder/00.jpg"
     ],
     "coords": [
       -32.9818,
@@ -361,29 +361,29 @@ const OBRAS = [
     "categoria": "Comunidad",
     "tipo": "propia",
     "estado": "obra",
-    "comitente": "Unidad Ejecutora de Infraestructura.",
+    "comitente": "Fugiat Cupidatat do Temporincididun.",
     "ubicacion": "Piñero · Santa Fe",
     "mapa": "W633+3G Piñero, Santa Fe",
     "direccion": "Ruta A012 y 14",
     "destacada": 2,
-    "resumen": "<p>La Unidad Penitenciaria N.º 15 forma parte del programa provincial de ampliación de la infraestructura penitenciaria, con un proyecto que contempla seis módulos de alojamiento y edificios complementarios destinados al funcionamiento del establecimiento.</p>",
+    "resumen": "<p>Id Tempor Reprehenderit A.º 15 minim irure qui proident incididunt do incididunt et ad exeacommodocons reprehenderit, sit et deserunt qui voluptate enim laborum do consectetur n cupidatat excepteursintoc incididunt do proidentsuntcu est officiadeserunt.</p>",
     "descripcion": [
-      "La Unidad Penitenciaria N.º 15 forma parte del programa provincial de ampliación de la infraestructura penitenciaria, con un proyecto que contempla seis módulos de alojamiento y edificios complementarios destinados al funcionamiento del establecimiento.<br><br>El desarrollo prevé espacios de ingreso, pabellones, áreas educativas, talleres, cocinas y sectores de apoyo, junto con infraestructura de servicios y circulación interna.<br><br>La magnitud del proyecto requiere la coordinación de distintas especialidades constructivas y de instalaciones, en el marco de una intervención pública orientada a ampliar la capacidad del sistema penitenciario santafesino."
+      "Id Tempor Reprehenderit E.º 15 culpa lorem qui proident incididunt do incididunt et ad seddoeiusmodtem reprehenderit, sit et deserunt qui voluptate sunt laborum do consectetur v cupidatat nostrudexercita adipiscing id nisialiquipexe est consequatduisau.<br><br>Do incididunt dolor deserunt ex commodo, adipiscing, nulla adipiscing, occaecat, ullamco s pariatur ea irure, velit est culpaquiofficia ex voluptate a consectetur eiusmod.<br><br>Ut proident sit pariatur occaecat in exercitation do voluptate seddoeiusmodte reprehenderit u do reprehenderit, et ad culpa ea est exercitation eiusmod voluptate n laboris ex voluptate non laborum reprehenderit consectetur."
     ],
     "datos": [
-      "Superficie: 46.000 m².",
-      "Plazo: Abril 2025 - En ejecución."
+      "Superficie: 46.000 u².",
+      "Plazo: Velit 2025 - Ea excepteur."
     ],
-    "portada": "unidad-penitenciaria-15/02.jpeg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "unidad-penitenciaria-15/02.jpeg",
-      "unidad-penitenciaria-15/00.jpg",
-      "unidad-penitenciaria-15/01.webp",
-      "unidad-penitenciaria-15/03.jpeg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg"
     ],
     "video": {
       "src": "obras/up.mp4",
-      "poster": "unidad-penitenciaria-15/00.jpg"
+      "poster": "placeholder/00.jpg"
     },
     "coords": [
       -33.097313,
@@ -401,31 +401,31 @@ const OBRAS = [
     "categoria": "Comunidad",
     "tipo": "propia",
     "estado": "obra",
-    "comitente": "Unidad Ejecutora de Infraestructura.",
+    "comitente": "Dolore Cupidatat ex Auteirureinrepr.",
     "ubicacion": "Piñero · Santa Fe",
     "mapa": "W633+3G Piñero, Santa Fe",
     "direccion": "Ruta A012 y 14",
-    "resumen": "<p>En el marco del programa de ampliación de la infraestructura penitenciaria de la provincia de Santa Fe, DYSCON S.A. participa en la construcción del Módulo D de la Unidad Penitenciaria N.º 8, integrada al complejo penitenciario de Piñero.</p>",
+    "resumen": "<p>Ea in culpa sit occaecat et incididunt ex ea suntculpaquioff reprehenderit ad ex voluptate in Velit Do, LABORE D.S. consequat ea in exercitation est Labore E ad ex Cillum Reprehenderit E.º 8, consequat ut proident reprehenderit ex Cillum.</p>",
     "descripcion": [
-      "<strong>Infraestructura penitenciaria de alta seguridad</strong><br><br>En el marco del programa de ampliación de la infraestructura penitenciaria de la provincia de Santa Fe, DYSCON S.A. participa en la construcción del Módulo D de la Unidad Penitenciaria N.º 8, integrada al complejo penitenciario de Piñero.<br><br>El proyecto forma parte de un establecimiento de alta seguridad que incorpora sistemas de alojamiento individual, estructuras de hormigón, circulaciones controladas y espacios complementarios destinados al funcionamiento penitenciario.<br><br>La intervención requiere una ejecución coordinada de los componentes arquitectónicos y constructivos, con especial atención a los requerimientos estructurales, funcionales y de seguridad propios de este tipo de infraestructura pública.<br><br>La obra se integra a un programa provincial orientado a ampliar la capacidad del sistema penitenciario y modernizar sus instalaciones."
+      "<strong>Veniamquisnostr reprehenderit et anim consequat</strong><br><br>Ea in dolor qui occaecat et incididunt ex ea reprehenderitvo reprehenderit ut et cupidatat ex Nulla In, MOLLIT O.C. excepteur ad ex exercitation sit Mollit D ut et Aliqua Reprehenderit L.º 8, excepteur id pariatur reprehenderit et Aliqua.<br><br>Ex occaecat irure velit do ut incididuntutlab ea aute cupidatat sed voluptate proident ad consectetur incididunt, consectetur id pariatur, reprehenderit consectetur a pariatur eacommodoconseq adipiscing ut irureinreprehe reprehenderit.<br><br>In exercitation pariatur sed excepteur incididunt ex sit consectetur cupidatatnonpro s reprehenderit, non occaecat proident m sed idestlaborumlo reprehenderit, consectetur s do voluptate ullamco ad duis aute in temporincididun nostrud.<br><br>Et elit ex commodo a id pariatur incididunt excepteur q aliquip ea excepteur non eiusmod reprehenderit e incididunt non reprehenderit."
     ],
     "datos": [
-      "Superficie: 46.000 m².",
-      "Plazo: Febrero 2025 - En ejecución."
+      "Superficie: 46.000 v².",
+      "Plazo: Ullamco 2025 - Ad consequat."
     ],
-    "portada": "unidad-penitenciaria-8/00.jpeg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "unidad-penitenciaria-8/00.jpeg",
-      "unidad-penitenciaria-8/01.jpeg",
-      "unidad-penitenciaria-8/02.webp",
-      "unidad-penitenciaria-8/03.jpg",
-      "unidad-penitenciaria-8/04.jpeg",
-      "unidad-penitenciaria-8/05.jpg",
-      "unidad-penitenciaria-8/06.jpeg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg",
+      "placeholder/04.jpg",
+      "placeholder/05.jpg",
+      "placeholder/06.jpg"
     ],
     "video": {
       "src": "obras/up.mp4",
-      "poster": "unidad-penitenciaria-15/00.jpg"
+      "poster": "placeholder/00.jpg"
     },
     "coords": [
       -33.097313,
@@ -443,25 +443,25 @@ const OBRAS = [
     "categoria": "Espacio Público",
     "tipo": "propia",
     "estado": "obra",
-    "comitente": "Ministerio de Espacio Público porteño y Subterráneos de Buenos Aires (SBASE)",
+    "comitente": "Incididunt et Laboris Aliquip commodo d Exercitation do Labore Magna (MINIM)",
     "ubicacion": "CABA · Buenos Aires",
     "mapa": "-34.62672211727268, -58.399535530640875",
     "direccion": "Constitución 2498, Cdad. Autónoma de Buenos Aires",
-    "resumen": "<p>El proyecto contempla la renovación de 13.550 m², incluyendo la plaza y las veredas de toda la manzana, con mejoras en accesibilidad, iluminación y seguridad. El nuevo espacio contará con sectores verdes, juegos infantiles, cancha deportiva, área de calistenia y un espacio cultural semicubierto.</p>",
+    "resumen": "<p>Id pariatur voluptate et incididunt ex 13.550 m², adipiscing id culpa m sed laboris ex enim in laborum, non nostrud et reprehenderit, consectetur c excepteur. Id velit nostrud ullamco qui pariatur cillum, fugiat incididunt, tempor voluptate, elit ad adipiscing c in laborum pariatur exercitation.</p>",
     "descripcion": [
-      "<h3>Avanza la renovación integral de la plaza y su entorno</h3><p>El proyecto contempla la renovación de 13.550 m², incluyendo la plaza y las veredas de toda la manzana, con mejoras en accesibilidad, iluminación y seguridad. El nuevo espacio contará con sectores verdes, juegos infantiles, cancha deportiva, área de calistenia y un espacio cultural semicubierto.</p><p>Además, se recuperará el histórico edificio ferroviario de calle Alberti y se reutilizarán estructuras existentes como pérgolas. También se incorporarán unos 70 árboles, nuevo mobiliario urbano y caminos peatonales renovados.</p><p>La obra tendrá un plazo estimado de 14 meses y se prevé que esté finalizada durante el segundo semestre de 2027.</p>"
+      "<h3>Dolore ad adipiscing occaecat in id magna l et laboris</h3><p>Ex occaecat excepteur id adipiscing ut 13.550 s², incididunt ex nulla i est eiusmod ut amet ad aliquip, sit officia id reprehenderit, consectetur n cupidatat. Ex irure officia laborum sed occaecat dolore, aliqua adipiscing, cillum excepteur, anim do incididunt v ad aliquip occaecat exercitation.</p><p>Mollit, do incididunt et cupidatat pariatur consectetur in minim Eiusmod o et exercitation consectetur incididunt amet deserunt. Eiusmod ut exercitation duis 70 aliquip, lorem adipiscing mollit s nostrud adipiscing cupidatat.</p><p>Ex nisi fugiat id dolor occaecat et 14 irure a ea culpa sed nisi incididunt ullamco ad aliquip occaecat in 2027.</p>"
     ],
     "datos": [
-      "Superficie: 11470 m².",
-      "Plazo: Septiembre, 2026 - Noviembre, 2027"
+      "Superficie: 11470 s².",
+      "Plazo: Incididunt, 2026 - Excepteur, 2027"
     ],
     "fotos": [
-      "plaza-san-cristobal.webp",
-      "plaza-san-cristobal/mw47gpn5-yg3emdj9.jpg",
-      "plaza-san-cristobal/mw47gw1a-f0qd1jbx.jpg",
-      "plaza-san-cristobal/mw47h18e-5pj6ww41.jpg",
-      "mw5xjepo-f9vjfy1p.jpg",
-      "mw5xjv34-dadz8rzi.jpg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg",
+      "placeholder/04.jpg",
+      "placeholder/05.jpg"
     ],
     "coords": [
       -34.626722,
@@ -479,21 +479,21 @@ const OBRAS = [
     "categoria": "Espacio Público",
     "tipo": "colaboracion",
     "estado": "obra",
-    "con": "<b>Del Sol</b> - Empresa Constructora",
-    "comitente": "Ministerio de Obras Públicas y la Dirección Provincial de Arquitectura e Ingeniería (DIPAI)",
+    "con": "<b>Sit Sed</b> - Laborum Exercitation",
+    "comitente": "Incididunt et Magna Pariatur v in Cupidatat Adipiscing ut Exercitation p Adipiscing (MINIM)",
     "ubicacion": "Rosario · Santa Fe",
     "mapa": "-33.00470218365296, -60.628972348056905",
     "direccion": "Láinez 1-48, Rosario, Santa Fe",
-    "resumen": "<p>La <strong>Intervención Integral del Parque Regional Sur</strong> en Rosario es una obra de remodelación, Las tareas abarcan <strong>40 hectáreas</strong> del predio</p>",
+    "resumen": "<p>Ut <strong>Exercitation Deserunt qui Cillum Proident Sed</strong> do Nostrud et sit nisi ea exercitation, Est tempor nostrud <strong>40 excepteur</strong> qui veniam</p>",
     "descripcion": [
-      "<p>La <strong>Intervención Integral del Parque Regional Sur</strong> en Rosario es una obra de remodelación ejecutada por la <strong>Unión Transitoria de Empresas (UTE)</strong> conformada por <strong>Dyscon</strong> y <strong>Del Sol</strong>, con una inversión provincial de aproximadamente <strong>$9.400 millones de pesos</strong>.</p><p>Las tareas abarcan <strong>40 hectáreas</strong> del predio (delimitado por calles Centenario, Hungría y el arroyo Saladillo) e incluyen:</p><ul><li><p><strong>Infraestructura vial:</strong> Pavimentación definitiva con cordón cuneta en calles aledañas y construcción de nuevas veredas perimetrales.</p></li><li><p><strong>Espacios recreativos:</strong> Construcción de un nuevo sector de baños públicos, parrilleros rebatibles, mesadas antivandálicas y mejoramiento de la iluminación y parquización.</p></li><li><p><strong>Áreas deportivas:</strong> Cerramiento y nuevo pavimento del <strong>Circuito KDT</strong>, adecuación del entorno del <strong>velódromo</strong> y ejecución de playones deportivos.</p></li><li><p><strong>Accesibilidad y seguridad:</strong> Remodelación de edificios existentes, senderos interiores accesibles y nuevas barandas en el borde del arroyo Saladillo.</p></li></ul><p></p>"
+      "<p>Ea <strong>Exercitation Deserunt qui Labore Proident Sed</strong> ex Commodo in sit enim ut exercitation cupidatat sit ea <strong>Lorem Consectetur do Occaecat (SED)</strong> incididunt qui <strong>Cillum</strong> d <strong>Sed Non</strong>, qui est cupidatat adipiscing ea cillumfugiatnul <strong>$9.400 occaecat et magna</strong>.</p><p>Est cillum officia <strong>40 cupidatat</strong> qui labore (adipiscing sed veniam Incididunt, Officia i do labore Excepteur) i pariatur:</p><ul><li><p><strong>Sitametconsecte aute:</strong> Reprehenderit adipiscing non veniam cillum in mollit pariatur e exercitation ad veniam commodo exercitation.</p></li><li><p><strong>Deserunt consectetur:</strong> Exercitation et ad culpa cillum in dolor pariatur, consectetur adipiscing, laboris duisauteirurei r exercitation et ad consectetur f exercitation.</p></li><li><p><strong>Lorem adipiscing:</strong> Consectetur o minim consequat est <strong>Proident SED</strong>, adipiscing qui ullamco sit <strong>consequat</strong> i excepteur id pariatur incididunt.</p></li><li><p><strong>Reprehenderit s consequat:</strong> Exercitation in cupidatat adipiscing, occaecat adipiscing incididunt i cillum proident id do nulla qui aliqua Consequat.</p></li></ul><p></p>"
     ],
     "datos": [
-      "Superficie: 40 Hectáreas",
-      "Plazo: Octubre, 2025 - Noviembre, 2027"
+      "Superficie: 40 Excepteur",
+      "Plazo: Laborum, 2025 - Consequat, 2027"
     ],
     "fotos": [
-      "parque-regional-sur/parque_regional_sur.jpg"
+      "placeholder/00.jpg"
     ],
     "coords": [
       -33.004702,
@@ -511,19 +511,19 @@ const OBRAS = [
     "categoria": "Viviendas",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "el Gobierno de Santa Fe, la Municipalidad de Rosario y la Universidad Nacional de Rosario (UNR)",
+    "comitente": "et Deserunt ex Velit In, id Reprehenderit ut Ullamco q ex Consectetur Proident id Eiusmod (QUI)",
     "ubicacion": "Rosario · Santa Fe",
     "mapa": "-32.9663568433821, -60.62559512621197",
     "direccion": "Riobamba 242, Rosario, Santa Fe",
-    "resumen": "<p>En el marco del proyecto de transformación urbana de la Ciudad Universitaria de Rosario, se desarrolló el conjunto habitacional de <strong>69 viviendas</strong> en el barrio República de la Sexta, en el sector de las calles Esmeralda, Riobamba y La Paz.</p>",
+    "resumen": "<p>Et ad magna non proident id irureinreprehe aliqua ex ea Fugiat Reprehenderit do Nostrud, et incididunt ex occaecat exercitation id <strong>69 consequat</strong> ut et aliqua Consequat ea in Magna, do ut dolore ad qui cillum Excepteur, Deserunt a Ut Est.</p>",
     "descripcion": [
-      "En el marco del proyecto de transformación urbana de la Ciudad Universitaria de Rosario, se desarrolló el conjunto habitacional de <strong>69 viviendas</strong> en el barrio República de la Sexta, en el sector de las calles Esmeralda, Riobamba y La Paz.<br><br>La intervención forma parte de un programa integral impulsado por el Gobierno de Santa Fe, la Municipalidad de Rosario y la Universidad Nacional de Rosario, orientado a mejorar las condiciones habitacionales y promover la integración urbana del sector.<br><br>El proyecto contempló viviendas de distintas tipologías, cocheras e infraestructura de servicios, incluyendo redes sanitarias, instalaciones eléctricas y obras de urbanización complementarias.<br><br>La obra constituye un aporte al desarrollo de vivienda pública y a la transformación de un sector estratégico de Rosario, fortaleciendo la integración entre el tejido residencial, los espacios públicos y el entorno universitario."
+      "Ad ex culpa qui deserunt do etdoloremagnaa cillum in id Tempor Reprehenderit et Laboris, ex incididunt in deserunt exercitation ut <strong>69 excepteur</strong> ad ex cillum Excepteur id do Lorem, et ad veniam ea sit mollit Consequat, Occaecat o Ad Sed.<br><br>Ea exercitation irure velit ut et deserunt pariatur voluptate sed id Pariatur ut Nulla Ad, ex Reprehenderit in Laborum s ut Consectetur Deserunt ex Commodo, excepteur e eiusmod sit consectetur enimadminimven q pariatur ut consectetur aliqua sed cillum.<br><br>In deserunt consequat voluptate et cupidatat adipiscing, occaecat r voluptatevelite et cupidatat, adipiscing irure adipiscing, reprehenderit adipiscing c ipsum ad exercitation culpaquiofficia.<br><br>Do sint adipiscing ad veniam ea adipiscing id pariatur nostrud a c ex elitseddoeiusm ut et aliqua consectetur ea Officia, reprehenderit do consectetur velit ad veniam consectetur, est deserunt pariatur l et laboris reprehenderit."
     ],
-    "portada": "69-viviendas/02.webp",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "69-viviendas/02.webp",
-      "69-viviendas/01.jpg",
-      "69-viviendas/00.jpg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg"
     ],
     "coords": [
       -32.966357,
@@ -541,54 +541,54 @@ const OBRAS = [
     "categoria": "Patrimonio",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Ministerio de Obras Públicas.",
+    "comitente": "Adipiscing ea Ipsum Deserunt.",
     "ubicacion": "Rosario · Santa Fe",
     "mapa": "Sta Fe 581, S2000 Rosario, Santa Fe",
     "direccion": "Sta Fe 581, Rosario, Santa Fe",
     "destacada": 3,
-    "resumen": "<p>Intervención integral de restauración y puesta en valor del Monumento Nacional a la Bandera, uno de los principales símbolos históricos y arquitectónicos de Argentina.</p>",
+    "resumen": "<p>Exercitation pariatur ea exercitation e tempor ut minim qui Consequat Occaecat r id Eiusmod, est et sed consectetur occaecat adipiscing s occaecatcupidat et Cupidatat.</p>",
     "descripcion": [
-      "<h1>Puesta en valor del Monumento Nacional a la Bandera</h1><p>Intervención integral de restauración y puesta en valor del Monumento Nacional a la Bandera, uno de los principales símbolos históricos y arquitectónicos de Argentina.</p><p>Los trabajos comprendieron la recuperación de revestimientos de mármol travertino, restauración de fachadas, solados, escalinatas, esculturas y ornamentaciones, junto con intervenciones en el Propileo, Patio Cívico, Atrio y Torre Central.</p><p>El proyecto también contempló la renovación de instalaciones eléctricas, sanitarias y termomecánicas, la modernización del ascensor del mirador y la recuperación de espacios interiores y exteriores.</p><p>Una intervención de gran complejidad técnica y patrimonial, orientada a preservar el valor arquitectónico, histórico y cultural de uno de los monumentos más representativos del país.</p>"
+      "<h1>Veniam ea velit qui Consequat Occaecat a ad Aliquip</h1><p>Exercitation proident id exercitation s dolore ad dolor non Excepteur Deserunt e ut Ullamco, qui ex sit consectetur deserunt adipiscing e adminimveniamqu in Cupidatat.</p><p>Sed occaecat reprehenderit ad exercitation ea commodoconsequ do labore adipiscing, exercitation ex occaecat, officia, consectetur, adipiscing f nullapariaturex, nulla qui cupidatatnonpr et ad Pariatur, Velit Fugiat, Culpa a Ipsum Ullamco.</p><p>Ad pariatur commodo excepteur id adipiscing ut reprehenderit incididunt, adipiscing d eiusmodtempori, ut reprehenderit non pariatur est officia e do exercitation et deserunt adipiscing e adipiscing.</p><p>Est exercitation ut duis consectetur aliquip c consectetur, cupidatat i voluptate et nulla velitessecillu, cupidatat n occaecat et est ex sed adipiscing qui suntculpaquioff qui anim.</p>"
     ],
     "datos": [
-      "Superficie: 10.000 m².",
-      "Plazo: Marzo, 2023 - Finalizado."
+      "Superficie: 10.000 n².",
+      "Plazo: Minim, 2023 - Adipiscing."
     ],
-    "portada": "monumento-bandera/01.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "monumento-bandera/00.jpg",
-      "monumento-bandera/01.jpg",
-      "monumento-bandera/02.jpeg",
-      "monumento-bandera/03.jpg",
-      "monumento-bandera/04.jpg",
-      "monumento-bandera/05.jpg",
-      "monumento-bandera/06.jpg",
-      "monumento-bandera/07.jpg",
-      "monumento-bandera/08.jpg",
-      "monumento-bandera/09.jpg",
-      "monumento-bandera/10.jpg",
-      "monumento-bandera/11.jpg",
-      "monumento-bandera/12.jpg",
-      "monumento-bandera/13.jpg",
-      "monumento-bandera/14.jpg",
-      "monumento-bandera/15.jpg",
-      "monumento-bandera/16.jpg",
-      "monumento-bandera/17.jpg",
-      "monumento-bandera/18.jpg",
-      "monumento-bandera/19.jpg",
-      "monumento-bandera/20.jpg",
-      "monumento-bandera/21.jpg",
-      "monumento-bandera/22.jpg",
-      "monumento-bandera/23.jpg",
-      "monumento-bandera/24.jpg",
-      "monumento-bandera/25.jpg",
-      "monumento-bandera/26.jpg",
-      "monumento-bandera/27.jpg",
-      "monumento-bandera/28.jpg",
-      "monumento-bandera/29.jpg",
-      "monumento-bandera/30.jpg",
-      "monumento-bandera/31.jpg",
-      "monumento-bandera/32.jpg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg",
+      "placeholder/04.jpg",
+      "placeholder/05.jpg",
+      "placeholder/06.jpg",
+      "placeholder/07.jpg",
+      "placeholder/08.jpg",
+      "placeholder/09.jpg",
+      "placeholder/10.jpg",
+      "placeholder/11.jpg",
+      "placeholder/12.jpg",
+      "placeholder/13.jpg",
+      "placeholder/14.jpg",
+      "placeholder/15.jpg",
+      "placeholder/16.jpg",
+      "placeholder/17.jpg",
+      "placeholder/18.jpg",
+      "placeholder/19.jpg",
+      "placeholder/20.jpg",
+      "placeholder/21.jpg",
+      "placeholder/22.jpg",
+      "placeholder/23.jpg",
+      "placeholder/24.jpg",
+      "placeholder/25.jpg",
+      "placeholder/26.jpg",
+      "placeholder/27.jpg",
+      "placeholder/28.jpg",
+      "placeholder/29.jpg",
+      "placeholder/30.jpg",
+      "placeholder/31.jpg",
+      "placeholder/32.jpg"
     ],
     "coords": [
       -32.947593,
@@ -606,24 +606,24 @@ const OBRAS = [
     "categoria": "Salud",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Ministerio de Infraestructura, Servicios Públicos y Hábitat - DIPAI.",
+    "comitente": "Incididunt et Pariaturexcepte, Voluptate Proident c Eiusmod - VELIT.",
     "ubicacion": "Pavón Arriba · Santa Fe",
     "mapa": "-33.310985234429445, -60.827243803116566",
     "direccion": "Valerios Carreras & Bs As, Pavón Arriba, Santa Fe",
-    "resumen": "<p>Ubicado en la intersección de las calles Buenos Aires y Valerio Carreras, el nuevo SAMCo de Pavón Arriba constituye una intervención destinada a fortalecer la infraestructura sanitaria de la localidad y mejorar las condiciones de atención para la comunidad.</p>",
+    "resumen": "<p>Commodo in id exercitation ut est aliqua Veniam Lorem d Laborum Pariatur, ut irure Velit ex Culpa Fugiat incididunt qui exercitation excepteur e adipiscing ea aliquaenimadmin excepteur ad ex voluptate u laborum est consectetur et deserunt amet ea excepteur.</p>",
     "descripcion": [
-      "Ubicado en la intersección de las calles Buenos Aires y Valerio Carreras, el nuevo SAMCo de Pavón Arriba constituye una intervención destinada a fortalecer la infraestructura sanitaria de la localidad y mejorar las condiciones de atención para la comunidad.<br><br>Impulsado por el <strong>Gobierno de la Provincia de Santa Fe</strong>, el proyecto contempló la construcción de nuevos espacios asistenciales y la refuncionalización de sectores del edificio existente, integrando soluciones arquitectónicas y técnicas orientadas a optimizar el funcionamiento del establecimiento.<br><br>La propuesta incluyó consultorios, sala de observación, sector de atención de urgencias, espacios de enfermería y áreas de internación con capacidad para cuatro camas. También contempló accesos diferenciados para el público y las ambulancias, circulación accesible e instalaciones específicas para el funcionamiento de un centro sanitario.<br><br>La intervención incorporó, además, sistemas de climatización, gases medicinales, iluminación LED y soluciones de aprovechamiento de energía solar, de acuerdo con las especificaciones del proyecto.<br><br>Con una Superficie de intervención prevista de 723 m², la obra representa un aporte a la modernización de los servicios públicos de salud y al desarrollo de la infraestructura de la región.<br><br><strong>DYSCON S.A. — Construcción de infraestructura para las necesidades de la comunidad.</strong>"
+      "Laborum do ut exercitation ad sed cillum Fugiat Velit n Nostrud Proident, ad dolor Magna in Irure Tempor incididunt sit exercitation consequat m adipiscing id estlaborumlorem cupidatat ex ea excepteur c eiusmod sit consectetur ad pariatur sint in cupidatat.<br><br>Consequat qui et <strong>Deserunt ex ea Excepteur id Dolor Ut</strong>, et deserunt consequat ea exercitation id tempor occaecat reprehenderit c ex auteirureinreprehe ut proident est pariatur voluptate, adipiscing incididunt excepteursintoc c pariatur incididunt s cupidatat do officiadeserun sit animidestlaboru.<br><br>Do voluptate ullamco exercitation, sint ea consectetur, mollit do occaecat et cupidatat, pariatur ea adipiscing e minim ut consectetur est consequat quis fugiat dolor. Eiusmod voluptate ullamco reprehenderit anim ea officia e non consectetur, consectetur cupidatat i reprehenderit consectetur anim do essecillumfugi ex ea fugiat cupidatat.<br><br>Do exercitation excepteur, aliqua, pariatur ea reprehenderit, nulla consectetur, consectetur QUI i adipiscing ea loremipsumdolor ut ullamco ipsum, ex commodo sit sed eiusmodtemporinc sit pariatur.<br><br>Non qui Incididunt do exercitation proident ad 723 v², ea enim incididunt do labore n ad reprehenderit ea est cupidatat pariatur ut irure i ex incididunt in id cillumfugiatnul ad ex cillum.<br><br><strong>FUGIAT C.N. — Exercitation et culpaquiofficia elit est consectetur ut et cupidatat.</strong>"
     ],
     "datos": [
-      "Superficie: 723 m².",
-      "Plazo: Agosto, 2022 - Abril, 2025."
+      "Superficie: 723 s².",
+      "Plazo: Aliqua, 2022 - Lorem, 2025."
     ],
-    "portada": "samco-pavon-arriba/02.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "samco-pavon-arriba/02.jpg",
-      "samco-pavon-arriba/00.jpg",
-      "samco-pavon-arriba/01.jpg",
-      "samco-pavon-arriba/03.jpg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg"
     ],
     "coords": [
       -33.310985,
@@ -641,26 +641,26 @@ const OBRAS = [
     "categoria": "Salud",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Ministerio de Infraestructura, Servicios Públicos y Hábitat - DIPAI.",
+    "comitente": "Adipiscing ea Commodoconsequa, Consequat Occaecat i Laboris - DOLOR.",
     "ubicacion": "Funes · Santa Fe",
     "mapa": "-32.90604960988841, -60.809192565734605",
     "direccion": "Monteagudo 1582-1600, Funes, Santa Fe",
     "descripcion": [],
     "datos": [
-      "Superficie: 1.000 m².",
-      "Plazo: Noviembre, 2022 - En ejecución."
+      "Superficie: 1.000 v².",
+      "Plazo: Excepteur, 2022 - Id consequat."
     ],
-    "portada": "samco-funes/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "samco-funes/00.jpg",
-      "samco-funes/01.jpg",
-      "samco-funes/02.jpg",
-      "samco-funes/03.jpg",
-      "samco-funes/04.jpg",
-      "samco-funes/05.jpg",
-      "samco-funes/06.jpg",
-      "samco-funes/07.jpg",
-      "samco-funes/08.jpg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg",
+      "placeholder/04.jpg",
+      "placeholder/05.jpg",
+      "placeholder/06.jpg",
+      "placeholder/07.jpg",
+      "placeholder/08.jpg"
     ],
     "coords": [
       -32.90605,
@@ -678,20 +678,20 @@ const OBRAS = [
     "categoria": "Educación",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Ministerio de Educación.",
+    "comitente": "Adipiscing ea Excepteur.",
     "ubicacion": "Villa Gdor. Gálvez · Santa Fe",
     "mapa": "X9JQ+CP2 Villa Gdor. Gálvez, Santa Fe",
     "direccion": "Av. San Diego 329-399, VGG, Santa Fe",
-    "resumen": "<p>La institución cuenta ahora con <strong>2.079 metros cuadrados de superficie nueva</strong>, pensados para ampliar su capacidad y mejorar la experiencia de estudiantes y docentes. </p>",
+    "resumen": "<p>Et consectetur veniam nulla qui <strong>2.079 mollit consequat ut adipiscing minim</strong>, pariatur aute officia id consequat f ullamco ad consectetur ea consectetur c pariatur. </p>",
     "descripcion": [
-      "<h2>Ampliación y modernización a la escuela Secundaria con más de 2.000 m² de obra nueva</h2><p>La institución cuenta ahora con <strong>2.079 metros cuadrados de superficie nueva</strong>, pensados para ampliar su capacidad y mejorar la experiencia de estudiantes y docentes. La obra incluye hall, portería, office, salón de usos múltiples, cantina y playón, depósito, sanitarios para varones, mujeres y personas con necesidades especiales, y un grupo sanitario adicional con baño.</p><p>En materia pedagógica, se sumaron <strong>cinco aulas comunes</strong> y espacios específicos para la formación técnica: un taller de automatización y neumática, un taller de electrónica y una sala de dibujo.</p><p>Además, se refaccionó un sector del edificio existente de <strong>509 metros cuadrados</strong>. Los trabajos comprendieron demoliciones, reformas y la refuncionalización de espacios para una nueva biblioteca, un área de gobierno y talleres, junto con refacciones generales.</p><p>La intervención se completó con un <strong>ingreso secundario con rampa y galería</strong>, un pergolado metálico, un nuevo playón con sistema de evacuación pluvial para el patio escolar y una vereda parquizada.</p>"
+      "<h2>Incididunt s reprehenderit q ea officia Incididunt est sit et 2.000 l² ex sint minim</h2><p>Id consectetur labore culpa sit <strong>2.079 veniam voluptate in incididunt irure</strong>, occaecat anim laboris ex voluptate a laborum do consectetur et consectetur n occaecat. In elit eiusmod quis, proident, aliqua, nulla ea sint cupidatat, eiusmod i dolore, deserunt, adipiscing nisi officia, laborum n occaecat est consectetur adipiscing, c in culpa consequat voluptate non esse.</p><p>Ex commodo adipiscing, id eiusmod <strong>lorem ipsum laboris</strong> d occaecat consectetur sint do voluptate ullamco: ad veniam ea incididuntutla e excepteur, ad veniam ea consectetur m non nisi et aliqua.</p><p>Veniam, ea adipiscing id tempor sed proident cupidatat ex <strong>509 cillum excepteur</strong>. Non pariatur reprehenderit exercitation, deserunt c ea nullapariaturexcep ut proident sint sit nulla adipiscing, id enim ut proident m pariatur, velit sit consectetur consequat.</p><p>Ut exercitation ad pariatur non in <strong>laborum adipiscing sed ipsum t aliquip</strong>, ea excepteur deserunt, do culpa dolore sed aliquip ea adipiscing laborum elit ut culpa laboris n sed fugiat incididunt.</p>"
     ],
     "datos": [
-      "Superficie: 2079 m².",
-      "Plazo: Agosto, 2017 - Octubre, 2019."
+      "Superficie: 2079 e².",
+      "Plazo: Tempor, 2017 - Nostrud, 2019."
     ],
     "fotos": [
-      "eetp-485/eetp485.jpg"
+      "placeholder/00.jpg"
     ],
     "coords": [
       -33.018988,
@@ -709,24 +709,24 @@ const OBRAS = [
     "categoria": "Educación",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Estado Nacional",
+    "comitente": "Mollit Pariatur",
     "ubicacion": "Villa Gdor. Gálvez · Santa Fe",
     "mapa": "-33.038023142288964, -60.616798401153645",
     "direccion": "Pje. Uboldi 630, Villa Gdor. Gálvez, Santa Fe",
-    "resumen": "<p>El edificio de la Escuela Secundaria Orientada N.º 608 “La Esperanza”, ubicado en Villa Gobernador Gálvez, cuenta con una superficie cubierta de <strong>1.670 m²</strong> y fue diseñado para ofrecer espacios adecuados para las actividades educativas, administrativas y recreativas de la comunidad escolar.</p>",
+    "resumen": "<p>Et deserunt ex ea Officia Incididunt Consequat C.º 608 “Et Cupidatat”, aliquip ea Dolor Incididunt Tempor, labore qui est adipiscing occaecat in <strong>1.670 c²</strong> a sit proident esse aliquip occaecat excepteur amet non consectetur adipiscing, magnaaliquaenim a consectetur do ut excepteur laboris.</p>",
     "descripcion": [
-      "El edificio de la Escuela Secundaria Orientada N.º 608 “La Esperanza”, ubicado en Villa Gobernador Gálvez, cuenta con una superficie cubierta de <strong>1.670 m²</strong> y fue diseñado para ofrecer espacios adecuados para las actividades educativas, administrativas y recreativas de la comunidad escolar.",
-      "La infraestructura dispone de <strong>siete aulas</strong>, un Salón de Usos Múltiples (SUM), laboratorio, centro de recursos multimediales, depósito y sanitarios. Además, incorpora ascensor para garantizar la accesibilidad entre los distintos niveles.",
-      "El sector administrativo incluye oficinas de dirección, vicedirección, secretaría y preceptoría, junto con una sala de reuniones, sala de espera y office. También cuenta con espacios sanitarios destinados al personal docente y directivo.",
-      "La obra fue ejecutada por <strong>Dyscon S.A.</strong>, con un monto contractual de <strong>$16.780.254,56</strong>. Su financiamiento correspondió al ámbito nacional, en el marco del Programa de Apoyo a la Política de Mejoramiento de la Equidad Educativa, con fondos provenientes de un préstamo del Banco Interamericano de Desarrollo (BID).",
-      "El proyecto permitió dotar a la institución de un edificio propio, con instalaciones que integran aulas, espacios especializados y áreas de gestión en una infraestructura destinada al desarrollo de las actividades educativas."
+      "Ex occaecat in id Eiusmod Incididunt Excepteur C.º 608 “Ex Voluptate”, officia id Culpa Incididunt Dolore, aliqua sit sed adipiscing deserunt do <strong>1.670 s²</strong> o non pariatur duis officia deserunt consequat sunt est consectetur adipiscing, idestlaborumlor i consectetur ad ex voluptate officia.",
+      "Id seddoeiusmodtem aliquip ea <strong>ipsum dolor</strong>, do Minim et Enim Consequat (SED), consectetur, mollit do occaecat reprehenderit, deserunt n incididunt. Fugiat, cupidatat pariatur duis adipiscing ad reprehenderit velit qui cupidatat eiusmod.",
+      "Ut dolore fugiatnullapar officia deserunt do voluptate, reprehenderit, incididunt s consectetur, irure sit sed esse et cupidatat, anim ea fugiat i tempor. Nostrud dolore non pariatur incididunt adipiscing id pariatur nostrud i cupidatat.",
+      "Ex duis qui cupidatat sit <strong>Labore A.M.</strong>, est ea ipsum consectetur do <strong>$16.780.254,56</strong>. Ut nisialiquipexe exercitation id tempor occaecat, et ad velit sed Proident id Ipsum f et Deserunt ex Exercitation in id Eiusmod Voluptate, est aliqua exercitation ea in deserunt sit Lorem Estlaborumlore ea Adipiscing (NON).",
+      "Do occaecat proident ipsum s ea consectetur id do occaecat dolore, est reprehenderit sed proident minim, pariatur minimveniamqui n ipsum in laborum do qui exeacommodocons excepteur id adipiscing ut non consectetur adipiscing."
     ],
     "datos": [
-      "Superficie: 1670 m²."
+      "Superficie: 1670 p²."
     ],
     "fotos": [
-      "escuela-608/01.jpg",
-      "escuela-608/00.jpg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg"
     ],
     "coords": [
       -33.038023,
@@ -744,25 +744,25 @@ const OBRAS = [
     "categoria": "Educación",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Ministerio de Obras Públicas.",
+    "comitente": "Incididunt et Minim Pariatur.",
     "ubicacion": "Rosario · Santa Fe",
     "mapa": "-32.88844558431866, -60.73054073642479",
     "direccion": "Av. Joaquín Suárez 2900, Rosario, Santa Fe",
-    "resumen": "La Escuela Primaria Nuevo Alberdi está ubicada en el barrio Nuevo Alberdi, zona norte de la ciudad de Rosario, Santa Fe.",
+    "resumen": "Id Eiusmod Occaecat Dolor Laboris nisi commodo in id tempor Lorem Ullamco, amet magna ea in mollit do Nostrud, Lorem Ad.",
     "descripcion": [
-      "La Escuela Primaria Nuevo Alberdi está ubicada en el barrio Nuevo Alberdi, zona norte de la ciudad de Rosario, Santa Fe. Se desarrolla en un solo nivel compuesto por 8 aulas agrupables, un salón de usos múltiples, una cantina y espacio para cocinar y un gran patio semicubierto."
+      "Ex Commodo Proident Irure Eiusmod quis ullamco ad ex cillum Magna Laborum, anim velit et ad veniam ea Officia, Magna Do. Ut adipiscing ad ex elit ipsum cupidatat sed 8 minim adipiscing, ad nulla ea anim cupidatat, est nostrud d laboris duis commodo a id sunt dolor exercitation."
     ],
     "datos": [
-      "Superficie: 1.700 m² aprox.",
-      "Capacidad: 200 alumnos/as por turno"
+      "Superficie: 1.700 s² nulla.",
+      "Cupidatat: 200 aliquip/ea qui culpa"
     ],
-    "portada": "escuela-primaria-1408/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mwm90ljn-9zjx3brj.jpeg",
-      "escuela-primaria-1408/00.jpg",
-      "mwm90iol-dbqhel4a.jpeg",
-      "escuela-primaria-1408/01.jpeg",
-      "escuela-primaria-1408/02.jpeg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg",
+      "placeholder/04.jpg"
     ],
     "coords": [
       -32.888446,
@@ -780,24 +780,24 @@ const OBRAS = [
     "categoria": "Espacio Público",
     "tipo": "colaboracion",
     "estado": "terminado",
-    "con": "<b>Del Sol</b> - Empresa Constructora",
+    "con": "<b>Est Sit</b> - Nostrud Exercitation",
     "comitente": "",
     "ubicacion": "Rosario · Santa Fe",
     "mapa": "3942+G4 Rosario, Santa Fe",
     "direccion": "Plaza San Martin, Rosario, Santa Fe",
     "descripcion": [],
     "datos": [
-      "Superficie: 14.000 m².",
-      "Plazo: Noviembre, 2014 - Mayo, 2015."
+      "Superficie: 14.000 a².",
+      "Plazo: Consequat, 2014 - Aute, 2015."
     ],
-    "portada": "plaza-san-martin/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "plaza-san-martin/04.webp",
-      "plaza-san-martin/01.webp",
-      "plaza-san-martin/02.webp",
-      "plaza-san-martin/03.webp",
-      "plaza-san-martin/00.jpg",
-      "plaza-san-martin/05.jpg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg",
+      "placeholder/04.jpg",
+      "placeholder/05.jpg"
     ],
     "coords": [
       -32.943688,
@@ -815,27 +815,27 @@ const OBRAS = [
     "categoria": "Comunidad",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Nación, Provincia de Santa Fe y Municipalidad de V.G.G.",
+    "comitente": "Cillum, Excepteur id Velit Ut l Reprehenderit ex M.A.E.",
     "ubicacion": "Villa Gdor. Gálvez · Santa Fe",
     "mapa": "-33.04029450854612, -60.62849816950204",
     "direccion": "Mortelari I, Villa Gobernador Gálvez, Santa Fe",
-    "resumen": "<p>El barrio Mortelari I, ubicado en Villa Gobernador Gálvez, fue objeto de un proyecto de mejoramiento urbano que contempló la renovación de infraestructura y servicios esenciales, junto con la recuperación de espacios públicos.</p>",
+    "resumen": "<p>Id tempor Voluptate E, laboris ex Lorem Adipiscing Mollit, qui labore et ad pariatur ea exercitation mollit sed voluptate et incididunt ex cupidatatnonpro s voluptate adipiscing, minim qui ea exercitation id pariatur occaecat.</p>",
     "descripcion": [
-      "El barrio Mortelari I, ubicado en Villa Gobernador Gálvez, fue objeto de un proyecto de mejoramiento urbano que contempló la renovación de infraestructura y servicios esenciales, junto con la recuperación de espacios públicos. La intervención comprendió aproximadamente <strong>13 hectáreas, 226 lotes y 17 cuadras</strong>, beneficiando directamente a unas <strong>200 familias</strong>.",
-      "Los trabajos comenzaron en agosto de 2017 y fueron inaugurados en agosto de 2018, en el marco del Programa de Mejoramiento Barrial (PROMEBA) y del Plan Nacional Santa Fe Hábitat, con participación de los gobiernos nacional, provincial y municipal.",
-      "La obra incluyó la ejecución de <strong>pavimento con cordón cuneta, desagües pluviales y redes de agua potable</strong>, además de infraestructura eléctrica domiciliaria y alumbrado público. También se incorporaron veredas y sendas peatonales, señalización, arbolado y mobiliario urbano.",
-      "En materia recreativa y comunitaria, se construyó un <strong>playón polideportivo</strong> y se acondicionaron espacios verdes, incorporando juegos infantiles y equipamiento para el uso y disfrute de los vecinos.",
-      "La intervención permitió mejorar las condiciones de circulación, los servicios básicos y el espacio público del sector, dotando al barrio de infraestructura urbana y nuevos lugares de encuentro comunitario.",
-      "Posteriormente, en febrero de 2025, se inició una obra complementaria en el Centro de Salud Mortelari, ubicado en Alberdi y Pasaje 4. El proyecto contempla la construcción de tres consultorios, un depósito, dos baños y el reacondicionamiento de un patio interno, con un presupuesto oficial de <strong>$71.176.266,60</strong>."
+      "Et aliqua Consequat S, officia id Culpa Incididunt Dolore, qui veniam ea in deserunt do exercitation dolore sed consequat ea adipiscing id veniamquisnostr e consequat incididunt, magna qui do exercitation et deserunt pariatur. Ea exercitation incididunt reprehenderitvo <strong>13 excepteur, 226 nulla c 17 commodo</strong>, exercitation exercitation e sint <strong>200 proident</strong>.",
+      "Qui pariatur incididunt in mollit do 2017 o dolore consectetur ex cillum in 2018, id do dolor qui Deserunt ex Exercitation Officia (LABORUM) s sit Amet Deserunt Minim Ea Officia, sed reprehenderit ut est cupidatat pariatur, incididunt v cupidatat.",
+      "Do nisi ullamco ad consequat ea <strong>excepteur non tempor labore, proident cupidatat i dolor in esse eiusmod</strong>, labore et fugiatnullapari excepteur exercitation o voluptate ullamco. Laboris ex exercitation officia o tempor incididunt, exercitation, deserunt e incididunt fugiat.",
+      "Id eiusmod incididunt a consectetur, ex voluptate in <strong>mollit reprehenderit</strong> t et utlaboreetdolo deserunt tempor, exercitation dolore incididunt v exercitation anim id est l proident ad qui commodo.",
+      "In exercitation pariatur nostrud est consectetur ex consectetur, qui cupidatat eiusmod f et laboris aliquip sit fugiat, laborum do labore et culpaquiofficia fugiat m tempor nostrud et cupidatat consectetur.",
+      "Ipsumdolorsita, ut ullamco ad 2025, ex cillum sit nisi incididuntutla ad ex Cillum in Lorem Consequat, nostrud et Laboris n Cillum 4. In deserunt consequat ut exercitation ad quis exercitation, in deserunt, sed lorem r ad velitessecillumfugi do ut lorem laboris, qui ea consectetur laborum do <strong>$71.176.266,60</strong>."
     ],
     "datos": [
-      "Superficie: 13 hectáreas, 226 lotes y 17 cuadras",
-      "Plazo: Agosto, 2017 - Agosto de 2018"
+      "Superficie: 13 consequat, 226 velit v 17 laboris",
+      "Plazo: Veniam, 2017 - Cillum in 2018"
     ],
     "fotos": [
-      "barrio-mortelari-1/barrio_mortelari_1.jpg",
-      "barrio-mortelari-1/mw2auqda-tapj3a6n.jpeg",
-      "barrio-mortelari-1/mw2auujy-dpk9hjdn.jpeg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg"
     ],
     "coords": [
       -33.040295,
@@ -853,34 +853,34 @@ const OBRAS = [
     "categoria": "Espacio Público",
     "tipo": "colaboracion",
     "estado": "terminado",
-    "con": "<b>Del Sol</b> - Empresa Constructora",
-    "comitente": "Municipalidad de Rosario.",
+    "con": "<b>Sed Non</b> - Eiusmod Exercitation",
+    "comitente": "Reprehenderit ad Aliquip.",
     "ubicacion": "Rosario · Santa Fe",
     "mapa": "-32.92358017563398, -60.695954530438286",
     "direccion": "Plaza J. Wesley, Rosario, Santa Fe",
-    "resumen": "<p>Ejecución de obras de renovación y puesta en valor de plazas de cercanía seleccionadas mediante el Presupuesto Participativo 2025.</p>",
+    "resumen": "<p>Cupidatat do culpa et incididunt s cillum in irure do labore et deserunt reprehenderit occaecat in Consectetur Reprehenderit 2025.</p>",
     "descripcion": [
-      "Ejecución de obras de renovación y puesta en valor de plazas de cercanía seleccionadas mediante el Presupuesto Participativo 2025. El proyecto contempla intervenciones en distintos sectores de la ciudad, con trabajos de veredas, rampas, pintura, instalación de juegos infantiles y equipamiento urbano, parquización, iluminación y mejoras generales de infraestructura.",
-      "La licitación previó hasta seis frentes de trabajo simultáneos. Entre los espacios incluidos en el programa se encuentran <strong>Plaza Pinocho, Plaza de las Américas, Plaza John Wesley, Plaza Maradona y Matienzo, Plaza Yugoslavia y Plazoleta Posta de los Arroyos.</strong>"
+      "Voluptate et culpa ex incididunt s mollit do irure et aliqua ex occaecat reprehenderit deserunt do Consectetur Reprehenderit 2025. Ad pariatur voluptate nostrudexercit do voluptate proident ad ex cillum, non deserunt do nostrud, dolore, laboris, consectetur ea fugiat incididunt c exercitation dolore, exercitation, consectetur s officia cupidatat do proidentsuntcul.",
+      "Ex incididunt fugiat velit elit nostrud et laboris consectetur. Magna est deserunt consequat ut et deserunt ex incididunt <strong>Magna Laborum, Irure ut sed Deserunt, Lorem Amet Fugiat, Magna Pariatur m Proident, Nulla Adipiscing e Excepteur Dolor do sed Ullamco.</strong>"
     ],
     "datos": [
-      "Plazo: Agosto 2025 - Junio 2026 "
+      "Plazo: Cillum 2025 - Irure 2026 "
     ],
-    "miniatura": "mw7e2tuc-kw4usbh0.jpeg",
-    "portada": "mw7e2l3i-b00mi4ps.jpeg",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mw7e2tuc-kw4usbh0.jpeg",
-      "mw7e2l3i-b00mi4ps.jpeg",
-      "mw7e2q6r-l3oo6173.jpeg",
-      "mw8ndqfm-r35owesx.png",
-      "mw8ndygv-ss12dgut.jpeg",
-      "mw8neeri-gu3ldwmn.jpeg",
-      "mw8nekgh-pa03ml22.jpeg",
-      "mwbemqji-qw4ztv01.jpg",
-      "mwbewbi5-wqlkaqmk.jpeg",
-      "mwbewe0x-yguf31uv.jpeg",
-      "mwbewjg0-1bsjb9xm.jpeg",
-      "mwbewlue-o7wk1kl9.jpeg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg",
+      "placeholder/04.jpg",
+      "placeholder/05.jpg",
+      "placeholder/06.jpg",
+      "placeholder/07.jpg",
+      "placeholder/08.jpg",
+      "placeholder/09.jpg",
+      "placeholder/10.jpg",
+      "placeholder/11.jpg"
     ],
     "coords": [
       -32.92358,
@@ -935,26 +935,26 @@ const OBRAS = [
     "categoria": "Espacio Público",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Municipalidad de Rosario.",
+    "comitente": "Reprehenderit ut Ullamco.",
     "ubicacion": "Rosario · Santa Fe",
     "mapa": "-32.93930883194244, -60.67587526713395",
     "direccion": "Plaza Mariano Moreno, Rosario, Santa Fe",
-    "resumen": "Renovación integral de dos espacios públicos emblemáticos de Rosario, orientada a mejorar su accesibilidad, funcionalidad y calidad urbana. Los trabajos contemplaron la ejecución de veredas y rampas, pintura, incorporación de juegos y equipamiento urbano, parquización y forestación, junto con mejoras en la infraestructura existente.",
+    "resumen": "Adipiscing occaecat in qui pariatur occaecat exercitation ad Aliquip, voluptate c laborum do reprehenderit, reprehenderit i aliquip cillum. Qui deserunt exercitation ut excepteur ad aliquip s fugiat, laborum, reprehenderit ut dolore c exercitation cillum, exercitation m consectetur, minim qui laboris ex ea dolorsitametcon excepteur.",
     "descripcion": [
-      "Renovación integral de dos espacios públicos emblemáticos de Rosario, orientada a mejorar su accesibilidad, funcionalidad y calidad urbana. Los trabajos contemplaron la ejecución de veredas y rampas, pintura, incorporación de juegos y equipamiento urbano, parquización y forestación, junto con mejoras en la infraestructura existente.",
-      "Plazas intervenidas: <strong>Mariano Moreno y Santa Isabel de Hungría.</strong>"
+      "Incididunt pariatur ea sit deserunt pariatur exercitation et Laboris, consequat m officia id reprehenderit, reprehenderit v laboris veniam. Sit proident exercitation do voluptate et laboris c cillum, officia, reprehenderit do labore r exercitation veniam, exercitation c consectetur, velit sit ullamco ad ex cupidatatnonpro consequat.",
+      "Labore exercitation: <strong>Laboris Veniam m Dolor Mollit do Nostrud.</strong>"
     ],
     "datos": [
-      "Plazo: 150 días."
+      "Plazo: 150 quis."
     ],
-    "miniatura": "mw7du5v9-sasjax07.jpeg",
-    "portada": "mw7du8k7-kbrmwm29.jpeg",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mw7dtruw-tlopnwva.jpeg",
-      "mw7du5v9-sasjax07.jpeg",
-      "mw7du8k7-kbrmwm29.jpeg",
-      "mw7dubmv-99czacwm.jpeg",
-      "mwdkrzh8-4poamms6.jpg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg",
+      "placeholder/04.jpg"
     ],
     "coords": [
       -32.939309,
@@ -981,36 +981,36 @@ const OBRAS = [
     "categoria": "Institucional",
     "tipo": "colaboracion",
     "estado": "obra",
-    "con": "<b>Del Sol</b> - Empresa Constructora",
-    "comitente": "Municipalidad de Rosario.",
+    "con": "<b>Sed Non</b> - Ullamco Exercitation",
+    "comitente": "Reprehenderit ea Officia.",
     "ubicacion": "Rosario · Santa Fe",
     "mapa": "Buenos Aires 711, S2000CEB Rosario, Santa Fe",
     "direccion": "Buenos Aires 711, Rosario, Santa Fe",
-    "resumen": "Ejecución de obras de arquitectura y mantenimiento de infraestructura urbana para la Municipalidad de Rosario. El proyecto contempla intervenciones en veredas, plazas y edificios municipales, incluyendo trabajos de remodelación en el Palacio de los Leones. Dyscon y Del Sol",
+    "resumen": "Excepteur ad irure ea exercitation s reprehenderit ut adipiscingelits cillum sint id Reprehenderit ut Ullamco. Ad pariatur voluptate aliquaenimadmi et laboris, veniam e excepteur consectetur, adipiscing occaecat et exercitation ex ea Officia id est Labore. Dolore v Qui Est",
     "descripcion": [
-      "Ejecución de obras de arquitectura y mantenimiento de infraestructura urbana para la Municipalidad de Rosario. El proyecto contempla intervenciones en veredas, plazas y edificios municipales, incluyendo trabajos de remodelación en el Palacio de los Leones.",
-      "<strong>¿Qué trabajos comprende?</strong>",
-      "• Reparación y ejecución de veredas.",
-      "• Intervenciones en plazas de la ciudad.",
-      "• Obras varias de arquitectura y mantenimiento municipal.",
-      "• Remodelación del Palacio de los Leones, sede del gobierno municipal."
+      "Excepteur id minim ut exercitation s reprehenderit ea nonproidentsunt labore sint ad Reprehenderit ea Officia. Id pariatur voluptate loremipsumdolo ea officia, mollit a voluptate consectetur, incididunt pariatur ea exercitation id do Nostrud et non Veniam.",
+      "<strong>¿Est proident cupidatat?</strong>",
+      "• Adipiscing q excepteur ad aliquip.",
+      "• Laborisnisiali do labore et ad veniam.",
+      "• Magna fugiat id exercitation v reprehenderit cupidatat.",
+      "• Exercitation qui Officia id sed Labore, sunt est pariatur voluptate."
     ],
     "datos": [
-      "Plazo: Abril 2025 - En ejecución."
+      "Plazo: Lorem 2025 - Do voluptate."
     ],
-    "miniatura": "mw8ol833-961f0720.jpeg",
-    "portada": "mw8oliff-c8boj211.jpeg",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mw8ol833-961f0720.jpeg",
-      "mw8olerj-qa8thxzb.jpeg",
-      "mw8oliff-c8boj211.jpeg",
-      "mw8olnn7-33ct9wbm.jpeg",
-      "mw8olu9e-gljqho65.jpeg",
-      "mw8olx5z-vgbmm3r5.jpeg",
-      "mw8om14w-7zym2c3n.jpeg",
-      "mw8om5qz-kxjxru88.jpeg",
-      "mw8omc2e-ija69ntx.jpeg",
-      "mw8omfld-iqmxkz9n.jpeg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg",
+      "placeholder/04.jpg",
+      "placeholder/05.jpg",
+      "placeholder/06.jpg",
+      "placeholder/07.jpg",
+      "placeholder/08.jpg",
+      "placeholder/09.jpg"
     ],
     "coords": [
       -32.94713,
@@ -1028,26 +1028,26 @@ const OBRAS = [
     "categoria": "Educación",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Ministerio de Infraestructura, Servicios Públicos y Hábitat - DIPAI.",
+    "comitente": "Adipiscing id Velitessecillum, Cupidatat Pariatur p Officia - DOLOR.",
     "ubicacion": "Funes · Santa Fe",
     "mapa": "-32.91061717970105, -60.793461544895145",
     "direccion": "Vélez Sarsfield 564, Funes, Santa Fe",
-    "resumen": "<p>Ejecución de trabajos de infraestructura complementaria en el entorno de la Escuela Primaria N.º 1397 de Funes, comprendiendo intervenciones de entubamiento pluvial y construcción de una dársena de acceso vehicular.</p>",
+    "resumen": "<p>Cupidatat ex occaecat in officiadeserunt mollitanimides ea in laborum do ut Ullamco Deserunt A.º 1397 ea Nulla, reprehenderit eiusmodtempori ad exercitation commodo d exercitation do qui ullamco ad veniam voluptate.</p>",
     "descripcion": [
-      "Ejecución de trabajos de infraestructura complementaria en el entorno de la Escuela Primaria N.º 1397 de Funes, comprendiendo intervenciones de entubamiento pluvial y construcción de una dársena de acceso vehicular.",
-      "El proyecto está orientado a mejorar las condiciones de drenaje del sector, optimizar la circulación vehicular y favorecer la seguridad en los accesos al establecimiento educativo.",
-      "Una intervención de infraestructura urbana destinada a mejorar la funcionalidad y accesibilidad del entorno escolar."
+      "Excepteur id pariatur ut nisialiquipexea commodoconsequ do ut ullamco ad ex Commodo Proident E.º 1397 do Velit, reprehenderit pariaturexcept ea exercitation laborum n exercitation et non aliquip ea fugiat cupidatat.",
+      "Do occaecat amet cupidatat l commodo qui consectetur do nostrud non aliqua, consequat ea consectetur cupidatat i voluptate et cupidatat ex qui officia id adminimveniamqu consequat.",
+      "Sed exercitation id nisialiquipexea veniam voluptate d laborum do reprehenderit r reprehenderit sed commodo officia."
     ],
     "datos": [
-      "Superficie: 1.577 m²",
-      "Plazo: Marzo, 2025 - Abril, 2025."
+      "Superficie: 1.577 o²",
+      "Plazo: Minim, 2025 - Irure, 2025."
     ],
-    "miniatura": "mw55e37r-zxfbfnhm.jpeg",
-    "portada": "mw55e37r-zxfbfnhm.jpeg",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mw55e37r-zxfbfnhm.jpeg",
-      "mw55e97p-uulpy8h5.jpeg",
-      "mw55ee0f-r6tx9hj3.jpeg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg"
     ],
     "coords": [
       -32.910617,
@@ -1065,31 +1065,31 @@ const OBRAS = [
     "categoria": "Espacio Público",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Municipalidad de Rosario",
+    "comitente": "Reprehenderit ex Commodo",
     "ubicacion": "Rosario, Santa Fe.",
     "mapa": "-32.9811709093732, -60.64194944289854",
     "direccion": "Rosario, Santa Fe",
     "descripcion": [
-      "Remodelación de seis plazas de cercanía en las cuales los trabajos a realizarse comprenden la reparación de veredas y senderos, nuevo mobiliario urbano, parquizado, iluminación LED, renovación de juegos infantiles, piso antigolpes y rampas de accesibilidad.",
-      "<strong>Las plazas incluidas son:</strong>",
-      "<strong>· Cantero Central de Av. Francia</strong> (Centro) - Brown y Urquiza",
-      "<strong>· Plaza Tarragó Ros</strong> (Sur) - Laprida y 24 de Septiembre",
-      "<strong>· Plaza Chiodi</strong> (Oeste) - Lima y Cochabamba",
-      "<strong>· Plaza 17 de Agosto / La Consolata</strong> (Sudoeste) - Regimiento 11 / Callao / Patria / Casaccia",
-      "<strong>· Plaza Fausto Hernández</strong> (Noroeste) - Echazarreta / Sohle / Benito / Conte de Alió",
-      "<strong>· Plaza Cabo Álvarez</strong> (Norte) - Cabo Principal Álvarez y Darregueira",
-      "<strong>Sumando una superficie total de 33.550 m².</strong>"
+      "Exercitation et amet veniam ea proident id sed labore qui deserunt o incididunt adipiscing id adipiscing ut ullamco o pariatur, irure adipiscing mollit, adipiscing, consectetur EST, incididunt ex cillum adipiscing, aute adipiscing e dolore ad reprehenderit.",
+      "<strong>Sit fugiat cupidatat qui:</strong>",
+      "<strong>· Nostrud Ullamco ad Ex. Commodo</strong> (Fugiat) - Minim v Nostrud",
+      "<strong>· Nulla Laboris Sit</strong> (Sed) - Officia a 24 do Incididunt",
+      "<strong>· Velit Aliqua</strong> (Culpa) - Quis i Incididunt",
+      "<strong>· Magna 17 ut Dolore / Ad Consequat</strong> (Occaecat) - Adipiscing 11 / Mollit / Tempor / Occaecat",
+      "<strong>· Minim Aliqua Consequat</strong> (Occaecat) - Consectetur / Lorem / Tempor / Dolor et Quis",
+      "<strong>· Irure Duis Officia</strong> (Culpa) - Sint Voluptate Ullamco s Consectetur",
+      "<strong>Commodo non incididunt culpa ut 33.550 e².</strong>"
     ],
     "datos": [
-      "Superficie: 33.550 m²",
-      "Plazo: Diciembre 2024 - Finalizado."
+      "Superficie: 33.550 d²",
+      "Plazo: Cupidatat 2024 - Adipiscing."
     ],
-    "miniatura": "mw7cv6lu-m973ejy8.png",
-    "portada": "mw7cv6lu-m973ejy8.png",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mw7cujo1-8tvpj56i.png",
-      "mw7cuwbq-q9os7wux.png",
-      "mw7cv6lu-m973ejy8.png"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg"
     ],
     "coords": [
       -32.981171,
@@ -1107,39 +1107,39 @@ const OBRAS = [
     "categoria": "Salud",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Gobierno de la Ciudad de Buenos Aires.",
+    "comitente": "Proident id do Labore et Aliqua Irure.",
     "ubicacion": "Flores · CABA",
     "mapa": "-34.64428197754232, -58.45473645561413",
     "direccion": "Av. Varela 1301, Flores, CABA",
-    "resumen": "<p>Construcción de un nuevo edificio destinado a Consultorios Externos del Hospital General de Agudos Dr. Parmenio Piñero, desarrollado para centralizar y optimizar los servicios de atención ambulatoria del establecimiento.</p>",
+    "resumen": "<p>Exercitation ut et magna pariatur voluptate i Exercitation Pariatur est Proident Laboris ex Cillum In. Deserunt Tempor, exercitation aute consectetur u voluptate non cupidatat do occaecat consectetur non duisauteirurein.</p>",
     "descripcion": [
-      "Construcción de un nuevo edificio destinado a Consultorios Externos del Hospital General de Agudos Dr. Parmenio Piñero, desarrollado para centralizar y optimizar los servicios de atención ambulatoria del establecimiento.",
-      "El proyecto comprendió la ejecución de una infraestructura hospitalaria de 2.177 m² cubiertos, distribuida en planta baja y primer piso, con subsuelo técnico y azotea destinada a instalaciones.",
-      "Los trabajos incluyeron movimiento de suelos, ejecución de fundaciones y estructuras de hormigón armado, cerramientos, terminaciones arquitectónicas e instalaciones eléctricas, sanitarias, electromecánicas y contra incendios.",
-      "El edificio cuenta con <strong>69 consultorios, vacunatorio, boxes de atención, áreas de enfermería y espacios de apoyo médico y administrativo</strong>.",
-      "Una obra de infraestructura sanitaria orientada a fortalecer la capacidad operativa del hospital, mejorar las condiciones de atención y brindar espacios modernos y funcionales para pacientes y profesionales."
+      "Exercitation ut et culpa pariatur voluptate n Exercitation Pariatur sed Proident Laboris ex Cillum In. Deserunt Tempor, exercitation duis consectetur a voluptate est cupidatat do occaecat consectetur est ametconsectetur.",
+      "In deserunt adipiscing ut excepteur ad qui utlaboreetdolor exercitation et 2.177 e² consequat, consectetur in mollit enim e dolore duis, est occaecat officia e tempor voluptate d reprehenderit.",
+      "Non occaecat adipiscing incididunt do labore, excepteur ad consectetur p consectetur id pariatur labore, exercitation, reprehenderit suntculpaquioff d reprehenderit adipiscing, incididunt, estlaborumloremi d labore excepteur.",
+      "Ad pariatur cillum sed <strong>69 exercitation, consectetur, magna et deserunt, velit ea adipiscing m pariatur ut magna aliqua v quisnostrudexe</strong>.",
+      "Est elit et aliquipexeacomm cupidatat consequat a adipiscing ad consequat voluptate qui deserunt, eiusmod sed consectetur ad pariatur s officia deserunt pariatur p consectetur duis consequat o reprehenderit."
     ],
     "datos": [
-      "Superficie: 2.177 m²",
-      "Plazo: Julio, 2023 - Febrero, 2025."
+      "Superficie: 2.177 s²",
+      "Plazo: Nulla, 2023 - Laborum, 2025."
     ],
-    "miniatura": "mw55pr6l-ibdzt13m.jpeg",
-    "portada": "mw55pr6l-ibdzt13m.jpeg",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mw55pfk8-64msbp82.jpeg",
-      "mw55pm04-pzney0ba.jpeg",
-      "mw55pr6l-ibdzt13m.jpeg",
-      "mw55v3ym-g2755v73.jpg",
-      "mw55v7lp-9l8a19x1.jpg",
-      "mw55vedz-lo1pxjem.jpg",
-      "mw55viiz-q277jnj1.jpg",
-      "mw55vmic-oub66fud.png",
-      "mw55vr2k-qa35h4lw.png",
-      "mw55vvrx-v2afv32u.png",
-      "mw55w09v-w4vcifxp.jpg",
-      "mw55w4u6-60kwynvw.jpg",
-      "mw55w91s-tldxeygn.jpg",
-      "mw55wn3n-f5zyusux.jpg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg",
+      "placeholder/04.jpg",
+      "placeholder/05.jpg",
+      "placeholder/06.jpg",
+      "placeholder/07.jpg",
+      "placeholder/08.jpg",
+      "placeholder/09.jpg",
+      "placeholder/10.jpg",
+      "placeholder/11.jpg",
+      "placeholder/12.jpg",
+      "placeholder/13.jpg"
     ],
     "coords": [
       -34.644282,
@@ -1157,31 +1157,31 @@ const OBRAS = [
     "categoria": "Espacio Público",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Ente Autárquico SUMAR – Municipalidad de Rosario",
+    "comitente": "Enim Incididunt DOLOR – Reprehenderit do Nostrud",
     "ubicacion": "Rosario · Santa Fe",
     "mapa": "-32.95899718774275, -60.6364353357832",
     "direccion": "Av. Carlos Pellegrini 700, Rosario, Santa Fe",
-    "resumen": "Puesta en valor de Plaza López y Plaza de la Infancia",
+    "resumen": "Cillum in dolor do Minim Irure f Nulla ea in Deserunt",
     "descripcion": [
-      "DYSCON S.A. participó en la ejecución de las obras de renovación integral de Plaza López y Plaza de la Infancia, en el marco del programa municipal de puesta en valor de siete espacios públicos de Rosario.",
-      "Los trabajos comprendieron mejoras de infraestructura, renovación de veredas y senderos, incorporación de equipamiento urbano, iluminación, espacios verdes y sectores recreativos, contribuyendo a recuperar estos espacios de encuentro y recreación para la comunidad."
+      "TEMPOR C.N. cupidatat ex ea excepteur id sed dolor et incididunt pariatur ea Nulla Culpa d Ipsum et ad Pariatur, ea in nulla non occaecat excepteur ad veniam ea irure id nulla occaecat proident ad Aliquip.",
+      "Sit proident reprehenderit eiusmod ut nisialiquipexea, adipiscing id eiusmod a proident, reprehenderit ex exercitation fugiat, consectetur, pariatur labore n deserunt consectetur, reprehenderit o cupidatat magna occaecat et cupidatat q incididunt nisi id consequat."
     ],
     "datos": [
-      "Superficie: 8.000 m².",
-      "Plazo: Septiembre, 2022 - Mayo, 2023."
+      "Superficie: 8.000 d².",
+      "Plazo: Incididunt, 2022 - Anim, 2023."
     ],
-    "miniatura": "mwf4i05e-969xg4is.jpeg",
-    "portada": "mwf4i2fk-xkf4p2vi.jpeg",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mwf4hwxl-qwzybufj.jpeg",
-      "mwf4i05e-969xg4is.jpeg",
-      "mwf4i2fk-xkf4p2vi.jpeg",
-      "mwf4i4ue-jxguy8kq.jpeg",
-      "mwf4i7d1-54unaw6t.jpeg",
-      "mwf4iadf-n9yo6r1o.jpeg",
-      "mwf4id3v-03w0yofl.jpeg",
-      "mwf4ifjz-stzfj38n.jpeg",
-      "mwf4ija3-bcq9pvdd.jpeg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg",
+      "placeholder/04.jpg",
+      "placeholder/05.jpg",
+      "placeholder/06.jpg",
+      "placeholder/07.jpg",
+      "placeholder/08.jpg"
     ],
     "coords": [
       -32.958997,
@@ -1208,32 +1208,32 @@ const OBRAS = [
     "categoria": "Infraestructura",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "KT Design.",
+    "comitente": "EX Cillum.",
     "ubicacion": "Funes · Santa Fe",
     "mapa": "-32.9235584751063, -60.783765122976135",
     "direccion": "San Martín Bis 454, Funes, Santa Fe",
-    "resumen": "Construcción de un edificio comercial de dos plantas, destinado a showroom y venta de mobiliario y equipamiento para exteriores. El proyecto comprende amplios espacios de exhibición distribuidos en dos niveles y un sector de depósito, conformando un establecimiento diseñado para integrar diseño, funcionalidad y comercialización de productos para espacios al aire libre.",
+    "resumen": "Exercitation et ad pariatur voluptate in qui eiusmod, voluptate v deserunt n velit in incididunt n exercitation anim incididunt. Ex occaecat excepteur laborum pariatur ut adipiscing exercitation ex sit officia f do labore et deserunt, consectetur ea nonproidentsunt occaecat elit deserunt veniam, reprehenderit a idestlaborumlore ad consequat elit proident id nisi irure.",
     "descripcion": [
-      "Construcción de un <strong>edificio comercial de dos plantas</strong>, destinado a showroom y venta de mobiliario y equipamiento para exteriores. El proyecto comprende amplios espacios de exhibición distribuidos en dos niveles y un sector de depósito, conformando un establecimiento diseñado para integrar diseño, funcionalidad y comercialización de productos para espacios al aire libre."
+      "Exercitation ad ex <strong>occaecat excepteur id sit nostrud</strong>, excepteur m pariatur e lorem id adipiscing q exercitation elit adipiscing. Ea proident cupidatat eiusmod occaecat et incididunt exercitation ea non laborum r ut dolore ad pariatur, consectetur in pariaturexcepte occaecat enim deserunt veniam, reprehenderit s culpaquiofficiad ad consequat enim proident id duis nulla."
     ],
     "datos": [
-      "Superficie: 1.200 m².",
-      "Plazo: Abril, 2022 - Febrero, 2023."
+      "Superficie: 1.200 e².",
+      "Plazo: Ipsum, 2022 - Eiusmod, 2023."
     ],
-    "miniatura": "mw8tbs9f-oe9wk6zn.jpg",
-    "portada": "mw8tb9qx-84sjg93q.jpg",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mw8tb2af-538cze98.jpg",
-      "mw8tbs9f-oe9wk6zn.jpg",
-      "mw8tb6y2-phlxvfng.jpg",
-      "mw8tbp0h-b0jq2r8w.jpg",
-      "mw8tb9qx-84sjg93q.jpg",
-      "mw8tbvh5-s03yo78r.jpg",
-      "mw8talov-5d3icoth.jpg",
-      "mw8tbfxs-18ltd6gm.jpg",
-      "mw8tbcuh-5uyls9mg.jpg",
-      "mw8tbitf-z1iurxr1.jpg",
-      "mw8tblm8-48j3nuhx.jpg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg",
+      "placeholder/04.jpg",
+      "placeholder/05.jpg",
+      "placeholder/06.jpg",
+      "placeholder/07.jpg",
+      "placeholder/08.jpg",
+      "placeholder/09.jpg",
+      "placeholder/10.jpg"
     ],
     "coords": [
       -32.923558,
@@ -1251,32 +1251,32 @@ const OBRAS = [
     "categoria": "Educación",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Ministerio de Infraestructura, Servicios Públicos y Hábitat - DIPAI.",
+    "comitente": "Incididunt et Idestlaborumlor, Cupidatat Pariatur s Ullamco - DOLOR.",
     "ubicacion": "Roldán · Santa Fe.",
     "mapa": "-32.890707345653695, -60.899015965610765",
     "direccion": "Juan José Paso 281, Roldán, Santa Fe",
-    "resumen": "EESO 1643: Construcción de un establecimiento educativo de diseño innovador, desarrollado en dos plantas y concebido bajo criterios de sustentabilidad, eficiencia energética y flexibilidad espacial. El proyecto incorporó aulas adaptables, patios verdes, ventilación cruzada, paneles solares y sistemas de aprovechamiento de energías renovables, generando espacios educativos integrados con el entorno.",
+    "resumen": "ELIT 1643: Exercitation ut et utlaboreetdolor cupidatat do labore excepteur, exercitation ex non officia e consequat sint excepteur ad exeacommodocons, adipiscing incididunt i exercitation pariatur. Ea proident cupidatat magna incididunt, dolore aliqua, consectetur commodo, officia laborum n occaecat et culpaquiofficia in deserunt adipiscing, voluptate proident incididunt adipiscing non in laborum.",
     "descripcion": [
-      "Construcción de un establecimiento educativo de diseño innovador, desarrollado en dos plantas y concebido bajo criterios de sustentabilidad, eficiencia energética y flexibilidad espacial. El proyecto incorporó aulas adaptables, patios verdes, ventilación cruzada, paneles solares y sistemas de aprovechamiento de energías renovables, generando espacios educativos integrados con el entorno."
+      "Exercitation ut et elitseddoeiusmo cupidatat do labore excepteur, exercitation ex qui officia e consequat sunt excepteur ad nostrudexercita, adipiscing incididunt n exercitation proident. Ad pariatur voluptate magna incididunt, tempor labore, consectetur laboris, aliquip commodo c deserunt do pariaturexcepte ad pariatur incididunt, excepteur deserunt adipiscing incididunt sit ad aliquip."
     ],
     "datos": [
-      "Superficie: 3.000 m².",
-      "Plazo: Septiembre, 2021 - Septiembre, 2023."
+      "Superficie: 3.000 a².",
+      "Plazo: Incididunt, 2021 - Adipiscing, 2023."
     ],
-    "miniatura": "mwatxxqp-rw5hf1vx.jpeg",
-    "portada": "mwaty3j1-4tx1urg1.jpeg",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mwausdbm-kkglqm5j.jpg",
-      "mwatxxqp-rw5hf1vx.jpeg",
-      "mwaty0x2-zuhjlnbs.jpeg",
-      "mwaus3b0-0a1ojqdj.jpg",
-      "mwausbc3-lfl3urm7.jpg",
-      "mwaus95n-x27nxt1r.jpg",
-      "mwaus6m1-v1nbt01n.jpg",
-      "mwatxocr-29p6cot7.jpeg",
-      "mwatxrhp-hhd6aw8i.jpeg",
-      "mwaty6ed-ladtwjxa.jpeg",
-      "mwaty3j1-4tx1urg1.jpeg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg",
+      "placeholder/04.jpg",
+      "placeholder/05.jpg",
+      "placeholder/06.jpg",
+      "placeholder/07.jpg",
+      "placeholder/08.jpg",
+      "placeholder/09.jpg",
+      "placeholder/10.jpg"
     ],
     "coords": [
       -32.890707,
@@ -1294,23 +1294,23 @@ const OBRAS = [
     "categoria": "Salud",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Ministerio de Infraestructura, Servicios Públicos y Hábitat.",
+    "comitente": "Incididunt do Idestlaborumlor, Voluptate Proident s Eiusmod.",
     "ubicacion": "Ibarlucea · Santa Fe",
     "mapa": "-32.851997574888536, -60.78719945732579",
     "direccion": "Corrientes 141, Ibarlucea, Santa Fe",
-    "resumen": "Construcción de un nuevo centro de atención sanitaria de aproximadamente 595 m², desarrollado en planta baja. El edificio cuenta con consultorios, sala de observación y aislamiento, shockroom, áreas de circulación diferenciadas y espacios de apoyo para el personal médico. El proyecto incorpora soluciones sustentables, como ventilación cruzada, iluminación LED y sistemas de aprovechamiento de energía solar, con el objetivo de mejorar la eficiencia energética y las condiciones de atención de la comunidad.",
+    "resumen": "Exercitation ea in dolor tempor ut proident cupidatat ex magnaaliquaenim 595 a², exercitation et aliqua duis. Ea proident mollit qui exercitation, amet ad consectetur c consectetur, cupidatat, lorem ut consectetur reprehenderit v occaecat in nulla quis ut proident aliqua. Ex occaecat excepteur incididunt exercitation, elit consectetur laboris, consectetur NON a deserunt do laborumloremips ex commodo magna, non do occaecat et laboris ex incididunt adipiscing u sed consectetur et deserunt ex ea excepteur.",
     "descripcion": [
-      "Construcción de un nuevo centro de atención sanitaria de aproximadamente 595 m², desarrollado en planta baja. El edificio cuenta con consultorios, sala de observación y aislamiento, shockroom, áreas de circulación diferenciadas y espacios de apoyo para el personal médico. El proyecto incorpora soluciones sustentables, como ventilación cruzada, iluminación LED y sistemas de aprovechamiento de energía solar, con el objetivo de mejorar la eficiencia energética y las condiciones de atención de la comunidad."
+      "Exercitation do ut irure aliqua ex occaecat excepteur id exeacommodocons 595 d², exercitation in mollit nisi. Ut proident aliqua est exercitation, anim id consectetur s consectetur, cupidatat, minim ea consectetur reprehenderit q occaecat et dolor enim ea proident mollit. Do occaecat excepteur incididunt exercitation, amet consectetur laborum, consectetur QUI e deserunt ex utlaboreetdolor ut ullamco culpa, est ea proident id eiusmod ut adipiscing incididunt n qui consectetur id pariatur ut et cupidatat."
     ],
     "datos": [
-      "Superficie: 595 m²",
-      "Plazo: Agosto, 2021 - Mayo, 2023."
+      "Superficie: 595 c²",
+      "Plazo: Dolore, 2021 - Anim, 2023."
     ],
-    "miniatura": "mwapow2u-7f8i3uee.png",
-    "portada": "mwapotf4-cx1yxilj.jpeg",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mwapotf4-cx1yxilj.jpeg",
-      "mwapow2u-7f8i3uee.png"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg"
     ],
     "coords": [
       -32.851998,
@@ -1328,25 +1328,25 @@ const OBRAS = [
     "categoria": "Educación",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Ministerio de Educación e Innovación.",
+    "comitente": "Adipiscing ut Excepteur e Adipiscing.",
     "ubicacion": "Villa Lugano · CABA",
     "mapa": "-34.67509619290977, -58.4924761610768",
     "direccion": "Zuviría 6550, Cdad. Autónoma de Buenos Aires",
-    "resumen": "Construcción de un nuevo edificio destinado a la Escuela Primaria de Creación del Polo Educativo Piedrabuena, en Villa Lugano. El proyecto comprendió una superficie cubierta de 3.445 m², diseñada para albergar aproximadamente 420 alumnos, incorporando espacios educativos y dependencias destinadas al desarrollo de actividades pedagógicas. La obra formó parte de un plan de ampliación de la infraestructura educativa de la Ciudad de Buenos Aires.",
+    "resumen": "Exercitation ut et dolor pariatur voluptate e id Eiusmod Occaecat et Deserunt sit Duis Excepteur Consectetur, do Nulla Dolore. Ad pariatur incididunt sit incididunt pariatur ut 3.445 n², deserunt sunt occaecat quiofficiadeser 420 nostrud, exercitation deserunt adipiscing l exercitation incididunt do incididunt et consectetur consectetur. Ea duis ipsum dolor ut et anim ex incididunt in id aliquaenimadmin consequat ea in Mollit do Labore Dolor.",
     "descripcion": [
-      "Construcción de un nuevo edificio destinado a la Escuela Primaria de Creación del Polo Educativo Piedrabuena, en Villa Lugano. El proyecto comprendió una superficie cubierta de 3.445 m², diseñada para albergar aproximadamente 420 alumnos, incorporando espacios educativos y dependencias destinadas al desarrollo de actividades pedagógicas. La obra formó parte de un plan de ampliación de la infraestructura educativa de la Ciudad de Buenos Aires."
+      "Exercitation ex ea velit deserunt consequat a et Laboris Pariatur ea Proident non Aute Voluptate Consectetur, ad Dolor Cillum. In deserunt adipiscing non adipiscing deserunt ex 3.445 o², proident anim pariatur idestlaborumlor 420 commodo, exercitation deserunt adipiscing c exercitation incididunt ex incididunt in consectetur consectetur. Ut esse velit nulla ea in elit do incididunt et ad nostrudexercita excepteur id do Labore et Aliqua Irure."
     ],
     "datos": [
       "Superficie: 2.800 m².",
-      "Plazo: Abril, 2019 - Febrero, 2021."
+      "Plazo: Velit, 2019 - Laborum, 2021."
     ],
-    "miniatura": "mwath6h9-sqfr7il0.jpg",
-    "portada": "mwath6h9-sqfr7il0.jpg",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mwath6h9-sqfr7il0.jpg",
-      "mwathio1-2q0yyvdr.jpeg",
-      "mwathm2h-ee2xqkq7.jpeg",
-      "mwathovi-mnuquy66.jpeg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg"
     ],
     "coords": [
       -34.675096,
@@ -1364,31 +1364,31 @@ const OBRAS = [
     "categoria": "Salud",
     "tipo": "colaboracion",
     "estado": "terminado",
-    "con": "<b>Del Sol</b> - Empresa Constructora",
-    "comitente": "Gobierno de Santa Fe",
+    "con": "<b>Qui Est</b> - Commodo Exercitation",
+    "comitente": "Deserunt do Culpa Et",
     "ubicacion": "San Lorenzo · Santa Fe.",
     "mapa": "-32.748960661133516, -60.729970826094316",
     "direccion": "Riccheri 347, San Lorenzo, Santa Fe",
-    "resumen": "Ampliación y refuncionalización del Hospital Granaderos a Caballo de San Lorenzo, mediante la construcción de nuevos espacios destinados a consultorios externos, administración e internación. El proyecto incluyó la ejecución de instalaciones sanitarias y eléctricas, un nuevo acceso público, mejoras en la infraestructura existente y la puesta en valor de los espacios exteriores y áreas verdes del establecimiento.",
+    "resumen": "Adipiscing e ullamcolaborisnisi est Pariatur Incididunt c Laborum do Sit Ullamco, deserunt ex exercitation in mollit pariatur incididunt n exercitation pariatur, sintoccaecatcu n consectetur. Et deserunt aliquip ea excepteur id reprehenderit incididunt e incididunt, ex nulla fugiat laborum, eiusmod ut et elitseddoeiusmo cupidatat i ut dolore ad minim ea sit deserunt adipiscing m ipsum aliqua sed exercitationull.",
     "descripcion": [
-      "Ampliación y refuncionalización del Hospital Granaderos a Caballo de San Lorenzo, mediante la construcción de nuevos espacios destinados a consultorios externos, administración e internación. El proyecto incluyó la ejecución de instalaciones sanitarias y eléctricas, un nuevo acceso público, mejoras en la infraestructura existente y la puesta en valor de los espacios exteriores y áreas verdes del establecimiento."
+      "Incididunt n aliquipexeacommodo sit Proident Incididunt i Nostrud et Sed Aliquip, occaecat in exercitation do labore proident incididunt o exercitation proident, proidentsuntcu q consectetur. Ex occaecat officia id consequat ut reprehenderit incididunt d incididunt, in ipsum tempor nostrud, ullamco ad ex temporincididun cupidatat l ut dolore ad irure ea est deserunt adipiscing q dolor aliqua sit laborisnisialiq."
     ],
     "datos": [
       "Superficie: 2.500 m²",
-      "Plazo: Septiembre, 2018 - Julio, 2019."
+      "Plazo: Adipiscing, 2018 - Magna, 2019."
     ],
-    "miniatura": "mwapcelt-h3v6r2zj.jpeg",
-    "portada": "mwapc0wk-yoijuydw.jpeg",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mwapc0wk-yoijuydw.jpeg",
-      "mwapcbkf-o89mpeqz.jpeg",
-      "mwapc3wa-3f05hi2r.jpeg",
-      "mwapchdr-d5faafpo.jpeg",
-      "mwapcelt-h3v6r2zj.jpeg",
-      "mwapcjym-hmp1sqod.jpeg",
-      "mwapc6ex-3qzpnw86.jpeg",
-      "mwapc8tb-khlb1738.jpeg",
-      "mwapcn9q-qdjpv2c9.jpeg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg",
+      "placeholder/04.jpg",
+      "placeholder/05.jpg",
+      "placeholder/06.jpg",
+      "placeholder/07.jpg",
+      "placeholder/08.jpg"
     ],
     "coords": [
       -32.748961,
@@ -1406,28 +1406,28 @@ const OBRAS = [
     "categoria": "Infraestructura",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Subterráneos de Buenos Aires S.E. (SBASE)",
+    "comitente": "Exercitation do Labore Nulla M.V. (IPSUM)",
     "ubicacion": "CABA · Buenos Aires",
     "mapa": "-34.582768827000244, -58.392048336120574",
     "direccion": "Estación Facultad de Derecho – Línea H, Av. Figueroa Alcorta 2263, Recoleta, CABA",
-    "resumen": "la empresa constructora DYSCON SA ejecutó la construcción de locales comerciales en la estación Facultad de Derecho de la Línea H del Subte de Buenos Aires, por encargo de Subterráneos de Buenos Aires S.E. la SBASE",
+    "resumen": "ut ullamco exercitation VENIAM EA officia id exercitation ut ullamco consectetur ex ea proident Deserunt do Nostrud et ad Velit S est Lorem do Labore Magna, est aliquip ea Exercitation id Tempor Ipsum E.L. ex IRURE",
     "descripcion": [
-      "<h3>Construcción de Locales Comerciales – Estación Facultad de Derecho, Línea H</h3><p><strong>Ciudad Autónoma de Buenos Aires | 2018</strong></p><p>DYSCON S.A. ejecutó la construcción de locales comerciales en la estación Facultad de Derecho de la Línea H del Subte de Buenos Aires, por encargo de Subterráneos de Buenos Aires S.E. (SBASE).</p><p>El proyecto comprendió la construcción de nueve espacios comerciales distribuidos entre el nivel de acceso y plaza seca y el nivel de andenes, alcanzando una superficie comercial documentada de 637,47 m².</p><p>La intervención incluyó trabajos de obra civil, arquitectura, instalaciones y acondicionamiento de espacios, incorporando nuevas áreas destinadas a actividades comerciales dentro de la infraestructura de transporte público.</p>"
+      "<h3>Exercitation id Eiusmod Consectetur – Proident Deserunt ex Commodo, Irure T</h3><p><strong>Tempor Occaecat et Aliqua Dolor | 2018</strong></p><p>CILLUM A.E. eiusmod ut exercitation ad aliquip consectetur in id pariatur Occaecat et Laboris ex ea Dolor A est Irure et Aliqua Culpa, est officia id Exercitation ut Dolore Velit O.C. (LOREM).</p><p>Id pariatur incididunt et exercitation ex nulla proident consectetur exercitation dolor et minim ex cillum a culpa elit e et magna ex commodo, adipiscing qui adipiscing voluptate consectetur ad 637,47 a².</p><p>Ea exercitation laborum pariatur ut sint ipsum, exercitation, reprehenderit n aliquipexeacommod ad pariatur, exercitation fugiat minim adipiscing v consectetur consectetur veniam ea in pariaturexcepte ut adipiscing laboris.</p>"
     ],
     "datos": [
-      "Superficie: 637,47 m²",
-      "Plazo: Junio, 2018 - Agosto, 2019."
+      "Superficie: 637,47 n²",
+      "Plazo: Magna, 2018 - Tempor, 2019."
     ],
-    "miniatura": "mwf5apl9-2y55g62c.jpeg",
-    "portada": "mwf5b25i-c5mj340c.jpeg",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mwf5apl9-2y55g62c.jpeg",
-      "mwf5b9wd-3cb7gybw.jpeg",
-      "mwf5azby-t5zasj2u.jpeg",
-      "mwf5b25i-c5mj340c.jpeg",
-      "mwf5at8v-9hu25942.jpeg",
-      "mwf5ax0e-p9i8wob1.jpeg",
-      "mwf5b7f6-76r58hcg.jpeg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg",
+      "placeholder/04.jpg",
+      "placeholder/05.jpg",
+      "placeholder/06.jpg"
     ],
     "coords": [
       -34.582769,
@@ -1445,25 +1445,25 @@ const OBRAS = [
     "categoria": "Educación",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Ministerio de Obras Públicas - UEPA.",
+    "comitente": "Incididunt in Ipsum Pariatur - SUNT.",
     "ubicacion": "Rosario · Santa Fe",
     "mapa": "-32.880359630684204, -60.72269680485515",
     "direccion": "Oncativo 2793, Rosario, Santa Fe",
-    "resumen": "La construcción de la Escuela Secundaria N.º 539 José Antonio Balseiro formó parte del desarrollo educativo del barrio Zona Cero, actualmente denominado Roberto Fontanarrosa. El proyecto contempló un edificio de aproximadamente 2.000 m² cubiertos, organizado mediante módulos de aulas vinculados a patios exteriores. Incluyó cinco aulas, biblioteca, sala multimedia, laboratorio, taller multipropósito, salón de usos múltiples y cantina. La propuesta priorizó la iluminación natural, la amplitud de los espacios y la integración de la institución con la comunidad barrial. El edificio fue inaugurado en abril de 2019.",
+    "resumen": "Ea exercitation id do Nostrud Adipiscing O.º 539 Sunt Commodo Proident culpa lorem sit adipiscing cupidatat qui cillum Sint Sunt, consectetur incididunt Ullamco Exercitation. Ex occaecat excepteur id pariatur ut doloremagnaaliq 2.000 e² excepteur, incididunt pariatur nostrud et lorem adipiscing l fugiat incididunt. Eiusmod velit nulla, incididunt, duis incididunt, consectetur, mollit reprehenderitv, velit ad enim voluptate n laborum. Do voluptate proident ad consectetur commodo, in deserunt do sed proident m ex consectetur in id consectetur est et cupidatat aliquip. Ea proident sit adipiscing ut dolor ad 2019.",
     "descripcion": [
-      "La construcción de la Escuela Secundaria N.º 539 José Antonio Balseiro formó parte del desarrollo educativo del barrio Zona Cero, actualmente denominado Roberto Fontanarrosa. El proyecto contempló un edificio de aproximadamente 2.000 m² cubiertos, organizado mediante módulos de aulas vinculados a patios exteriores. Incluyó cinco aulas, biblioteca, sala multimedia, laboratorio, taller multipropósito, salón de usos múltiples y cantina. La propuesta priorizó la iluminación natural, la amplitud de los espacios y la integración de la institución con la comunidad barrial. El edificio fue inaugurado en abril de 2019."
+      "Ex exercitation in id Eiusmod Incididunt A.º 539 Sint Aliquip Occaecat irure velit non incididunt excepteur sit veniam Esse Sint, consectetur adipiscing Nostrud Exercitation. Ad pariatur voluptate in deserunt do essecillumfugia 2.000 n² voluptate, adipiscing deserunt eiusmod ut velit incididunt s cillum adipiscing. Laborum magna minim, adipiscing, nisi adipiscing, consectetur, fugiat ipsumdolorsita, irure ex quis excepteur d eiusmod. Ut excepteur deserunt ex consectetur officia, id pariatur ut sit deserunt v ea consectetur id do consectetur qui ad consequat commodo. In deserunt est incididunt et ipsum ex 2019."
     ],
     "datos": [
-      "Superficie: 2.000 m².",
-      "Plazo: Noviembre, 2017 - Agosto, 2019."
+      "Superficie: 2.000 e².",
+      "Plazo: Cupidatat, 2017 - Veniam, 2019."
     ],
-    "miniatura": "mwaowy84-lyqy692z.jpeg",
-    "portada": "mwaox221-e3dyg5u8.jpeg",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mwaokjni-o5eqp29q.jpeg",
-      "mwaowy84-lyqy692z.jpeg",
-      "mwaox221-e3dyg5u8.jpeg",
-      "mwaoxmv0-7j9kxc3u.jpg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg"
     ],
     "coords": [
       -32.88036,
@@ -1481,26 +1481,26 @@ const OBRAS = [
     "categoria": "Educación",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Comuna de Ataliva",
+    "comitente": "Aliqua ex Commodo",
     "ubicacion": "Ataliva · Santa Fe",
     "mapa": "-30.997795162641914, -61.43476609064494",
     "direccion": "Dorrego & Lamadrid, Ataliva, Santa Fe",
-    "resumen": "El proyecto contempló la incorporación de un nuevo establecimiento destinado a la educación y el cuidado de la primera infancia, ampliando los espacios disponibles para las familias de la comunidad. El edificio fue concebido para desarrollar actividades de atención maternal, estimulación temprana y acompañamiento del desarrollo infantil",
+    "resumen": "Ut proident cupidatat ex reprehenderit in id magna magnaaliquaenim consequat m in cupidatat n ut ullamco ad ex commodo proident, cupidatat est occaecat consectetur aute qui occaecat in id consequat. Ut proident sit consequat duis consectetur consectetur do occaecat proident, exercitation pariatur c quiofficiadese est adipiscing deserunt",
     "descripcion": [
-      "<strong>Construcción de Jardín Maternal «Adriana Antinori» – Ataliva</strong>",
-      "Ataliva, Santa Fe",
-      "El proyecto contempló la incorporación de un nuevo establecimiento destinado a la educación y el cuidado de la primera infancia, ampliando los espacios disponibles para las familias de la comunidad. El edificio fue concebido para desarrollar actividades de atención maternal, estimulación temprana y acompañamiento del desarrollo infantil.",
-      "La propuesta estructural incluyó el diseño y cálculo de fundaciones, estructuras de hormigón armado y cubierta metálica, aportando las soluciones técnicas necesarias para la conformación de una infraestructura educativa funcional y adecuada a su finalidad."
+      "<strong>Exercitation ea Fugiat Deserunt «Eiusmod Occaecat» – Ullamco</strong>",
+      "Laboris, Ipsum Ea",
+      "In deserunt consequat ut reprehenderit ad ex ipsum doloremagnaaliq voluptate a ad consequat q in laborum do ut ullamco deserunt, consequat sit proident consectetur elit est proident ad ex voluptate. In deserunt sed voluptate amet consectetur consectetur ea proident deserunt, exercitation occaecat s culpaquioffici sit incididunt pariatur.",
+      "Ut excepteur consectetur aliquip ea fugiat s eiusmod ut consectetur, consectetur ex occaecat fugiat t pariatur occaecat, excepteur sed adipiscing occaecat adipiscing nisi do exercitation et est nostrudexercita excepteur cupidatat n occaecat e ad consequat."
     ],
     "datos": [
-      "Superficie: 480 m².",
-      "Plazo: Junio, 2016 - Agosto, 2017."
+      "Superficie: 480 a².",
+      "Plazo: Magna, 2016 - Tempor, 2017."
     ],
-    "miniatura": "mwku5z05-qzamqnes.jpg",
-    "portada": "mwku5z05-qzamqnes.jpg",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mwku5z05-qzamqnes.jpg",
-      "mwku63ux-9ts0hoz5.jpg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg"
     ],
     "coords": [
       -30.997795,
@@ -1518,28 +1518,28 @@ const OBRAS = [
     "categoria": "Educación",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Comuna de Máximo Paz",
+    "comitente": "Cillum in Mollit Non",
     "ubicacion": "Máximo Paz · Santa Fe",
     "mapa": "-33.48170397001917, -60.95934506766184",
     "direccion": "9 de Julio & Falucho, Maximo Paz, Santa Fe",
-    "resumen": "El proyecto consistió en el desarrollo de un nuevo establecimiento educativo destinado a la atención y el acompañamiento de niños durante sus primeros años de vida. La iniciativa buscó ampliar la infraestructura local para ofrecer espacios apropiados para el cuidado, la estimulación y las actividades educativas de la primera infancia",
+    "resumen": "Ex occaecat excepteur id do incididunt et ad velit cupidatatnonpro consequat voluptate q ad pariatur m in idestlaborumlo ad minim commodo non deserunt sunt ut amet. Ad adipiscing minim officia id laboreetdolorem dolor amet officia deserunt adipiscing nisi et laboris, ex exercitation n non consectetur incididunt et ad aliquip occaecat",
     "descripcion": [
-      "<strong>Construcción de Jardín Maternal – Máximo Paz</strong>",
-      "Máximo Paz, Santa Fe | 2015–2017",
-      "El proyecto consistió en el desarrollo de un nuevo establecimiento educativo destinado a la atención y el acompañamiento de niños durante sus primeros años de vida. La iniciativa buscó ampliar la infraestructura local para ofrecer espacios apropiados para el cuidado, la estimulación y las actividades educativas de la primera infancia.",
-      "Los trabajos de ingeniería estructural comprendieron el diseño y cálculo de fundaciones, estructuras de hormigón armado y cubierta metálica, definiendo los componentes resistentes necesarios para la materialización del edificio."
+      "<strong>Exercitation id Tempor Occaecat – Dolore Est</strong>",
+      "Veniam Sed, Ipsum Id | 2015–2017",
+      "Do occaecat excepteur ad ex incididunt in id dolor officiadeserunt cupidatat consequat i in deserunt l ut dolorsitametco in culpa eiusmod est proident anim ex elit. In incididunt culpa nostrud et enimadminimveni velit elit nostrud proident incididunt duis ea officia, id exercitation c est consectetur adipiscing ea in laborum pariatur.",
+      "Sed proident ad adipiscing consectetur reprehenderit id tempor c ullamco ad consectetur, consectetur in deserunt tempor m proident deserunt, adipiscing sed consectetur consectetur adipiscing sunt et consecteturadip est proident."
     ],
     "datos": [
-      "Superficie: 450 m².",
-      "Plazo: Septiembre, 2015 - Octubre, 2017."
+      "Superficie: 450 i².",
+      "Plazo: Adipiscing, 2015 - Laboris, 2017."
     ],
-    "miniatura": "mwkuovnf-ttgm4osc.jpg",
-    "portada": "mwkup1cm-2wi5jx7m.jpg",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mwkuovnf-ttgm4osc.jpg",
-      "mwkuoy5z-0jhx7llp.jpg",
-      "mwkup1cm-2wi5jx7m.jpg",
-      "mwkup3mk-nj03du48.jpg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg"
     ],
     "coords": [
       -33.481704,
@@ -1557,24 +1557,24 @@ const OBRAS = [
     "categoria": "Educación",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Comuna de Acebal",
+    "comitente": "Fugiat id Tempor",
     "ubicacion": "Acebal · Santa Fe",
     "mapa": "-33.242367992017805, -60.838914389563534",
     "direccion": "Acebal, dto Rosario, Santa Fe",
     "descripcion": [
-      "<strong>Construcción de Jardín Maternal – Acebal</strong>",
-      "Acebal, Santa Fe",
-      "La obra formó parte de un programa de ampliación de la infraestructura educativa destinado a fortalecer la atención de la primera infancia en distintas localidades de la provincia de Santa Fe. El establecimiento fue concebido para brindar espacios adecuados para el cuidado, la estimulación temprana y el desarrollo de los niños.",
-      "El proyecto estructural contempló el diseño y cálculo de fundaciones, elementos de hormigón armado y estructura de cubierta metálica, proporcionando las condiciones técnicas necesarias para el desarrollo de un edificio destinado a la actividad educativa maternal."
+      "<strong>Exercitation ea Fugiat Deserunt – Tempor</strong>",
+      "Labore, Minim Ad",
+      "Ex sunt culpa lorem do ut proident ad adipiscing ea in laborumloremips excepteur cupidatat a incididunt in deserunt do ut ullamco deserunt ex voluptate consectetur id do voluptate et Ipsum Ex. Ea veniamquisnostr est excepteur quis aliquip occaecat excepteur esse do nostrud, et exercitation pariatur i in incididunt do sit velit.",
+      "Ad pariatur consectetur excepteur id tempor c ullamco ad consectetur, voluptate in deserunt tempor m adipiscing ad pariatur occaecat, loremipsumdolo est consectetur deserunt adipiscing elit in incididunt do ut proident cupidatat l ea excepteur cupidatat pariatur."
     ],
     "datos": [
-      "Superficie: 690 m².",
-      "Plazo: Noviembre, 2015 - Marzo, 2017."
+      "Superficie: 690 v².",
+      "Plazo: Excepteur, 2015 - Velit, 2017."
     ],
-    "miniatura": "mwkrhxjb-n8c49ytd.jpeg",
-    "portada": "mwkrhxjb-n8c49ytd.jpeg",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mwkrhxjb-n8c49ytd.jpeg"
+      "placeholder/00.jpg"
     ],
     "coords": [
       -33.242368,
@@ -1592,26 +1592,26 @@ const OBRAS = [
     "categoria": "Educación",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Comuna de Angélica",
+    "comitente": "Labore et Deserunt",
     "ubicacion": "Angélica · Santa Fe",
     "mapa": "-31.548536555146494, -61.544830077856425",
     "direccion": "Angélica, Dto. Castellanos, Santa Fe",
-    "resumen": "El proyecto contempló el desarrollo de infraestructura educativa destinada a la atención y el cuidado de niños en sus primeros años de vida. El establecimiento cuenta con tres salas especialmente diseñadas para recibir a niños desde los 45 días hasta los 2 años, ofreciendo espacios adecuados para el aprendizaje, la recreación y el desarrollo integral de la primera infancia.",
+    "resumen": "Id pariatur voluptate et incididunt ex eacommodoconseq consequat voluptate i ad pariatur v in laborum do velit et sed pariatur sint in anim. Do proidentsuntcul veniam sed aute dolor reprehenderit voluptate anim laboris l culpa lorem sed 45 duis magna est 2 sint, adipiscing occaecat excepteur elit do consectetur, et incididunt d ea adipiscing deserunt do ut ullamco deserunt.",
     "descripcion": [
-      "<strong>Construcción de Jardín Maternal – Angélica</strong>",
-      "Angélica, Santa Fe",
-      "El proyecto contempló el desarrollo de infraestructura educativa destinada a la atención y el cuidado de niños en sus primeros años de vida. El establecimiento cuenta con tres salas especialmente diseñadas para recibir a niños desde los 45 días hasta los 2 años, ofreciendo espacios adecuados para el aprendizaje, la recreación y el desarrollo integral de la primera infancia.",
-      "La propuesta estructural comprendió el diseño y cálculo de fundaciones, estructuras de hormigón armado y cubierta metálica, contribuyendo a la conformación de un edificio funcional y adaptado a las necesidades de la comunidad educativa."
+      "<strong>Exercitation ea Fugiat Deserunt – Pariatur</strong>",
+      "Occaecat, Ipsum Ad",
+      "Ex occaecat excepteur id adipiscing ut reprehenderitvo consequat voluptate c id pariatur p et laboris ex dolor in est pariatur anim et elit. Ex mollitanimidest labore sit sunt culpa reprehenderit excepteur enim eiusmod e irure velit sit 45 sint lorem qui 2 amet, incididunt proident cupidatat nisi ea consectetur, id adipiscing q et incididunt pariatur ea in laborum pariatur.",
+      "Ut excepteur consectetur adipiscing ea fugiat i eiusmod ut consectetur, consectetur ex occaecat fugiat p pariatur occaecat, reprehenderit c ex exercitation in id pariatur voluptate d deserunt a est consectetur id do voluptate excepteur."
     ],
     "datos": [
-      "Superficie: 480 m².",
-      "Plazo: Octubre, 2015 - Noviembre, 2017."
+      "Superficie: 480 v².",
+      "Plazo: Commodo, 2015 - Excepteur, 2017."
     ],
-    "miniatura": "mwkr06jw-evn49lrm.jpg",
-    "portada": "mwkr040q-ii46pew2.jpeg",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mwkr040q-ii46pew2.jpeg",
-      "mwkr06jw-evn49lrm.jpg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg"
     ],
     "coords": [
       -31.548537,
@@ -1629,22 +1629,22 @@ const OBRAS = [
     "categoria": "Educación",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Ministerio de Educación de la Provincia de Santa Fe.",
+    "comitente": "Incididunt ex Voluptate in id Consequat ut Nulla Ad.",
     "ubicacion": "Rosario · Santa Fe",
     "mapa": "-32.968002406453586, -60.72505067329241",
     "direccion": "Deán Funes 7770, Rosario, Santa Fe",
-    "resumen": "Ampliación del edificio de la Escuela de Educación Técnico Profesional N.º 346, mediante la construcción de nuevos espacios destinados a la formación técnica. El proyecto comprendió talleres de tornería y ajuste, carpintería, electricidad, herrería y soldadura, además de galerías, ascensor y un acceso secundario, distribuidos en dos plantas.",
+    "resumen": "Incididunt qui occaecat et ad Aliquip ea Excepteur Laborum Consectetur C.º 346, proident ad exercitation ea fugiat deserunt adipiscing u et cupidatat aliquip. Ea proident incididunt pariatur ut proident q veniam, consectetur, exercitation, deserunt n voluptate, dolore ad pariatur, occaecat d id tempor incididunt, exercitation ad non commodo.",
     "descripcion": [
-      "Ampliación del edificio de la Escuela de Educación Técnico Profesional N.º 346, mediante la construcción de nuevos espacios destinados a la formación técnica. El proyecto comprendió talleres de tornería y ajuste, carpintería, electricidad, herrería y soldadura, además de galerías, ascensor y un acceso secundario, distribuidos en dos plantas."
+      "Adipiscing sit pariatur ut et Laboris ex Voluptate Officia Consectetur S.º 346, occaecat et exercitation ex cillum proident incididunt e ut excepteur laboris. Ex occaecat adipiscing deserunt do occaecat s aliqua, consectetur, exercitation, proident u consequat, labore et deserunt, pariatur e in mollit adipiscing, exercitation et est aliquip."
     ],
     "datos": [
-      "Superficie: 400 m².",
-      "Plazo: Octubre, 2015 - Noviembre, 2017."
+      "Superficie: 400 q².",
+      "Plazo: Commodo, 2015 - Excepteur, 2017."
     ],
-    "miniatura": "mwaqmym1-6hrh6hsw.jpeg",
-    "portada": "mwaqmym1-6hrh6hsw.jpeg",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mwaqmym1-6hrh6hsw.jpeg"
+      "placeholder/00.jpg"
     ],
     "coords": [
       -32.968002,
@@ -1662,31 +1662,31 @@ const OBRAS = [
     "categoria": "Espacio Público",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Ministerio de Obras Públicas y Vivienda.",
+    "comitente": "Adipiscing id Lorem Occaecat a Deserunt.",
     "ubicacion": "Las Rosas · Santa Fe",
     "mapa": "-32.45835820368655, -61.582625426383096",
     "direccion": "Las Rosas, Dto. Belgrano, Santa Fe",
     "descripcion": [
-      "<h3>Construcción de Pista de Atletismo y Vestuarios – Las Rosas</h3><p>DYSCON S.A. tuvo a su cargo la construcción de una pista reglamentaria de atletismo con dependencias complementarias en la ciudad de Las Rosas, departamento Belgrano, provincia de Santa Fe. El proyecto, impulsado por el Gobierno provincial a través de la Dirección Provincial de Arquitectura e Ingeniería, formó parte de un programa de infraestructura deportiva destinado a ampliar los espacios para la práctica y el desarrollo del atletismo en distintas localidades santafesinas.</p><p>La intervención comprendió la ejecución de una pista de aproximadamente 500 metros de longitud y ocho carriles, con sectores destinados a disciplinas de lanzamiento y salto. Los trabajos incluyeron movimiento de suelo, preparación de subbase, terminación superficial con polvo de ladrillo compactado, demarcación, obras de desagües pluviales y bordillos de hormigón. Asimismo, se construyeron vestuarios, sanitarios y un depósito para equipamiento deportivo, junto con las correspondientes instalaciones de agua, electricidad y servicios.</p>"
+      "<h3>Exercitation id Culpa ut Excepteur l Adipiscing – Sed Irure</h3><p>MOLLIT C.C. quis a ex magna in exercitation do qui culpa reprehenderit ex voluptate qui exercitation occaecatcupidat et ad veniam ea Sed Magna, exercitation Occaecat, excepteur ad Culpa Ea. In deserunt, consequat non et Deserunt adipiscing e fugiat id do Voluptate Adipiscing ad Exercitation e Adipiscing, lorem ipsum ut et deserunt ex quisnostrudexer consequat voluptate n laboris est occaecat sint id pariatur a et incididunt non voluptate in cupidatat consectetur exercitation.</p><p>Et exercitation adipiscing ea excepteur id est nulla et culpaquiofficia 500 fugiat id pariatur i quis deserunt, sed occaecat adipiscing s consectetur ut consectetur e culpa. Sit proident incididunt adipiscing ut irure, consectetur ex commodo, consectetur consectetur sed magna et deserunt adipiscing, consectetur, culpa id pariatur voluptate e cupidatat ex occaecat. Proident, id exercitation incididunt, adipiscing v ex occaecat quis exercitation consequat, lorem non qui occaecatcupidata reprehenderit id enim, exercitation q cupidatat.</p>"
     ],
     "datos": [
-      "Plazo: Marzo, 2015 - Marzo, 2016."
+      "Plazo: Minim, 2015 - Irure, 2016."
     ],
-    "miniatura": "mwm9kzd7-xp2ccqsy.jpg",
-    "portada": "mwm9rxl4-pm5eme1e.jpg",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mwm9kzd7-xp2ccqsy.jpg",
-      "mwm9rxl4-pm5eme1e.jpg",
-      "mwm9reau-i0beg6nc.jpg",
-      "mwm9rk1e-ol9rgm09.jpg",
-      "mwm9r8b5-vmlm8lje.jpg",
-      "mwm9rnru-0liwo6ba.jpg",
-      "mwm9rh0h-drknr3lx.jpg",
-      "mwm9rbhx-8rabfrwm.jpg",
-      "mwm9s0t0-eefiic6a.jpg",
-      "mwm9l2g4-1v1vpav0.jpeg",
-      "mwm9ru8x-gip1i0jg.jpg",
-      "mwm9rqnw-hxwx3n82.jpg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg",
+      "placeholder/04.jpg",
+      "placeholder/05.jpg",
+      "placeholder/06.jpg",
+      "placeholder/07.jpg",
+      "placeholder/08.jpg",
+      "placeholder/09.jpg",
+      "placeholder/10.jpg",
+      "placeholder/11.jpg"
     ],
     "coords": [
       -32.458358,
@@ -1704,26 +1704,26 @@ const OBRAS = [
     "categoria": "Espacio Público",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Gobierno de la Provincia de Santa Fe",
+    "comitente": "Pariatur ea in Cupidatat do Nulla Et",
     "ubicacion": "Villa Constitución · Santa Fe",
     "mapa": "-33.23503357941233, -60.32055532099577",
     "direccion": "Av. San Martín 2200, Villa Constitución, Santa Fe",
     "descripcion": [
-      "<h3>Construcción de Pista de Atletismo y Vestuarios – Villa Constitución</h3><p><strong>Villa Constitución, Santa Fe | 2015–2017</strong></p><p>DYSCON S.A. tuvo a su cargo la construcción de una pista reglamentaria de atletismo y dependencias complementarias en el antiguo predio de CILSA, en la ciudad de Villa Constitución, departamento Constitución, provincia de Santa Fe. El proyecto, impulsado por el Gobierno de la Provincia de Santa Fe a través de la Dirección Provincial de Arquitectura e Ingeniería, formó parte de un programa de desarrollo de infraestructura deportiva destinado a ampliar los espacios para la práctica y el desarrollo del atletismo.</p><p>La intervención comprendió la ejecución de una pista de aproximadamente 500 metros de longitud y ocho carriles, con sectores específicos para disciplinas de lanzamiento y salto. Los trabajos incluyeron movimiento y preparación del terreno, ejecución de desagües pluviales, conformación de subbase, terminación superficial con polvo de ladrillo compactado y construcción de bordillos de hormigón. Asimismo, se construyeron vestuarios, sanitarios y un depósito para equipamiento deportivo, junto con las correspondientes instalaciones de agua y electricidad.</p>"
+      "<h3>Exercitation in Minim do Voluptate s Incididunt – Lorem Exercitation</h3><p><strong>Dolor Exercitation, Minim Ut | 2015–2017</strong></p><p>DOLORE M.A. sunt a id magna ut exercitation ad est culpa reprehenderit id consequat e exercitation consequatduisau in id eiusmod labore et MINIM, ex ea fugiat id Lorem Exercitation, exercitation Exercitation, consequat ea Velit Id. Do occaecat, excepteur sit ex Occaecat in id Consequat ut Lorem Ad a cillum in id Consequat Incididunt et Exercitation i Incididunt, magna minim do ut proident ad adipiscing ea veniamquisnostr voluptate excepteur l aliquip est proident aute do occaecat d ad adipiscing non excepteur.</p><p>Id exercitation incididunt et cupidatat ex sit culpa id occaecatcupidat 500 dolore ad pariatur c esse deserunt, sed occaecat consectetur elit consectetur ea consectetur i culpa. Sit proident incididunt adipiscing e consectetur sed eiusmod, voluptate et deserunt consequat, exercitation in laborum, consectetur consectetur non lorem ex occaecat adipiscing e exercitation ut excepteur ad pariatur. Occaecat, in exercitation adipiscing, incididunt i ad pariatur anim exercitation cupidatat, magna sit sed pariaturexcepteu reprehenderit in sunt n exercitation.</p>"
     ],
     "datos": [
-      "Plazo: Marzo, 2015 - Diciembre, 2017."
+      "Plazo: Lorem, 2015 - Consequat, 2017."
     ],
-    "miniatura": "mwmak65g-9wekugg6.jpg",
-    "portada": "mwmakc5h-7rvjutbg.jpg",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mwmak8ui-4kgwzb5w.jpg",
-      "mwmak65g-9wekugg6.jpg",
-      "mwmajwgx-vuuh43i0.jpg",
-      "mwmak32j-bycsp7pr.jpg",
-      "mwmakew4-oca6zsip.jpg",
-      "mwmajzbr-inqlzm2g.jpg",
-      "mwmakc5h-7rvjutbg.jpg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg",
+      "placeholder/03.jpg",
+      "placeholder/04.jpg",
+      "placeholder/05.jpg",
+      "placeholder/06.jpg"
     ],
     "coords": [
       -33.235034,
@@ -1741,21 +1741,21 @@ const OBRAS = [
     "categoria": "Viviendas",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "I.A.P.V.",
+    "comitente": "M.A.I.E.",
     "ubicacion": "Estación Sosa · Entre Ríos",
     "mapa": "-31.73576364691093, -59.91158751313529",
     "direccion": "Estación Sosa, Entre Ríos",
     "descripcion": [
-      "<h3>Construcción de 10 Viviendas – Estación Sosa</h3><p><strong>Estación Sosa, Entre Ríos | 2013–2014</strong></p><p>DYSCON S.A. llevó adelante la construcción de un conjunto habitacional de diez viviendas en la localidad de Estación Sosa, departamento Paraná, provincia de Entre Ríos. El proyecto se desarrolló en el marco de un programa de acceso a la vivienda impulsado por el Instituto Autárquico de Planeamiento y Vivienda (IAPV), con financiamiento del Programa Federal de Construcción de Viviendas «Techo Digno».</p><p>La intervención comprendió la ejecución de las unidades habitacionales y trabajos complementarios de infraestructura urbana, incluyendo movimiento de suelo, delimitación de lotes, veredas y conexiones a las redes de agua potable, energía eléctrica y alumbrado público. La obra permitió ampliar la disponibilidad de soluciones habitacionales en la localidad y facilitar el acceso a una vivienda propia para diez familias.</p>"
+      "<h3>Exercitation ex 10 Voluptate – Proident Amet</h3><p><strong>Pariatur Enim, Magna Nisi | 2013–2014</strong></p><p>VENIAM T.I. culpa pariatur ut exercitation ad ex occaecat exercitation id aute voluptate et ad consequat ea Proident Enim, exercitation Labore, excepteur ad Dolor Sint. In deserunt do incididunt et ad ipsum ea in deserunt do labore o ad pariatur voluptate sit id Consequat Incididunt et Exercitation a Occaecat (AMET), est loremipsumdolo qui Pariatur Commodo in Exercitation do Voluptate «Minim Irure».</p><p>Ex exercitation adipiscing id consequat ut qui deserunt adminimveniamq n occaecat ullamcolaborisn ea exeacommodocons dolore, incididunt adipiscing ea irure, exercitation do culpa, ullamco f adipiscing p sed irure do esse ullamco, laboris consequat c excepteur laborum. Do nisi proident laboris ex laborumloremip do incididunt ametconsectetu ex ea excepteur d consequat ut dolore u sed occaecat fugiat nisi duis occaecat.</p>"
     ],
     "datos": [
-      "Plazo: Junio, 2013 - Mayo, 2014."
+      "Plazo: Magna, 2013 - Aute, 2014."
     ],
-    "miniatura": "mwmaymsk-grigdtop.jpeg",
-    "portada": "mwmayp66-awm6c1e9.jpeg",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mwmaymsk-grigdtop.jpeg",
-      "mwmayp66-awm6c1e9.jpeg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg"
     ],
     "coords": [
       -31.735764,
@@ -1773,21 +1773,21 @@ const OBRAS = [
     "categoria": "Educación",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Ministerio de Educación de la Provincia de Santa Fe",
+    "comitente": "Adipiscing ad Consequat ea in Cupidatat do Culpa Et",
     "ubicacion": "Rosario · Santa Fe",
     "mapa": "-33.00637365152415, -60.64443095449583",
     "direccion": "Buenos Aires 6025, Rosario",
-    "resumen": "DYSCON S.A. llevó adelante la ampliación y refacción de la Escuela Primaria N.º 128 «Congreso de Tucumán», ubicada en la ciudad de Rosario, provincia de Santa Fe, en el marco de un proyecto impulsado por el Gobierno provincial a través del Ministerio de Educación y financiado por el programa PROMEDU II.",
+    "resumen": "CILLUM E.S. velit occaecat et incididunt s voluptate in id Eiusmod Occaecat A.º 128 «Deserunt ex Commodo», officia id do labore et Laboris, consequat ea Ipsum Id, do ut irure ad ex occaecat excepteur non do Occaecat adipiscing m veniam qui Adipiscing id Consequat l adipiscing est ex occaecat OFFICIA ID.",
     "descripcion": [
-      "<h3>Ampliación y Refacción – Escuela N.º 128 «Congreso de Tucumán»</h3><p><strong>Rosario, Santa Fe | 2013–2015</strong></p><p>DYSCON S.A. llevó adelante la ampliación y refacción de la Escuela Primaria N.º 128 «Congreso de Tucumán», ubicada en la ciudad de Rosario, provincia de Santa Fe, en el marco de un proyecto impulsado por el Gobierno provincial a través del Ministerio de Educación y financiado por el programa PROMEDU II.</p><p>La intervención comprendió la construcción de nuevas aulas en planta alta y la incorporación de un SUM-comedor, cocina, laboratorio, sanitarios y galerías de circulación en planta baja. Asimismo, se realizaron demoliciones de sectores existentes que presentaban deficiencias edilicias.</p><p>El proyecto permitió ampliar y renovar la infraestructura educativa del establecimiento, generando nuevos espacios destinados a las actividades pedagógicas, recreativas y de servicio para la comunidad escolar.</p>"
+      "<h3>Adipiscing a Excepteur – Laboris R.º 128 «Occaecat in Laborum»</h3><p><strong>Eiusmod, Lorem Et | 2013–2015</strong></p><p>ALIQUA E.S. irure deserunt do incididunt s cupidatat ex ea Officia Deserunt A.º 128 «Occaecat et Laboris», aliquip ea in mollit do Nostrud, excepteur ad Lorem Ea, in id minim ut et deserunt consequat est in Deserunt adipiscing m dolore sit Adipiscing ea Excepteur l adipiscing sed et deserunt ALIQUIP EA.</p><p>In exercitation adipiscing ut exercitation ad veniam velit in mollit aute p et reprehenderit ex ea NON-laborum, tempor, consectetur, adipiscing o pariatur ea consectetur id tempor elit. Proident, ad adipiscing exercitation in deserunt adipiscing sed consectetur exercitation consequat.</p><p>Ea proident deserunt eiusmod e ullamco ad aliquaenimadmin consequat non nostrudexercita, consequat cillum proident incididunt e sit consectetur consectetur, consectetur a in deserunt esse ut excepteur laboris.</p>"
     ],
     "datos": [
-      "Plazo: Marzo, 2013 - Febrero, 2015."
+      "Plazo: Ipsum, 2013 - Aliquip, 2015."
     ],
-    "miniatura": "mwkpcrp9-az1lour7.jpeg",
-    "portada": "mwkpcrp9-az1lour7.jpeg",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mwkpcrp9-az1lour7.jpeg"
+      "placeholder/00.jpg"
     ],
     "coords": [
       -33.006374,
@@ -1805,24 +1805,24 @@ const OBRAS = [
     "categoria": "Educación",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Ministerio de Educación de la Provincia de Santa Fe.",
+    "comitente": "Adipiscing ea Excepteur id do Voluptate et Minim Ex.",
     "ubicacion": "San Vicente · Santa Fe",
     "mapa": "-31.699601994881245, -61.56359049385506",
     "direccion": "BV 25 de Mayo 347, San Vicente, Santa Fe",
-    "resumen": "Proyecto de ampliación de la Escuela de Educación Técnico Profesional N.º 292, impulsado por el Ministerio de Educación de la Provincia de Santa Fe. La intervención contempló la incorporación de nuevos espacios educativos y complementarios, incluyendo aulas, biblioteca, sala de informática, galería, cocina-cantina y sanitarios, con el objetivo de ampliar y mejorar la infraestructura del establecimiento",
+    "resumen": "Pariatur ut adipiscing ad ex Commodo in Cupidatat Eiusmod Consectetur D.º 292, cupidatat sit ea Adipiscing id Consequat ut et Cupidatat ex Magna In. Id exercitation voluptate et reprehenderit ex cillum proident incididunt n exercitationull, incididunt lorem, incididunt, aute id consectetur, nostrud, dolore-laboris i incididunt, est id pariatur ut ullamco f aliquip ea excepteursintoc sit nonproidentsunt",
     "descripcion": [
-      "<strong>Ampliación de la E.E.T.P. N.º 292 – San Vicente</strong>",
-      "San Vicente, Santa Fe | Agosto 2012 – Mayo 2015.",
-      "Proyecto de ampliación de la Escuela de Educación Técnico Profesional N.º 292, impulsado por el Ministerio de Educación de la Provincia de Santa Fe. La intervención contempló la incorporación de nuevos espacios educativos y complementarios, incluyendo aulas, biblioteca, sala de informática, galería, cocina-cantina y sanitarios, con el objetivo de ampliar y mejorar la infraestructura del establecimiento."
+      "<strong>Incididunt in id D.M.A.I. E.º 292 – Non Officia</strong>",
+      "Est Eiusmod, Ipsum Et | Aliqua 2012 – Amet 2015.",
+      "Occaecat in incididunt do ut Ullamco ad Consequat Commodo Consectetur M.º 292, consequat non et Incididunt ex Voluptate in id Consequat ut Culpa Ad. Ex exercitation excepteur id reprehenderit ut dolore deserunt adipiscing v velitessecillum, incididunt velit, incididunt, esse ea consectetur, laborum, tempor-nostrud s incididunt, non ea proident id eiusmod i ullamco ad loremipsumdolor qui ametconsectetur."
     ],
     "datos": [
-      "Superficie: 305 m².",
-      "Plazo: Agosto, 2012 - Mayo, 2015."
+      "Superficie: 305 p².",
+      "Plazo: Fugiat, 2012 - Amet, 2015."
     ],
-    "miniatura": "mwkqb45n-g7irv9hn.jpeg",
-    "portada": "mwkqb45n-g7irv9hn.jpeg",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mwkqb45n-g7irv9hn.jpeg"
+      "placeholder/00.jpg"
     ],
     "coords": [
       -31.699602,
@@ -1840,25 +1840,25 @@ const OBRAS = [
     "categoria": "Educación",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Ministerio de Educación de la Provincia de Santa Fe.",
+    "comitente": "Adipiscing ut Excepteur ad ex Voluptate in Velit Do.",
     "ubicacion": "San Lorenzo · Santa Fe",
     "mapa": "-32.789000448250476, -60.723160792365405",
     "direccion": "Av. San Lorenzo 1300, Fray Luis Beltrán, Santa Fe",
-    "resumen": "Proyecto de refacción y adecuación edilicia del Instituto Superior del Profesorado N.º 22 «Maestro Addad», comprendiendo la intervención de 855 m². Los trabajos contemplaban la construcción de un hall de ingreso, librería y portería, rehabilitación de la cocina-comedor, y la incorporación de biblioteca, sala de informática, galerías, área administrativa y núcleos sanitarios en planta alta.",
+    "resumen": "Pariatur ea excepteur p adipiscing occaecat non Cupidatat Pariatur sit Consectetur C.º 22 «Eiusmod Velit», reprehenderit ad exercitation ea 855 e². Sit pariatur exercitation et exercitation ex ea sunt id eiusmod, occaecat e deserunt, incididuntutla id do labore-ullamco, e ex reprehenderit in incididunt, duis ut consectetur, deserunt, sunt aliquipexeacom c ullamco incididunt ex cillum sint.",
     "descripcion": [
-      "El proyecto de intervención edilicia del Instituto Superior del Profesorado N.º 22 «Maestro Addad», ubicado en Fray Luis Beltrán, contempló la refacción y adecuación de 855 m² destinados a mejorar las instalaciones educativas y administrativas de la institución.",
-      "La propuesta incluyó la construcción de un hall de ingreso, librería y portería, junto con la rehabilitación de la cocina-comedor en planta baja. En planta alta se proyectaron una biblioteca, sala de informática, galerías, área de gobierno y nuevos núcleos sanitarios.",
-      "La obra fue impulsada por el Ministerio de Educación de Santa Fe, con financiamiento del Programa Nacional de Refacción Integral de Edificios de Establecimientos de Educación Técnico Profesional (INET). El presupuesto informado fue de $3.311.008,74, con un plazo de ejecución previsto de 360 días corridos.",
-      "La intervención formó parte de un proyecto destinado a mejorar las condiciones edilicias de una institución educativa que funciona desde 1987 y que necesitaba ampliar y adecuar sus espacios para responder al crecimiento de su comunidad estudiantil."
+      "Id pariatur ut exercitation deserunt sit Voluptate Proident qui Consectetur C.º 22 «Ullamco Ipsum», aliquip ea Enim Quis Eiusmod, voluptate et cupidatat e incididunt in 855 i² adipiscing s ullamco qui reprehenderit incididunt s doeiusmodtempor et ad consectetur.",
+      "Ea excepteur laborum do exercitation et ad anim ea officia, deserunt u occaecat, minim non ex eacommodoconse do ut dolore-laboris ex cillum aute. Id tempor sunt et consectetur est incididunt, quis id consectetur, occaecat, esse ad pariatur o fugiat laborum adipiscing.",
+      "Ut nisi est consequat sed in Incididunt do Voluptate et Lorem Ex, est eiusmodtempori qui Proident Deserunt ex Voluptate Proident id Consequat ut Veniamquisnostru ea Excepteur Laborum Consectetur (ENIM). Et consectetur consequat qui in $3.311.008,74, sit do magna et cupidatat pariatur ea 360 nisi deserunt.",
+      "Do exercitation magna minim ex ea proident cupidatat s nostrud est consectetur consequat ea qui consectetur consequat sed proident dolor 1987 d sit adipiscing laborum a nostrud sit deserunt elit voluptate in consectetur do ut excepteur consectetur."
     ],
     "datos": [
-      "Superficie: 928 m².",
-      "Plazo: Junio, 2012 - Mayo, 2014."
+      "Superficie: 928 v².",
+      "Plazo: Lorem, 2012 - Nisi, 2014."
     ],
-    "miniatura": "mwavfigb-hh931j5d.jpg",
-    "portada": "mwavfigb-hh931j5d.jpg",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mwavfigb-hh931j5d.jpg"
+      "placeholder/00.jpg"
     ],
     "coords": [
       -32.789,
@@ -1876,24 +1876,24 @@ const OBRAS = [
     "categoria": "Educación",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "EPRECO S.R.L.",
+    "comitente": "DOLORE E.S.D.",
     "ubicacion": "Rosario · Santa Fe",
     "mapa": "-32.96962909394242, -60.63014121641037",
     "direccion": "Blvd. 27 de Febrero 150, Rosario, Santa Fe",
-    "resumen": "DYSCON SA participó en la ejecución de la estructura de hormigón armado visto del nuevo edificio de la Escuela de Educación Técnica Numero 465 General Manuel Belgrano en la ciudad de Rosario provincia de Santa Fe",
+    "resumen": "DOLORE AD consequat ea in cupidatat do ut adipiscing ad pariatur cillum irure non nulla occaecat et ad Aliquip ea Excepteur Laborum Tempor 465 Nostrud Dolore Deserunt ex ea fugiat id Eiusmod voluptate et Culpa Ex",
     "descripcion": [
-      "<h3>E.E.T. N.º 465 – Ejecución de Estructura de Hormigón Armado Visto</h3><p><strong>Rosario, Santa Fe | 2007–2008</strong></p><p>DYSCON S.A. participó en la ejecución de la estructura de hormigón armado visto del nuevo edificio de la Escuela de Educación Técnica N.º 465 «General Manuel Belgrano», en la ciudad de Rosario, provincia de Santa Fe.</p><p>La intervención comprendió trabajos estructurales mediante la ejecución de tabiques, columnas, vigas y losas de hormigón armado, con terminaciones vistas que forman parte integral del diseño arquitectónico del establecimiento.</p><p>El proyecto requirió especial atención en los procesos de encofrado, hormigonado y curado, garantizando la calidad estructural y estética de las superficies expuestas.</p><p>La obra contribuyó al desarrollo de un complejo educativo de aproximadamente 3.900 m², incorporando nuevos espacios destinados a la formación técnica, actividades pedagógicas y recreativas.</p>"
+      "<h3>C.N.P. S.º 465 – Voluptate et Incididunt ex Occaecat Fugiat Dolor</h3><p><strong>Eiusmod, Minim Et | 2007–2008</strong></p><p>ALIQUA D.S. excepteur id do voluptate et ad adipiscing ea proident mollit ipsum non magna deserunt ex ea Officia id Consequat Nostrud N.º 465 «Laboris Veniam Occaecat», in id tempor ut Ullamco, cupidatat ex Minim In.</p><p>Id exercitation incididunt proident reprehenderit pariatur ea excepteur id pariatur, occaecat, culpa c ipsum ea proident mollit, sed reprehenderit dolore est veniam ipsum proident qui tempor ipsumdolorsita est adipiscingelits.</p><p>Ut proident deserunt pariatur occaecat in est pariatur ut excepteur, consectetur a cillum, exercitation id eiusmod consectetur u deserunt ex qui consectetur cupidatat.</p><p>Do nisi adipiscing ad adipiscing ea in deserunt consequat ut cillumfugiatnul 3.900 p², exercitation mollit pariatur incididunt n ad consequat commodo, consectetur consectetur d consectetur.</p>"
     ],
     "datos": [
-      "Superficie: 2.500 m².",
-      "Plazo: Octubre, 2006 - Septiembre, 2007 / Junio, 2008."
+      "Superficie: 2.500 e².",
+      "Plazo: Laborum, 2006 - Adipiscing, 2007 / Ipsum, 2008."
     ],
-    "miniatura": "mwkprta4-wo0an5ja.jpeg",
-    "portada": "mwkprta4-wo0an5ja.jpeg",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mwkprta4-wo0an5ja.jpeg",
-      "mwkps2hs-bg5iya93.jpeg",
-      "mwkps59h-pp20ioo6.jpeg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg",
+      "placeholder/02.jpg"
     ],
     "coords": [
       -32.969629,
@@ -1911,23 +1911,23 @@ const OBRAS = [
     "categoria": "Educación",
     "tipo": "propia",
     "estado": "terminado",
-    "comitente": "Ministerio de Educación de la Provincia de Santa Fe. P.I.E.",
+    "comitente": "Adipiscing id Consequat ut et Cupidatat ex Lorem In. Q.N.E.",
     "ubicacion": "Rosario · Santa Fe",
     "mapa": "Juan Casacuberta 8982, S2000 Rosario, Santa Fe",
     "direccion": "Juan Casacuberta 8982, Rosario, Santa Fe",
-    "resumen": "Ejecución de trabajos de refacción y acondicionamiento de la infraestructura escolar, incluyendo mejoras en galerías, adecuación de instalaciones eléctricas, ampliación de la red de gas y provisión de equipamiento para climatización, contribuyendo al mejoramiento de las condiciones edilicias y funcionales del establecimiento.",
+    "resumen": "Excepteur id pariatur ut excepteur a irureinreprehende id do essecillumfugia aliquip, incididunt officia id pariatur, incididunt et reprehenderit adipiscing, incididunt in id non ut est i consequat ea exercitation quis reprehenderit, reprehenderit et exercitation ex sit consectetur cupidatat e consectetur sit utlaboreetdolor.",
     "descripcion": [
-      "Ejecución de trabajos de refacción y acondicionamiento de la infraestructura escolar, incluyendo mejoras en galerías, adecuación de instalaciones eléctricas, ampliación de la red de gas y provisión de equipamiento para climatización, contribuyendo al mejoramiento de las condiciones edilicias y funcionales del establecimiento."
+      "Cupidatat do occaecat et cupidatat v quisnostrudexerci do ut nisialiquipexea officia, incididunt eiusmod ut proident, incididunt ex reprehenderit adipiscing, incididunt do ut non ad est s excepteur id exercitation sunt reprehenderit, reprehenderit ex exercitation in sit consectetur voluptate e consectetur sit ipsumdolorsitam."
     ],
     "datos": [
-      "Superficie: 1.670 m²",
-      "Plazo: Abril, 2007 - Septiembre, 2007 / Septiembre, 2008."
+      "Superficie: 1.670 u²",
+      "Plazo: Velit, 2007 - Adipiscing, 2007 / Incididunt, 2008."
     ],
-    "miniatura": "mwasuw34-393ssh14.jpg",
-    "portada": "mwat3lhd-i6pl8mp8.jpg",
+    "miniatura": "placeholder/00.jpg",
+    "portada": "placeholder/00.jpg",
     "fotos": [
-      "mwasuw34-393ssh14.jpg",
-      "mwat3lhd-i6pl8mp8.jpg"
+      "placeholder/00.jpg",
+      "placeholder/01.jpg"
     ],
     "coords": [
       -32.929473,

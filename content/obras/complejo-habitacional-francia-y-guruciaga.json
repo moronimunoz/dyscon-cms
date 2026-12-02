@@ -5,11 +5,11 @@
   "categoria": "Viviendas",
   "tipo": "propia",
   "estado": "terminado",
-  "comitente": "RUANA S.A.",
+  "comitente": "VELIT O.D.",
   "ubicacion": "San Nicolás, Provincia de Buenos Aires.",
   "superficie": "600 m².",
-  "plazo": "Julio, 2007 - Agosto, 2009 / Febrero, 2010.",
+  "plazo": "Ipsum, 2007 - Aliqua, 2009 / Aliquip, 2010.",
   "fotos": [
-    "provisorio/prov-front.png"
+    "/img/obras/placeholder/00.jpg"
   ]
 }
