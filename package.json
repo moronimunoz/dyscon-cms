@@ -4,7 +4,8 @@
   "description": "Herramientas para armar el sitio de DyScon (no se publican)",
   "scripts": {
     "imagenes": "node optimizar-imagenes.js",
-    "build": "node build.js"
+    "build": "node build.js",
+    "build:cloudflare": "node scripts/build-cloudflare.js"
   },
   "devDependencies": {
     "sharp": "^0.35.5"

@@ -1,0 +1,13 @@
+{
+  // Configuración de Cloudflare Workers: publica la carpeta docs/ como sitio de archivos estáticos.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Este nombre tiene que ser el mismo que le pongas al proyecto en el panel de Cloudflare.
+  "name": "cumorah",
+  "compatibility_date": "2026-12-02",
+  "assets": {
+    "directory": "./docs",
+    // Las direcciones inexistentes muestran docs/404.html (con código 404).
+    "not_found_handling": "404-page"
+    // html_handling: se deja el valor por defecto ("auto-trailing-slash"): obras.html se muestra como /obras
+  }
+}
